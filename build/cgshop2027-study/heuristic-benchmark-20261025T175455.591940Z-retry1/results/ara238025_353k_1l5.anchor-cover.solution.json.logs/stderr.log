@@ -1,0 +1,7 @@
+[2026-10-25T21:26:35][INFO][tid=0x1f87d9300][solver] algorithm=anchor-cover effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T21:26:35][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ara238025_353k_1l5.instance.json
+[2026-10-25T21:26:35][INFO][tid=0x1f87d9300][reader] loaded uid=ara238025_353k_1l5 region_cells=352618 cutters=1
+[2026-10-25T21:26:43][WARN][tid=0x1f87d9300][solver] requested algorithm exceeded its cooperative deadline; using partition fallback
+[2026-10-25T21:26:44][INFO][tid=0x1f87d9300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cgshop2027-study/heuristic-benchmark-20261025T175455.591940Z-retry1/results/ara238025_353k_1l5.anchor-cover.solution.json tours=1
+[2026-10-25T21:26:44][INFO][tid=0x1f87d9300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cgshop2027-study/heuristic-benchmark-20261025T175455.591940Z-retry1/results/ara238025_353k_1l5.anchor-cover.solution.json
+[2026-10-25T21:26:44][INFO][tid=0x1f87d9300][solver] validated solution uid=ara238025_353k_1l5

@@ -1,0 +1,8 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-single",
+  "tours": [
+    {"x": [0], "y": [0]}
+  ],
+  "meta": {"algorithm_implementation": "frederickson","candidate_source": "frederickson","cooperative_search_budget_cap_seconds": "8.000000","effective_route_assignment_scope": "multi_cutter_split_of_single_tour","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","requested_algorithm": "frederickson","requested_route_assignment_scope": "multi_cutter_split_of_single_tour"}
+}

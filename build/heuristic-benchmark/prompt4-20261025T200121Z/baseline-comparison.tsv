@@ -1,0 +1,10 @@
+instance_uid	tier	baseline_trial_status	baseline_makespan	baseline_wall_seconds	baseline_official_valid	baseline_producing_algorithm	baseline_candidate_source	new_trial_status	new_makespan	new_wall_seconds	new_official_valid	new_producing_algorithm	new_candidate_source	makespan_change_percent
+bgf4475_195k_3l3	LIGHT	TIMEOUT_WITH_VALID_INCUMBENT	71760	9.483866125000532	false	null		VALID_FEASIBLE	71760	3.577459916999942	true	partition	partition	0.00
+euronight0070000_8749k_3s12	HEAVY	TIMEOUT_NO_SOLUTION		10.046221458000218	false	null		TIMEOUT_NO_SOLUTION		10.045834208000088	false	null		
+fry33203_11k_1p4	LIGHT	TIMEOUT_WITH_VALID_INCUMBENT	13188	8.188577041999451	true	partition	partition_fallback	VALID_FEASIBLE	13188	0.15235083299921826	true	partition	partition	0.00
+phase8-relocation	LIGHT	VALID_FEASIBLE	38	0.0692836250000255	true	frederickson	frederickson	VALID_FEASIBLE	38	0.08538987500105577	true	frederickson	frederickson	0.00
+phase8-staircase	LIGHT	VALID_FEASIBLE	28	0.07162091699956363	true	region-partition	region-partition	VALID_FEASIBLE	28	0.08131845799834991	true	partition	partition	0.00
+pntset0040000_90k_2s3	MEDIUM	TIMEOUT_WITH_VALID_INCUMBENT	62854	8.766039834000367	true	partition	partition_fallback	VALID_FEASIBLE	61484	2.6887257500002306	true	frederickson	frederickson	-2.18
+tiny-hole-multicutter	LIGHT	VALID_FEASIBLE	6	0.07895216699944285	true	mstc	mstc	VALID_FEASIBLE	6	0.1194179170015559	true	partition	partition	0.00
+tiny-single	LIGHT	VALID_FEASIBLE	0	0.07740579199980857	true	boustrophedon	boustrophedon	VALID_FEASIBLE	0	0.076129207998747	true	partition	partition	
+tiny-square	LIGHT	VALID_FEASIBLE	4	0.07254850000026636	true	boustrophedon	boustrophedon	VALID_FEASIBLE	4	0.08350125000106345	true	partition	partition	0.00

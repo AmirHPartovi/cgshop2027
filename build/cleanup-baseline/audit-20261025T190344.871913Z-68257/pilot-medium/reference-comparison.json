@@ -1,0 +1,49 @@
+{
+  "instances": [
+    {
+      "additive_difference_from_optimum": null,
+      "best_known_upper_bound": 61484,
+      "best_known_upper_bound_source": "frederickson (official validation)",
+      "best_officially_validated_algorithm": "frederickson",
+      "best_officially_validated_feasible_makespan": 61484,
+      "best_validated_algorithm": "frederickson",
+      "best_validated_feasible_makespan": 61484,
+      "best_validated_validation_level": "official",
+      "certified_optimum_makespan": null,
+      "certified_optimum_source": null,
+      "exact_agreement": null,
+      "instance_uid": "pntset0040000_90k_2s3",
+      "ip_kont_assignment_constraint_count": 378,
+      "ip_kont_binary_variable_count": 756,
+      "ip_kont_constraint_count": 380,
+      "ip_kont_continuous_variable_count": 1,
+      "ip_kont_elapsed_seconds": 1.5773301250001168,
+      "ip_kont_exact_for_original_objective": false,
+      "ip_kont_load_constraint_count": 2,
+      "ip_kont_lower_bound": null,
+      "ip_kont_lower_bound_source": "unavailable: the column-assignment surrogate is not a proven lower bound for closed-tour makespan",
+      "ip_kont_lower_bound_valid": false,
+      "ip_kont_model": "vertical_column_assignment_surrogate",
+      "ip_kont_process_exit_code": 2,
+      "ip_kont_proof_completed": false,
+      "ip_kont_raw_status": "UNKNOWN",
+      "ip_kont_reconstructed_makespan": null,
+      "ip_kont_reported_dual_bound": null,
+      "ip_kont_reported_mip_gap": null,
+      "ip_kont_solver_log": "KONT v7.2.4. Build date Mar 14 2025\n2026-10-25 22:40:29 [INFO] checks license for KONT v7.2.4 20250314\n2026-10-25 22:40:29 [WARN] no license files in current working folder: /Users/amirpartovi/Desktop/Codes/cgshop2027\n2026-10-25 22:40:29 [INFO] uses license in binary folder: /Applications/kont72/bin\n2026-10-25 22:40:29 [ERROR] Invalid MAC address of license: 76:74:D1:0F:5A:19\n\n  [ERROR] Fail to initialize KONT command-line tool\n",
+      "ip_kont_solver_runtime_seconds": 0.023348,
+      "ip_kont_solver_status": "ERROR",
+      "ip_kont_surrogate_assignment_objective": null,
+      "ip_kont_termination_reason": "KONT process exited with code 2",
+      "ip_kont_variable_count": 757,
+      "relative_difference_from_optimum": null,
+      "relative_gap_to_valid_lower_bound": null
+    }
+  ],
+  "schema_version": 1,
+  "semantics": {
+    "certified_optimum": "null unless a proof for the original objective is available",
+    "ip_kont_lower_bound": "null: the current strip-assignment objective is not a proven lower bound for closed-tour makespan",
+    "makespan": "maximum closed-tour Manhattan length"
+  }
+}

@@ -1,0 +1,6 @@
+instance	exit_code	status	algorithm	makespan	official_validated	implementation	candidate_source
+phase8-relocation.instance	0	ok	hybrid	38	True	frederickson	frederickson
+phase8-staircase.instance	0	ok	hybrid	28	True	partition	partition
+tiny-hole-multicutter.instance	0	ok	hybrid	6	True	partition	partition
+tiny-single.instance	0	ok	hybrid	0	True	partition	partition
+tiny-square.instance	0	ok	hybrid	4	True	partition	partition

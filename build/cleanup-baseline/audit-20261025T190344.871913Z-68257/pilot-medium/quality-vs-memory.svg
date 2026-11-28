@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="520" viewBox="0 0 840 520">
+<rect width='100%' height='100%' fill='white'/>
+<text x='80' y='28' font-family='sans-serif' font-size='18'>Quality Vs Memory</text>
+<path d='M 80 55 V 445 H 810' fill='none' stroke='#333'/>
+<text x='420.0' y='500' text-anchor='middle' font-family='sans-serif'>Peak sampled process-tree RSS (bytes)</text>
+<text x='18' y='260.0' transform='rotate(-90 18 260.0)' text-anchor='middle' font-family='sans-serif'>Ratio to best feasible (lower is better)</text>
+<circle cx='217.48' cy='309.49' r='4' fill='#1f77b4'><title>anchor-cover: x=2.07749e+07, ratio=1.0223</title></circle>
+<circle cx='205.53' cy='309.49' r='4' fill='#ff7f0e'><title>balanced-greedy: x=2.05128e+07, ratio=1.0223</title></circle>
+<circle cx='80.00' cy='180.94' r='4' fill='#2ca02c'><title>boustrophedon: x=1.77603e+07, ratio=1.9921</title></circle>
+<circle cx='754.71' cy='309.49' r='4' fill='#d62728'><title>connected-growth: x=3.2555e+07, ratio=1.0223</title></circle>
+<circle cx='499.92' cy='312.44' r='4' fill='#9467bd'><title>frederickson: x=2.69681e+07, ratio=1</title></circle>
+<circle cx='796.55' cy='309.49' r='4' fill='#8c564b'><title>hybrid: x=3.34725e+07, ratio=1.0223</title></circle>
+<circle cx='810.00' cy='309.49' r='4' fill='#8c564b'><title>hybrid: x=3.37674e+07, ratio=1.0223</title></circle>
+<circle cx='308.64' cy='309.49' r='4' fill='#e377c2'><title>ilp: x=2.27738e+07, ratio=1.0223</title></circle>
+<circle cx='563.43' cy='312.44' r='4' fill='#7f7f7f'><title>lns: x=2.83607e+07, ratio=1</title></circle>
+<circle cx='545.50' cy='312.44' r='4' fill='#7f7f7f'><title>lns: x=2.79675e+07, ratio=1</title></circle>
+<circle cx='221.97' cy='309.49' r='4' fill='#bcbd22'><title>local: x=2.08732e+07, ratio=1.0223</title></circle>
+<circle cx='245.88' cy='309.49' r='4' fill='#bcbd22'><title>local: x=2.13975e+07, ratio=1.0223</title></circle>
+<circle cx='521.59' cy='245.16' r='4' fill='#17becf'><title>mstc: x=2.74432e+07, ratio=1.5076</title></circle>
+<circle cx='210.01' cy='309.49' r='4' fill='#1f77b4'><title>partition: x=2.06111e+07, ratio=1.0223</title></circle>
+<circle cx='87.47' cy='312.04' r='4' fill='#ff7f0e'><title>region-partition: x=1.79241e+07, ratio=1.003</title></circle>
+<circle cx='387.84' cy='55.00' r='4' fill='#2ca02c'><title>stc: x=2.45105e+07, ratio=2.9421</title></circle>
+<circle cx='250.36' cy='176.65' r='4' fill='#d62728'><title>strip: x=2.14958e+07, ratio=2.0244</title></circle>
+<circle cx='214.49' cy='180.94' r='4' fill='#9467bd'><title>tsp-cov: x=2.07094e+07, ratio=1.9921</title></circle>
+<circle cx='80' cy='48' r='4' fill='#1f77b4'/><text x='89' y='52' font-family='sans-serif' font-size='11'>anchor-cover</text>
+<circle cx='270' cy='48' r='4' fill='#ff7f0e'/><text x='279' y='52' font-family='sans-serif' font-size='11'>balanced-greedy</text>
+<circle cx='460' cy='48' r='4' fill='#2ca02c'/><text x='469' y='52' font-family='sans-serif' font-size='11'>boustrophedon</text>
+<circle cx='650' cy='48' r='4' fill='#d62728'/><text x='659' y='52' font-family='sans-serif' font-size='11'>connected-growth</text>
+<circle cx='80' cy='66' r='4' fill='#9467bd'/><text x='89' y='70' font-family='sans-serif' font-size='11'>frederickson</text>
+<circle cx='270' cy='66' r='4' fill='#8c564b'/><text x='279' y='70' font-family='sans-serif' font-size='11'>hybrid</text>
+<circle cx='460' cy='66' r='4' fill='#e377c2'/><text x='469' y='70' font-family='sans-serif' font-size='11'>ilp</text>
+<circle cx='650' cy='66' r='4' fill='#7f7f7f'/><text x='659' y='70' font-family='sans-serif' font-size='11'>lns</text>
+<circle cx='80' cy='84' r='4' fill='#bcbd22'/><text x='89' y='88' font-family='sans-serif' font-size='11'>local</text>
+<circle cx='270' cy='84' r='4' fill='#17becf'/><text x='279' y='88' font-family='sans-serif' font-size='11'>mstc</text>
+<circle cx='460' cy='84' r='4' fill='#1f77b4'/><text x='469' y='88' font-family='sans-serif' font-size='11'>partition</text>
+<circle cx='650' cy='84' r='4' fill='#ff7f0e'/><text x='659' y='88' font-family='sans-serif' font-size='11'>region-partition</text>
+<circle cx='80' cy='102' r='4' fill='#2ca02c'/><text x='89' y='106' font-family='sans-serif' font-size='11'>stc</text>
+<circle cx='270' cy='102' r='4' fill='#d62728'/><text x='279' y='106' font-family='sans-serif' font-size='11'>strip</text>
+<circle cx='460' cy='102' r='4' fill='#9467bd'/><text x='469' y='106' font-family='sans-serif' font-size='11'>tsp-cov</text>
+</svg>

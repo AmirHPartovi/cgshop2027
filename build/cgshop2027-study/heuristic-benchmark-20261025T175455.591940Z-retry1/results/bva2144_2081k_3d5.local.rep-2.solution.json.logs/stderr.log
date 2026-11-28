@@ -1,0 +1,4 @@
+[2026-10-25T21:34:54][INFO][tid=0x1f87d9300][solver] algorithm=local effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T21:34:54][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/bva2144_2081k_3d5.instance.json
+[2026-10-25T21:34:54][INFO][tid=0x1f87d9300][reader] loaded uid=bva2144_2081k_3d5 region_cells=2081484 cutters=3
+[2026-10-25T21:35:02][ERROR][tid=0x1f87d9300][solver] execution deadline reached or cancellation requested

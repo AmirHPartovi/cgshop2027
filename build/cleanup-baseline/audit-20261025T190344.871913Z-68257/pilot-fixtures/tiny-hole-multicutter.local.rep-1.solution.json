@@ -1,0 +1,9 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-hole-multicutter",
+  "tours": [
+    {"x": [0,1,2,2,0], "y": [0,0,0,1,1]},
+    {"x": [0,0,1,2,0], "y": [1,2,2,2,2]}
+  ],
+  "meta": {"algorithm_implementation": "local","candidate_source": "local","cooperative_search_budget_cap_seconds": "8.000000","effective_route_assignment_scope": "anchor_assignment_reconstruction","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","lns_accepted_moves_with_total_increase": "0","lns_candidates_evaluated": "251","lns_final_makespan": "6","lns_final_total_route_length": "12","lns_improved": "false","lns_infeasible_candidates": "0","lns_initial_makespan": "6","lns_initial_total_route_length": "12","lns_iterations_completed": "250","lns_moves_accepted": "0","lns_runtime_seconds": "0.001992","lns_termination_reason": "iteration_limit","requested_algorithm": "local","requested_route_assignment_scope": "anchor_assignment_reconstruction"}
+}

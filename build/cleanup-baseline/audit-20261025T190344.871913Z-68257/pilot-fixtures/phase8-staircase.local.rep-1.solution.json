@@ -1,0 +1,9 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "phase8-staircase",
+  "tours": [
+    {"x": [0,1,2,3,4,5,6,7,7,6,5,4,3,2,1,0,0,1,2,3,0], "y": [0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,2,2,2,2,2]},
+    {"x": [4,5,5,4,3,2,1,0,0,1,2,3,3,2,1,0,0,1,1,0,4], "y": [2,2,3,3,3,3,3,3,4,4,4,4,5,5,5,5,6,6,7,7,7]}
+  ],
+  "meta": {"algorithm_implementation": "local","candidate_source": "local","cooperative_search_budget_cap_seconds": "8.000000","effective_route_assignment_scope": "anchor_assignment_reconstruction","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","lns_accepted_moves_with_total_increase": "0","lns_candidates_evaluated": "251","lns_final_makespan": "28","lns_final_total_route_length": "52","lns_improved": "false","lns_infeasible_candidates": "0","lns_initial_makespan": "28","lns_initial_total_route_length": "52","lns_iterations_completed": "250","lns_moves_accepted": "0","lns_runtime_seconds": "0.003132","lns_termination_reason": "iteration_limit","requested_algorithm": "local","requested_route_assignment_scope": "anchor_assignment_reconstruction"}
+}

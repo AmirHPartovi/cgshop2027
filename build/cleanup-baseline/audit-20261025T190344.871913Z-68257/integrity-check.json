@@ -1,0 +1,46 @@
+{
+  "branch": "main",
+  "head": "f57bf22a7d82b329a6fd39ee5d15a3b23885b502",
+  "final_git_status_short": [],
+  "input_count": 9,
+  "input_hash_mismatches": 0,
+  "all_input_hashes_unchanged": true,
+  "master_table_sha256": "01c0ab7bfa680f92024bcf66f5f63087b985bfb34d9ba280cac9e74a8af71a16",
+  "master_table_matches_head_blob": true,
+  "tracked_counts": {
+    "data/instances": 250,
+    "data/test": 75,
+    "tests/fixtures": 19,
+    "build": 0,
+    ".venv": 0
+  },
+  "ctest": {
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0
+  },
+  "differential_validation": {
+    "instances": 5,
+    "candidates": 52,
+    "official_checks": 52,
+    "agreements": 52,
+    "mismatches": 0
+  },
+  "benchmark_trial_count": 162,
+  "trial_status_counts": {
+    "TIMEOUT_WITH_VALID_INCUMBENT": 14,
+    "VALID_FEASIBLE": 130,
+    "TIMEOUT_NO_SOLUTION": 14,
+    "ERROR": 4
+  },
+  "official_validation_outcomes": {
+    "TIMEOUT": 5,
+    "VALID": 139,
+    "NOT_RUN": 14,
+    "": 4
+  },
+  "ip_kont_status_counts": {
+    "ERROR": 9
+  },
+  "raw_row_provenance_missing": 5
+}

@@ -1,0 +1,4 @@
+[2026-10-25T21:46:30][INFO][tid=0x1f87d9300][solver] algorithm=lns effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T21:46:30][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/dja1436_1243k_3p6.instance.json
+[2026-10-25T21:46:30][INFO][tid=0x1f87d9300][reader] loaded uid=dja1436_1243k_3p6 region_cells=1242792 cutters=3
+solver hard wall-clock deadline exceeded

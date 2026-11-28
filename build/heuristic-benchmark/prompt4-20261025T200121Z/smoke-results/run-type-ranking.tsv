@@ -1,0 +1,4 @@
+run_type	attempted_trials	valid_feasible_solutions	feasible_solution_rate	median_makespan	median_wall_seconds	median_peak_memory_bytes	timeout_rate	median_ratio_to_best_known	mean_ratio_to_best_known	geometric_mean_ratio_to_best_known	ratio_instance_denominator
+deterministic	0	0	null	null	null	null	null	null	null	null	0
+randomized	5	5	1.0	6.0	0.08350125000106345	2867200.0	0.0	1.0	1.0	1.0	4
+policy	0	0	null	null	null	null	null	null	null	null	0

@@ -1,0 +1,34 @@
+{
+  "status": "INCOMPLETE",
+  "expected_count": 250,
+  "completed_valid_count": 232,
+  "incomplete_count": 18,
+  "duplicate_row_count": 0,
+  "partition_before_malformed_filter": 234,
+  "malformed_removed": [
+    "dke3097_19k_1d6.instance.json",
+    "pr1002_332k_2d12.instance.json"
+  ],
+  "set_identity": true,
+  "disjoint": true,
+  "incomplete": [
+    "dke3097_19k_1d6.instance.json",
+    "dlb3694_192k_2d9.instance.json",
+    "dsj1000_38k_2l3.instance.json",
+    "euronight0070000_8749k_3s12.instance.json",
+    "fea5557_581k_3p4.instance.json",
+    "fht47608_34k_2p4.instance.json",
+    "fjr3672_65k_2p4.instance.json",
+    "fjs3649_17k_1x7.instance.json",
+    "fma21553_34k_2l3.instance.json",
+    "fna52057_1415k_2x6.instance.json",
+    "fnb1615_603k_3p4.instance.json",
+    "fnl4461_57k_2d5.instance.json",
+    "fqm5087_1335k_3l3.instance.json",
+    "fra1488_81k_2x4.instance.json",
+    "frh19289_14k_1p6.instance.json",
+    "fry33203_11k_1p4.instance.json",
+    "fyg28534_1137k_3d8.instance.json",
+    "pr1002_332k_2d12.instance.json"
+  ]
+}

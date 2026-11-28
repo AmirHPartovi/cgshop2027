@@ -1,0 +1,9 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-hole-multicutter",
+  "tours": [
+    {"x": [0,0,2,0], "y": [1,2,2,2]},
+    {"x": [0,2,2,2], "y": [0,0,1,0]}
+  ],
+  "meta": {"algorithm_implementation": "mstc","candidate_source": "mstc","cooperative_search_budget_cap_seconds": "8.000000","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","requested_algorithm": "mstc"}
+}

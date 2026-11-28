@@ -1,0 +1,64 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-hole-multicutter",
+  "tours": [
+    {
+      "x": [
+        0,
+        12,
+        12,
+        12,
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "y": [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "x": [
+        0,
+        12,
+        12,
+        12,
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "y": [
+        1,
+        1,
+        12,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "meta": {
+    "algorithm_implementation": "partition",
+    "candidate_source": "partition",
+    "cooperative_search_budget_cap_seconds": "25.000000",
+    "effective_route_assignment_scope": "multi_cutter_partition",
+    "execution_status": "COMPLETED",
+    "finalization_reserve_seconds": "5.000000",
+    "requested_algorithm": "partition",
+    "requested_route_assignment_scope": "multi_cutter_partition"
+  }
+}

@@ -1,0 +1,2 @@
+rank_by_median_valid_peak_memory	algorithm_id	attempted_trials	valid_feasible_solutions	feasible_solution_rate	invalid_solution_count	median_valid_peak_memory_bytes	median_peak_memory_bytes	mean_peak_memory_bytes	median_wall_seconds	median_cpu_seconds	timeout_rate
+1	hybrid	4	3	0.75	0	32161792.0	45219840.0	249741312.0	3.1330928335000863	2.91	0.25

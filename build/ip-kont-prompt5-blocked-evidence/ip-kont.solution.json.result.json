@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "solver_mode": "ip-kont",
+  "candidate_exists": false,
+  "candidate_solution_path": null,
+  "internal_validation_status": "not_run",
+  "official_validation_status": "not_requested",
+  "solver_completion_status": "unavailable",
+  "optimality_proved": false,
+  "optimality_model": null,
+  "optimality_objective": null,
+  "algorithm_implementation": "ip-kont",
+  "candidate_source": "",
+  "runtime_seconds": 0.001007,
+  "termination_reason": "the verified exact closed-tour IP-KONT model is not implemented; legacy ilp is a surrogate"
+}

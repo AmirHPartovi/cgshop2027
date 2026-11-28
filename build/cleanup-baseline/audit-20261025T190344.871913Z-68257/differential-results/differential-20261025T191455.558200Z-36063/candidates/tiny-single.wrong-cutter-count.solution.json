@@ -1,0 +1,32 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-single",
+  "tours": [
+    {
+      "x": [
+        0
+      ],
+      "y": [
+        0
+      ]
+    },
+    {
+      "x": [
+        0
+      ],
+      "y": [
+        0
+      ]
+    }
+  ],
+  "meta": {
+    "algorithm_implementation": "partition",
+    "candidate_source": "partition",
+    "cooperative_search_budget_cap_seconds": "8.000000",
+    "effective_route_assignment_scope": "multi_cutter_partition",
+    "execution_status": "COMPLETED",
+    "finalization_reserve_seconds": "2.000000",
+    "requested_algorithm": "partition",
+    "requested_route_assignment_scope": "multi_cutter_partition"
+  }
+}

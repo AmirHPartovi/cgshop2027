@@ -1,0 +1,9 @@
+Prompt 4 benchmark reproduction commands (run from repository root)
+
+Real contest instances: source rows are combined from the saved verified pilot-real and pilot-medium manifests in real-plus-medium-instance-manifest.tsv.
+.venv/bin/python scripts/benchmark.py --config config/default.json --solver build/bin/solver --instance-manifest build/heuristic-benchmark/prompt4-20261025T200121Z/real-plus-medium-instance-manifest.tsv --algorithm hybrid --timeout 10 --repetitions 1 --jobs 1 --official --no-overwrite --output build/heuristic-benchmark/prompt4-20261025T200121Z/real-plus-medium-results
+
+Regression smoke fixtures (all JSON instances in tests/fixtures/instances):
+.venv/bin/python scripts/benchmark.py --config config/default.json --solver build/bin/solver --instances tests/fixtures/instances --algorithm hybrid --timeout 10 --repetitions 1 --jobs 1 --official --no-overwrite --output build/heuristic-benchmark/prompt4-20261025T200121Z/smoke-results
+
+The heavy real-instance trial timed out without a solution; benchmark.py returned nonzero for that failed trial. Its row and logs are retained and are not counted as feasible.

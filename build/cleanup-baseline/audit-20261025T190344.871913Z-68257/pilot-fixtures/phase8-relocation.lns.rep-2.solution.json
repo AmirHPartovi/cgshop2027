@@ -1,0 +1,9 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "phase8-relocation",
+  "tours": [
+    {"x": [0,0,1,1,2,2,3,3,0], "y": [0,9,9,0,0,7,7,1,1]},
+    {"x": [3,3,4,4,5,5,6,6,7,7,8,8,9,9,0,3], "y": [1,0,0,5,5,0,0,3,3,0,0,1,1,0,0,0]}
+  ],
+  "meta": {"algorithm_implementation": "frederickson","candidate_source": "frederickson","cooperative_search_budget_cap_seconds": "8.000000","effective_route_assignment_scope": "local_search_from_initial_tour","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","lns_accepted_moves_with_total_increase": "0","lns_candidates_evaluated": "251","lns_final_makespan": "38","lns_final_total_route_length": "76","lns_improved": "false","lns_infeasible_candidates": "0","lns_initial_candidate_source": "frederickson","lns_initial_makespan": "38","lns_initial_total_route_length": "76","lns_iterations_completed": "250","lns_moves_accepted": "2","lns_runtime_seconds": "0.004302","lns_termination_reason": "iteration_limit","requested_algorithm": "lns","requested_route_assignment_scope": "local_search_from_initial_tour"}
+}

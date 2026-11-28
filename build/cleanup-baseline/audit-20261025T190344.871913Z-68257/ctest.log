@@ -1,0 +1,41 @@
+Test project /Users/amirpartovi/Desktop/Codes/cgshop2027/build
+      Start  1: geometry
+ 1/17 Test  #1: geometry ..........................   Passed    0.00 sec
+      Start  2: algorithms
+ 2/17 Test  #2: algorithms ........................   Passed    0.06 sec
+      Start  3: io
+ 3/17 Test  #3: io ................................   Passed    0.02 sec
+      Start  4: execution_control
+ 4/17 Test  #4: execution_control .................   Passed    0.02 sec
+      Start  5: solution_metrics
+ 5/17 Test  #5: solution_metrics ..................   Passed    0.05 sec
+      Start  6: runtime_config
+ 6/17 Test  #6: runtime_config ....................   Passed    0.06 sec
+      Start  7: instance_profiler
+ 7/17 Test  #7: instance_profiler .................   Passed    0.08 sec
+      Start  8: solver_policy
+ 8/17 Test  #8: solver_policy .....................   Passed    0.08 sec
+      Start  9: reference_comparison
+ 9/17 Test  #9: reference_comparison ..............   Passed    0.05 sec
+      Start 10: benchmark_resources
+10/17 Test #10: benchmark_resources ...............   Passed    1.81 sec
+      Start 11: benchmark_cli
+11/17 Test #11: benchmark_cli .....................   Passed    0.85 sec
+      Start 12: benchmark_reports
+12/17 Test #12: benchmark_reports .................   Passed    0.33 sec
+      Start 13: visualization
+13/17 Test #13: visualization .....................   Passed    0.16 sec
+      Start 14: official_pyutils_compat
+14/17 Test #14: official_pyutils_compat ...........   Passed    0.89 sec
+      Start 15: contest_instance_classification
+15/17 Test #15: contest_instance_classification ...   Passed    0.18 sec
+      Start 16: auto_solve_cli
+16/17 Test #16: auto_solve_cli ....................   Passed    1.43 sec
+      Start 17: runtime_config_cli
+17/17 Test #17: runtime_config_cli ................   Passed    0.08 sec
+
+100% tests passed out of 17
+
+Total Test time (real) =   6.15 sec
+
+PIPESTATUS=0

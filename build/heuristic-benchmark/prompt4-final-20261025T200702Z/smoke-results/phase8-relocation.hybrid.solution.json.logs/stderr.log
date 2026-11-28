@@ -1,0 +1,7 @@
+[2026-10-25T23:37:35][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/phase8-relocation.instance.json
+[2026-10-25T23:37:35][INFO][tid=0x1f87d9300][reader] loaded uid=phase8-relocation region_cells=60 cutters=2
+[2026-10-25T23:37:35][INFO][tid=0x1f87d9300][solver] algorithm=hybrid effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T23:37:35][INFO][tid=0x1f87d9300][solver.hybrid] starting candidate portfolio timeout=8.000000s
+[2026-10-25T23:37:35][INFO][tid=0x1f87d9300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/heuristic-benchmark/prompt4-final-20261025T200702Z/smoke-results/phase8-relocation.hybrid.solution.json tours=2
+[2026-10-25T23:37:35][INFO][tid=0x1f87d9300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/heuristic-benchmark/prompt4-final-20261025T200702Z/smoke-results/phase8-relocation.hybrid.solution.json
+[2026-10-25T23:37:35][INFO][tid=0x1f87d9300][solver] validated solution uid=phase8-relocation

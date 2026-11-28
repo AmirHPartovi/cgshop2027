@@ -1,0 +1,3 @@
+tier	rank	winner	algorithm_id	attempted_trials	attempted_instances	valid_feasible_solutions	valid_instance_coverage	instance_coverage_rate	feasible_solution_rate	median_ratio_to_best_known_feasible	geometric_mean_ratio_to_best_known_feasible	timeout_rate	error_rate	median_valid_wall_seconds	median_valid_peak_memory_bytes
+LIGHT	1	true	hybrid	2	2	2	2	1.0	1.0	1.0	1.0	0.0	0.0	1.8361103330007609	33759232.0
+HEAVY	1	true	hybrid	1	1	0	0	0.0	0.0	null	null	1.0	0.0	null	null

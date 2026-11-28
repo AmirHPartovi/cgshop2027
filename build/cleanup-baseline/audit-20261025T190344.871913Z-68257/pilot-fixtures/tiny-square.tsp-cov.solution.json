@@ -1,0 +1,8 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-square",
+  "tours": [
+    {"x": [0,0,1,1], "y": [0,1,1,0]}
+  ],
+  "meta": {"algorithm_implementation": "tsp-cov","candidate_source": "tsp-cov","cooperative_search_budget_cap_seconds": "8.000000","effective_route_assignment_scope": "single_route","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","requested_algorithm": "tsp-cov","requested_route_assignment_scope": "single_route"}
+}

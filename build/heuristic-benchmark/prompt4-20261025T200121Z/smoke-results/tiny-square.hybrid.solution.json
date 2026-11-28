@@ -1,0 +1,8 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-square",
+  "tours": [
+    {"x": [0,1,1,0], "y": [0,0,1,1]}
+  ],
+  "meta": {"algorithm_implementation": "partition","candidate_generation_order": "partition,frederickson,mstc","candidate_source": "partition","constructive_makespan": "4","cooperative_search_budget_cap_seconds": "8.000000","effective_route_assignment_scope": "multi_cutter_partition","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","improvement_status": "no_strict_makespan_improvement","internal_validation_status": "passed","lns_accepted_moves_with_total_increase": "0","lns_candidates_evaluated": "0","lns_final_makespan": "4","lns_final_total_route_length": "4","lns_improved": "false","lns_infeasible_candidates": "0","lns_initial_makespan": "4","lns_initial_total_route_length": "4","lns_iterations_completed": "0","lns_moves_accepted": "0","lns_runtime_seconds": "0.000009","lns_termination_reason": "single_cutter","official_validation_status": "not_requested","optimality_proved": "false","portfolio_attempted_builders": "3","portfolio_failed_builders": "0","portfolio_selected_algorithm": "partition","requested_algorithm": "hybrid","requested_route_assignment_scope": "multi_cutter_partition","runtime_seconds": "0.001211","solver_completion_status": "feasible_not_proven","solver_mode": "heuristic","termination_reason": "heuristic search completed without an optimality proof"}
+}

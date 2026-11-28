@@ -1,0 +1,9 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "phase8-staircase",
+  "tours": [
+    {"x": [0,0,1,1,2,2,0], "y": [0,7,7,0,0,3,3]},
+    {"x": [2,2,3,3,4,4,5,5,6,6,7,7,2], "y": [4,5,5,0,0,3,3,0,0,1,1,0,0]}
+  ],
+  "meta": {"algorithm_implementation": "region-partition","candidate_source": "region-partition","constructive_makespan": "28","cooperative_search_budget_cap_seconds": "8.000000","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","improvement_status": "no_strict_makespan_improvement","lns_accepted_moves_with_total_increase": "0","lns_candidates_evaluated": "251","lns_final_makespan": "28","lns_final_total_route_length": "52","lns_improved": "false","lns_infeasible_candidates": "0","lns_initial_makespan": "28","lns_initial_total_route_length": "52","lns_iterations_completed": "250","lns_moves_accepted": "0","lns_runtime_seconds": "0.003273","lns_termination_reason": "iteration_limit","portfolio_selected_algorithm": "region-partition","requested_algorithm": "hybrid"}
+}

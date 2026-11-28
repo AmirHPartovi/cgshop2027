@@ -1,0 +1,767 @@
+{
+  "official_dependency": "cgshop2027-pyutils",
+  "official_verification_skipped": false,
+  "instances_checked": 5,
+  "candidates_checked": 52,
+  "official_checks": 52,
+  "agreements": 52,
+  "mismatches": 0,
+  "internal_valid_candidates": 22,
+  "internal_invalid_candidates": 30,
+  "official_valid_candidates": 22,
+  "official_invalid_candidates": 30,
+  "cases_by_name": {
+    "empty-tour": 5,
+    "generated": 5,
+    "nonrectilinear-edge": 5,
+    "outside-region-trajectory": 5,
+    "overlapping-cutter-trajectories": 3,
+    "repeated-closing-point": 5,
+    "swept-cutter-coverage": 5,
+    "turns-and-implicit-closure": 4,
+    "uncovered-region": 5,
+    "wrong-cutter-count": 5,
+    "wrong-instance-uid": 5
+  },
+  "results": [
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "generated",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.generated.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 40,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 40,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "outside-region-trajectory",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.outside-region-trajectory.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 72,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 72,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "turns-and-implicit-closure",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.turns-and-implicit-closure.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 40,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 40,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "swept-cutter-coverage",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.swept-cutter-coverage.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 40,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 40,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "overlapping-cutter-trajectories",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.overlapping-cutter-trajectories.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 114,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 114,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "wrong-instance-uid",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.wrong-instance-uid.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: instance_uid mismatch",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution is for instance 'differential-wrong-uid', but was checked against 'phase8-relocation'."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "wrong-cutter-count",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.wrong-cutter-count.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: wrong number of tours",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution has 1 tour, but the instance calls for exactly 2.",
+        "The region is not covered: 24 cells are never swept, for example the cell at (0, 4)."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "nonrectilinear-edge",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.nonrectilinear-edge.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The edge from (0, 0) to (1, 1) is not orthogonal. All edges must be either horizontal or vertical. [type=value_error, input_value={'x': [0, 1], 'y': [0, 1]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "uncovered-region",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.uncovered-region.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: region is not covered",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The region is not covered: 60 cells are never swept, for example the cell at (0, 0)."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "repeated-closing-point",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.repeated-closing-point.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The point (0, 0) at index 31 is immediately repeated by the first point; the tour is closed implicitly, and a point may only be revisited later on. [type=value_error, input_value={'x': [0, 1, 2, 3, 4, 5, ...2, 2, 2, 2, 3, 3, 3, 0]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-relocation.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-relocation.instance.json",
+      "case": "empty-tour",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-relocation.empty-tour.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: empty tour",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, A tour must consist of at least one point. [type=value_error, input_value={'x': [], 'y': []}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "generated",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.generated.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 28,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 28,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "outside-region-trajectory",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.outside-region-trajectory.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 56,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 56,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "turns-and-implicit-closure",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.turns-and-implicit-closure.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 28,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 28,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "swept-cutter-coverage",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.swept-cutter-coverage.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 28,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 28,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "overlapping-cutter-trajectories",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.overlapping-cutter-trajectories.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 92,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 92,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "wrong-instance-uid",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.wrong-instance-uid.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: instance_uid mismatch",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution is for instance 'differential-wrong-uid', but was checked against 'phase8-staircase'."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "wrong-cutter-count",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.wrong-cutter-count.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: wrong number of tours",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution has 1 tour, but the instance calls for exactly 2.",
+        "The region is not covered: 20 cells are never swept, for example the cell at (4, 2)."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "nonrectilinear-edge",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.nonrectilinear-edge.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The edge from (0, 0) to (1, 1) is not orthogonal. All edges must be either horizontal or vertical. [type=value_error, input_value={'x': [0, 1], 'y': [0, 1]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "uncovered-region",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.uncovered-region.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: region is not covered",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The region is not covered: 40 cells are never swept, for example the cell at (0, 0)."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "repeated-closing-point",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.repeated-closing-point.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The point (0, 0) at index 21 is immediately repeated by the first point; the tour is closed implicitly, and a point may only be revisited later on. [type=value_error, input_value={'x': [0, 1, 2, 3, 4, 5, ...1, 1, 2, 2, 2, 2, 2, 0]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/phase8-staircase.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/phase8-staircase.instance.json",
+      "case": "empty-tour",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/phase8-staircase.empty-tour.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: empty tour",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, A tour must consist of at least one point. [type=value_error, input_value={'x': [], 'y': []}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "generated",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.generated.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 6,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 6,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "outside-region-trajectory",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.outside-region-trajectory.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 30,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 30,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "turns-and-implicit-closure",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.turns-and-implicit-closure.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 6,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 6,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "swept-cutter-coverage",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.swept-cutter-coverage.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 6,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 6,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "overlapping-cutter-trajectories",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.overlapping-cutter-trajectories.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 54,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 54,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "wrong-instance-uid",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.wrong-instance-uid.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: instance_uid mismatch",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution is for instance 'differential-wrong-uid', but was checked against 'tiny-hole-multicutter'."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "wrong-cutter-count",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.wrong-cutter-count.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: wrong number of tours",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution has 1 tour, but the instance calls for exactly 2.",
+        "The region is not covered: 3 cells are never swept, for example the cell at (0, 2)."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "nonrectilinear-edge",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.nonrectilinear-edge.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The edge from (0, 0) to (1, 1) is not orthogonal. All edges must be either horizontal or vertical. [type=value_error, input_value={'x': [0, 1], 'y': [0, 1]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "uncovered-region",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.uncovered-region.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: region is not covered",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The region is not covered: 8 cells are never swept, for example the cell at (0, 0)."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "repeated-closing-point",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.repeated-closing-point.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The point (0, 0) at index 5 is immediately repeated by the first point; the tour is closed implicitly, and a point may only be revisited later on. [type=value_error, input_value={'x': [0, 1, 2, 2, 0, 0], 'y': [0, 0, 0, 1, 1, 0]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-hole-multicutter.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-hole-multicutter.instance.json",
+      "case": "empty-tour",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-hole-multicutter.empty-tour.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: empty tour",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, A tour must consist of at least one point. [type=value_error, input_value={'x': [], 'y': []}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-single.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-single.instance.json",
+      "case": "generated",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-single.generated.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 0,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 0,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-single.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-single.instance.json",
+      "case": "outside-region-trajectory",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-single.outside-region-trajectory.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 22,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 22,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-single.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-single.instance.json",
+      "case": "swept-cutter-coverage",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-single.swept-cutter-coverage.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 0,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 0,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-single.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-single.instance.json",
+      "case": "wrong-instance-uid",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-single.wrong-instance-uid.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: instance_uid mismatch",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution is for instance 'differential-wrong-uid', but was checked against 'tiny-single'."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-single.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-single.instance.json",
+      "case": "wrong-cutter-count",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-single.wrong-cutter-count.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: wrong number of tours",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution has 2 tours, but the instance calls for exactly 1."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-single.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-single.instance.json",
+      "case": "nonrectilinear-edge",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-single.nonrectilinear-edge.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The edge from (0, 0) to (1, 1) is not orthogonal. All edges must be either horizontal or vertical. [type=value_error, input_value={'x': [0, 1], 'y': [0, 1]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-single.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-single.instance.json",
+      "case": "uncovered-region",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-single.uncovered-region.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: region is not covered",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The region is not covered: 1 cells are never swept, for example the cell at (0, 0)."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-single.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-single.instance.json",
+      "case": "repeated-closing-point",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-single.repeated-closing-point.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The point (0, 0) at index 0 is immediately repeated by the point at index 1; the tour is closed implicitly, and a point may only be revisited later on. [type=value_error, input_value={'x': [0, 0], 'y': [0, 0]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-single.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-single.instance.json",
+      "case": "empty-tour",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-single.empty-tour.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: empty tour",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, A tour must consist of at least one point. [type=value_error, input_value={'x': [], 'y': []}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "generated",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.generated.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 4,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 4,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "outside-region-trajectory",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.outside-region-trajectory.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 26,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 26,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "turns-and-implicit-closure",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.turns-and-implicit-closure.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 4,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 4,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "swept-cutter-coverage",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.swept-cutter-coverage.solution.json",
+      "internal_valid": true,
+      "internal_makespan": 4,
+      "internal_error": null,
+      "official_valid": true,
+      "official_makespan": 4,
+      "official_errors": [],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "wrong-instance-uid",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.wrong-instance-uid.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: instance_uid mismatch",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution is for instance 'differential-wrong-uid', but was checked against 'tiny-square'."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "wrong-cutter-count",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.wrong-cutter-count.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: wrong number of tours",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The solution has 2 tours, but the instance calls for exactly 1."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "nonrectilinear-edge",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.nonrectilinear-edge.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The edge from (0, 0) to (1, 1) is not orthogonal. All edges must be either horizontal or vertical. [type=value_error, input_value={'x': [0, 1], 'y': [0, 1]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "uncovered-region",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.uncovered-region.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: region is not covered",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "The region is not covered: 4 cells are never swept, for example the cell at (0, 0)."
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "repeated-closing-point",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.repeated-closing-point.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: tour contains a non-rectilinear edge",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, The point (0, 0) at index 4 is immediately repeated by the first point; the tour is closed implicitly, and a point may only be revisited later on. [type=value_error, input_value={'x': [0, 1, 1, 0, 0], 'y': [0, 0, 1, 1, 0]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    },
+    {
+      "instance": "tests/fixtures/instances/tiny-square.instance.json",
+      "saved_instance": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/instances/tiny-square.instance.json",
+      "case": "empty-tour",
+      "candidate": "build/pyutils-differential/differential-20261025T174207.979531Z-95557/candidates/tiny-square.empty-tour.solution.json",
+      "internal_valid": false,
+      "internal_makespan": null,
+      "internal_error": "invalid solution: empty tour",
+      "official_valid": false,
+      "official_makespan": null,
+      "official_errors": [
+        "1 validation error for CGSHOP2027Solution\ntours.0\n  Value error, A tour must consist of at least one point. [type=value_error, input_value={'x': [], 'y': []}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+      ],
+      "agrees": true
+    }
+  ]
+}

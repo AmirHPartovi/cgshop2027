@@ -1,0 +1,2 @@
+rank_by_median_valid_wall	algorithm_id	attempted_trials	valid_feasible_solutions	feasible_solution_rate	invalid_solution_count	median_valid_wall_seconds	mean_valid_wall_seconds	median_valid_cpu_seconds	median_valid_peak_memory_bytes	median_wall_seconds	mean_wall_seconds	median_cpu_seconds	mean_cpu_seconds	median_peak_memory_bytes	mean_peak_memory_bytes	timeout_rate	valid_solutions_per_wall_second
+1	hybrid	4	3	0.75	0	2.425926083000377	2.0733688336664877	2.3	34242560.0	3.035351645999981	4.065397208500144	2.87	3.895	48168960.0	251183104.0	0.25	0.1844838183171526

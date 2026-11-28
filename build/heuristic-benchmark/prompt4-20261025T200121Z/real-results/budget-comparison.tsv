@@ -1,0 +1,2 @@
+timeout_seconds	memory_limit_mib	algorithm_id	valid_feasible_solutions	feasible_solution_rate	median_ratio_to_best_known	median_makespan
+10.0	2048	hybrid	2	0.6666666666666666	1.0	42474.0

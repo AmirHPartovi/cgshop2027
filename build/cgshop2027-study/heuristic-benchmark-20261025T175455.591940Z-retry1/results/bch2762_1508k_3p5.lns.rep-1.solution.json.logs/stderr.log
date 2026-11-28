@@ -1,0 +1,5 @@
+[2026-10-25T21:29:32][INFO][tid=0x1f87d9300][solver] algorithm=lns effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T21:29:32][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/bch2762_1508k_3p5.instance.json
+[2026-10-25T21:29:33][INFO][tid=0x1f87d9300][reader] loaded uid=bch2762_1508k_3p5 region_cells=1507788 cutters=3
+[2026-10-25T21:29:40][WARN][tid=0x1f87d9300][solver] requested algorithm exceeded its cooperative deadline; using partition fallback
+solver hard wall-clock deadline exceeded

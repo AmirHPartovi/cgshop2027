@@ -1,0 +1,7 @@
+[2026-10-25T21:36:40][INFO][tid=0x1f87d9300][solver] algorithm=connected-growth effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T21:36:40][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/bva2144_58k_1d5.instance.json
+[2026-10-25T21:36:40][INFO][tid=0x1f87d9300][reader] loaded uid=bva2144_58k_1d5 region_cells=57819 cutters=1
+[2026-10-25T21:36:48][WARN][tid=0x1f87d9300][solver] requested algorithm exceeded its cooperative deadline; using partition fallback
+[2026-10-25T21:36:48][INFO][tid=0x1f87d9300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cgshop2027-study/heuristic-benchmark-20261025T175455.591940Z-retry1/results/bva2144_58k_1d5.connected-growth.solution.json tours=1
+[2026-10-25T21:36:48][INFO][tid=0x1f87d9300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cgshop2027-study/heuristic-benchmark-20261025T175455.591940Z-retry1/results/bva2144_58k_1d5.connected-growth.solution.json
+[2026-10-25T21:36:48][INFO][tid=0x1f87d9300][solver] validated solution uid=bva2144_58k_1d5

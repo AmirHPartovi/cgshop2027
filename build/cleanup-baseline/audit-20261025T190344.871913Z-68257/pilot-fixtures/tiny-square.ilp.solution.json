@@ -1,0 +1,8 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-square",
+  "tours": [
+    {"x": [0,1,1,0], "y": [0,0,1,1]}
+  ],
+  "meta": {"algorithm_implementation": "partition","candidate_source": "partition_fallback","cooperative_search_budget_cap_seconds": "8.000000","effective_route_assignment_scope": "multi_cutter_partition","execution_status": "COMPLETED","fallback_algorithm": "partition","fallback_reason": "KONT process exited with code 2","finalization_reserve_seconds": "2.000000","ilp_backend": "partition-fallback","ip_kont_assignment_constraint_count": "2","ip_kont_binary_variable_count": "2","ip_kont_column_count": "2","ip_kont_constraint_count": "3","ip_kont_continuous_variable_count": "1","ip_kont_exact_for_original_objective": "false","ip_kont_load_constraint_count": "1","ip_kont_model": "vertical_column_assignment_surrogate","ip_kont_process_exit_code": "2","ip_kont_raw_status": "UNKNOWN","ip_kont_runtime_seconds": "0.012527","ip_kont_solver_log": "KONT v7.2.4. Build date Mar 14 2025\n2026-10-25 22:37:19 [INFO] checks license for KONT v7.2.4 20250314\n2026-10-25 22:37:19 [WARN] no license files in current working folder: /Users/amirpartovi/Desktop/Codes/cgshop2027\n2026-10-25 22:37:19 [INFO] uses license in binary folder: /Applications/kont72/bin\n2026-10-25 22:37:19 [ERROR] Invalid MAC address of license: 76:74:D1:0F:5A:19\n\n  [ERROR] Fail to initialize KONT command-line tool\n","ip_kont_status": "ERROR","ip_kont_termination_reason": "KONT process exited with code 2","ip_kont_variable_count": "3","requested_algorithm": "ilp","requested_route_assignment_scope": "multi_cutter_partition"}
+}

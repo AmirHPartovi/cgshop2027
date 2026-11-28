@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "solver_mode": "heuristic",
+  "candidate_exists": true,
+  "candidate_solution_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/heuristic-benchmark/prompt4-20261025T200121Z/smoke-results/phase8-relocation.hybrid.solution.json",
+  "internal_validation_status": "passed",
+  "official_validation_status": "not_requested",
+  "solver_completion_status": "feasible_not_proven",
+  "optimality_proved": false,
+  "optimality_model": null,
+  "optimality_objective": null,
+  "algorithm_implementation": "frederickson",
+  "candidate_source": "frederickson",
+  "runtime_seconds": 0.010040,
+  "termination_reason": "heuristic search completed without an optimality proof"
+}

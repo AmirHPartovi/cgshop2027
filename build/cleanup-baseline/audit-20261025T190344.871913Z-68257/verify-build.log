@@ -1,0 +1,7 @@
+[ 70%] Built target cgshop_core
+[ 75%] Built target solver
+[ 82%] Built target test_geometry
+[ 85%] Built target test_algorithms
+[ 90%] Built target internal_solution_check
+[ 95%] Built target test_execution_control
+[100%] Built target test_io

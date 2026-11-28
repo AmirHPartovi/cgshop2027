@@ -1,0 +1,6 @@
+instance_uid	anchor-cover	balanced-greedy	boustrophedon	connected-growth	frederickson	hybrid	ilp	lns	local	mstc	partition	region-partition	stc	strip	tsp-cov
+phase8-relocation	100.0	46.0	68.0	38.0	38.0	38.0	40.0	38.0	38.0	62.0	40.0	42.0	118.0	60.0	68.0
+phase8-staircase	64.0	32.0	46.0	30.0	30.0	28.0	28.0	28.0	28.0	42.0	28.0	28.0	78.0	44.0	46.0
+tiny-hole-multicutter	10.0	8.0	12.0	6.0	8.0	6.0	6.0	6.0	6.0	6.0	6.0	6.0	14.0	6.0	8.0
+tiny-single	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+tiny-square	6.0	4.0	4.0	4.0	4.0	4.0	4.0	4.0	4.0	6.0	4.0	4.0	6.0	6.0	4.0

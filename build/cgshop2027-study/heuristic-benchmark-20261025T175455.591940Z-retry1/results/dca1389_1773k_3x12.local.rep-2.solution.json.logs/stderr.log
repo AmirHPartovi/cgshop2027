@@ -1,0 +1,4 @@
+[2026-10-25T21:38:47][INFO][tid=0x1f87d9300][solver] algorithm=local effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T21:38:47][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/dca1389_1773k_3x12.instance.json
+[2026-10-25T21:38:47][INFO][tid=0x1f87d9300][reader] loaded uid=dca1389_1773k_3x12 region_cells=1773108 cutters=3
+[2026-10-25T21:38:55][ERROR][tid=0x1f87d9300][solver] execution deadline reached or cancellation requested

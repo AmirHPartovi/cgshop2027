@@ -1,0 +1,8 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-square",
+  "tours": [
+    {"x": [0,1,0,0,1,0], "y": [0,0,0,1,1,1]}
+  ],
+  "meta": {"algorithm_implementation": "strip","candidate_source": "strip","cooperative_search_budget_cap_seconds": "8.000000","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","requested_algorithm": "strip"}
+}

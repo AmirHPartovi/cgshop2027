@@ -1,0 +1,136 @@
+dataset	instance_uid	tier	algorithm_id	attempted	completed_valid	timeout_with_valid_incumbent	timeout_no_solution	errors	official_valid	official_timeout	official_invalid	invalid_outputs	median_solver_wall_seconds_valid_trials	median_sampled_peak_process_tree_rss_bytes	resource_samples_missing
+real-contest	bgf4475_195k_3l3	LIGHT	anchor-cover	1	0	1	0	0	0	1	0	0	9.346795	35651584	0
+real-contest	bgf4475_195k_3l3	LIGHT	balanced-greedy	1	0	1	0	0	0	1	0	0	9.412122	35340288	0
+real-contest	bgf4475_195k_3l3	LIGHT	boustrophedon	1	1	0	0	0	1	0	0	0	0.841697	34226176	0
+real-contest	bgf4475_195k_3l3	LIGHT	connected-growth	1	0	1	0	0	0	1	0	0	9.495484	51658752	0
+real-contest	bgf4475_195k_3l3	LIGHT	frederickson	1	1	0	0	0	1	0	0	0	1.155290	49856512	0
+real-contest	bgf4475_195k_3l3	LIGHT	hybrid	2	0	2	0	0	0	2	0	0	9.497783	63094784	0
+real-contest	bgf4475_195k_3l3	LIGHT	ilp	1	1	0	0	0	1	0	0	0	1.607681	43663360	0
+real-contest	bgf4475_195k_3l3	LIGHT	lns	2	2	0	0	0	2	0	0	0	1.798729	49700864	0
+real-contest	bgf4475_195k_3l3	LIGHT	local	2	2	0	0	0	2	0	0	0	2.543616	39993344	0
+real-contest	bgf4475_195k_3l3	LIGHT	mstc	1	1	0	0	0	1	0	0	0	1.636975	47742976	0
+real-contest	bgf4475_195k_3l3	LIGHT	partition	1	1	0	0	0	1	0	0	0	1.130205	35487744	0
+real-contest	bgf4475_195k_3l3	LIGHT	region-partition	1	1	0	0	0	1	0	0	0	1.010478	34275328	0
+real-contest	bgf4475_195k_3l3	LIGHT	stc	1	1	0	0	0	1	0	0	0	1.706769	45629440	0
+real-contest	bgf4475_195k_3l3	LIGHT	strip	1	1	0	0	0	1	0	0	0	1.688952	35553280	0
+real-contest	bgf4475_195k_3l3	LIGHT	tsp-cov	1	1	0	0	0	1	0	0	0	1.245138	34258944	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	anchor-cover	1	0	0	1	0	0	0	0	0		940179456	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	balanced-greedy	1	0	0	1	0	0	0	0	0		550813696	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	boustrophedon	1	0	0	1	0	0	0	0	0		774160384	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	connected-growth	1	0	0	1	0	0	0	0	0		1739849728	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	frederickson	1	0	0	1	0	0	0	0	0		1552646144	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	hybrid	2	0	0	1	1	0	0	0	0		934150144	1
+real-contest	euronight0070000_8749k_3s12	HEAVY	ilp	1	0	0	0	1	0	0	0	0			1
+real-contest	euronight0070000_8749k_3s12	HEAVY	lns	2	0	0	2	0	0	0	0	0		1595416576	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	local	2	0	0	2	0	0	0	0	0		867688448	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	mstc	1	0	0	0	1	0	0	0	0			1
+real-contest	euronight0070000_8749k_3s12	HEAVY	partition	1	0	0	1	0	0	0	0	0		886767616	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	region-partition	1	0	0	1	0	0	0	0	0		949698560	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	stc	1	0	0	1	0	0	0	0	0		1480425472	0
+real-contest	euronight0070000_8749k_3s12	HEAVY	strip	1	0	0	0	1	0	0	0	0			1
+real-contest	euronight0070000_8749k_3s12	HEAVY	tsp-cov	1	0	0	1	0	0	0	0	0		775847936	0
+real-contest	fry33203_11k_1p4	LIGHT	anchor-cover	1	0	1	0	0	1	0	0	0	8.076329	5111808	0
+real-contest	fry33203_11k_1p4	LIGHT	balanced-greedy	1	1	0	0	0	1	0	0	0	0.220666	4014080	0
+real-contest	fry33203_11k_1p4	LIGHT	boustrophedon	1	1	0	0	0	1	0	0	0	0.072145	2080768	0
+real-contest	fry33203_11k_1p4	LIGHT	connected-growth	1	0	1	0	0	1	0	0	0	8.104272	6750208	0
+real-contest	fry33203_11k_1p4	LIGHT	frederickson	1	1	0	0	0	1	0	0	0	0.077206	2899968	0
+real-contest	fry33203_11k_1p4	LIGHT	hybrid	2	0	2	0	0	2	0	0	0	8.143439	7897088	0
+real-contest	fry33203_11k_1p4	LIGHT	ilp	1	1	0	0	0	1	0	0	0	0.073687	2818048	0
+real-contest	fry33203_11k_1p4	LIGHT	lns	2	2	0	0	0	2	0	0	0	0.148379	4046848	0
+real-contest	fry33203_11k_1p4	LIGHT	local	2	2	0	0	0	2	0	0	0	0.072124	2908160	0
+real-contest	fry33203_11k_1p4	LIGHT	mstc	1	1	0	0	0	1	0	0	0	0.072836	2965504	0
+real-contest	fry33203_11k_1p4	LIGHT	partition	1	1	0	0	0	1	0	0	0	0.073632	2899968	0
+real-contest	fry33203_11k_1p4	LIGHT	region-partition	1	1	0	0	0	1	0	0	0	0.072934	2932736	0
+real-contest	fry33203_11k_1p4	LIGHT	stc	1	1	0	0	0	1	0	0	0	0.074624	2736128	0
+real-contest	fry33203_11k_1p4	LIGHT	strip	1	1	0	0	0	1	0	0	0	0.071626	2949120	0
+real-contest	fry33203_11k_1p4	LIGHT	tsp-cov	1	1	0	0	0	1	0	0	0	0.079496	2785280	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	anchor-cover	1	0	1	0	0	1	0	0	0	8.795720	20774912	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	balanced-greedy	1	0	1	0	0	1	0	0	0	8.741984	20512768	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	boustrophedon	1	1	0	0	0	1	0	0	0	1.139969	17760256	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	connected-growth	1	0	1	0	0	1	0	0	0	8.717228	32555008	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	frederickson	1	1	0	0	0	1	0	0	0	1.686792	26968064	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	hybrid	2	0	2	0	0	2	0	0	0	8.756579	33619968	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	ilp	1	1	0	0	0	1	0	0	0	1.063148	22773760	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	lns	2	2	0	0	0	2	0	0	0	1.375338	28164096	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	local	2	2	0	0	0	2	0	0	0	1.569825	21135360	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	mstc	1	1	0	0	0	1	0	0	0	1.221902	27443200	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	partition	1	1	0	0	0	1	0	0	0	0.937262	20611072	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	region-partition	1	1	0	0	0	1	0	0	0	1.027398	17924096	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	stc	1	1	0	0	0	1	0	0	0	1.369444	24510464	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	strip	1	1	0	0	0	1	0	0	0	1.026033	21495808	0
+real-contest	pntset0040000_90k_2s3	MEDIUM	tsp-cov	1	1	0	0	0	1	0	0	0	1.557117	20709376	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	anchor-cover	1	1	0	0	0	1	0	0	0	0.073232		1
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	balanced-greedy	1	1	0	0	0	1	0	0	0	0.071742	2310144	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	boustrophedon	1	1	0	0	0	1	0	0	0	0.075197	2080768	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	connected-growth	1	1	0	0	0	1	0	0	0	0.075638	2703360	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	frederickson	1	1	0	0	0	1	0	0	0	0.073620	2392064	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	hybrid	2	2	0	0	0	2	0	0	0	0.071086	2801664	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	ilp	1	1	0	0	0	1	0	0	0	0.074968	3489792	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	lns	2	2	0	0	0	2	0	0	0	0.074739	2793472	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	local	2	2	0	0	0	2	0	0	0	0.073745	2539520	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	mstc	1	1	0	0	0	1	0	0	0	0.080907		1
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	partition	1	1	0	0	0	1	0	0	0	0.073126		1
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	region-partition	1	1	0	0	0	1	0	0	0	0.073155		1
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	stc	1	1	0	0	0	1	0	0	0	0.072758	2342912	0
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	strip	1	1	0	0	0	1	0	0	0	0.075242		1
+regression-fixture	phase8-relocation	REGRESSION_FIXTURE	tsp-cov	1	1	0	0	0	1	0	0	0	0.075472		1
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	anchor-cover	1	1	0	0	0	1	0	0	0	0.069846		1
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	balanced-greedy	1	1	0	0	0	1	0	0	0	0.072026	2293760	0
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	boustrophedon	1	1	0	0	0	1	0	0	0	0.072272	2277376	0
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	connected-growth	1	1	0	0	0	1	0	0	0	0.070701		1
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	frederickson	1	1	0	0	0	1	0	0	0	0.072395	2326528	0
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	hybrid	2	2	0	0	0	2	0	0	0	0.071577	2768896	0
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	ilp	1	1	0	0	0	1	0	0	0	0.073321	2899968	0
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	lns	2	2	0	0	0	2	0	0	0	0.075474	2736128	0
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	local	2	2	0	0	0	2	0	0	0	0.076112	2760704	0
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	mstc	1	1	0	0	0	1	0	0	0	0.078240	2375680	0
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	partition	1	1	0	0	0	1	0	0	0	0.070564		1
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	region-partition	1	1	0	0	0	1	0	0	0	0.083808		1
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	stc	1	1	0	0	0	1	0	0	0	0.077756		1
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	strip	1	1	0	0	0	1	0	0	0	0.075974		1
+regression-fixture	phase8-staircase	REGRESSION_FIXTURE	tsp-cov	1	1	0	0	0	1	0	0	0	0.072430		1
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	anchor-cover	1	1	0	0	0	1	0	0	0	0.072298		1
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	balanced-greedy	1	1	0	0	0	1	0	0	0	0.069763	2260992	0
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	boustrophedon	1	1	0	0	0	1	0	0	0	0.074253		1
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	connected-growth	1	1	0	0	0	1	0	0	0	0.073491	2342912	0
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	frederickson	1	1	0	0	0	1	0	0	0	0.072311		1
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	hybrid	2	2	0	0	0	2	0	0	0	0.078616	2605056	0
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	ilp	1	1	0	0	0	1	0	0	0	0.074156	3014656	0
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	lns	2	2	0	0	0	2	0	0	0	0.091471		2
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	local	2	2	0	0	0	2	0	0	0	0.072820	2539520	0
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	mstc	1	1	0	0	0	1	0	0	0	0.080222		1
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	partition	1	1	0	0	0	1	0	0	0	0.080520		1
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	region-partition	1	1	0	0	0	1	0	0	0	0.077440		1
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	stc	1	1	0	0	0	1	0	0	0	0.078242	2310144	0
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	strip	1	1	0	0	0	1	0	0	0	0.088634		1
+regression-fixture	tiny-hole-multicutter	REGRESSION_FIXTURE	tsp-cov	1	1	0	0	0	1	0	0	0	0.073404		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	anchor-cover	1	1	0	0	0	1	0	0	0	0.073864		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	balanced-greedy	1	1	0	0	0	1	0	0	0	0.078223		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	boustrophedon	1	1	0	0	0	1	0	0	0	0.078826		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	connected-growth	1	1	0	0	0	1	0	0	0	0.083417		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	frederickson	1	1	0	0	0	1	0	0	0	0.073416		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	hybrid	2	2	0	0	0	2	0	0	0	0.076762		2
+regression-fixture	tiny-single	REGRESSION_FIXTURE	ilp	1	1	0	0	0	1	0	0	0	0.082941	2080768	0
+regression-fixture	tiny-single	REGRESSION_FIXTURE	lns	2	2	0	0	0	2	0	0	0	0.071775		2
+regression-fixture	tiny-single	REGRESSION_FIXTURE	local	2	2	0	0	0	2	0	0	0	0.075899		2
+regression-fixture	tiny-single	REGRESSION_FIXTURE	mstc	1	1	0	0	0	1	0	0	0	0.073073		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	partition	1	1	0	0	0	1	0	0	0	0.069460		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	region-partition	1	1	0	0	0	1	0	0	0	0.073257		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	stc	1	1	0	0	0	1	0	0	0	0.080203	2064384	0
+regression-fixture	tiny-single	REGRESSION_FIXTURE	strip	1	1	0	0	0	1	0	0	0	0.071417		1
+regression-fixture	tiny-single	REGRESSION_FIXTURE	tsp-cov	1	1	0	0	0	1	0	0	0	0.075949		1
+regression-fixture	tiny-square	REGRESSION_FIXTURE	anchor-cover	1	1	0	0	0	1	0	0	0	0.073210		1
+regression-fixture	tiny-square	REGRESSION_FIXTURE	balanced-greedy	1	1	0	0	0	1	0	0	0	0.090880		1
+regression-fixture	tiny-square	REGRESSION_FIXTURE	boustrophedon	1	1	0	0	0	1	0	0	0	0.073991		1
+regression-fixture	tiny-square	REGRESSION_FIXTURE	connected-growth	1	1	0	0	0	1	0	0	0	0.071188		1
+regression-fixture	tiny-square	REGRESSION_FIXTURE	frederickson	1	1	0	0	0	1	0	0	0	0.075085		1
+regression-fixture	tiny-square	REGRESSION_FIXTURE	hybrid	2	2	0	0	0	2	0	0	0	0.070998		2
+regression-fixture	tiny-square	REGRESSION_FIXTURE	ilp	1	1	0	0	0	1	0	0	0	0.078026	2424832	0
+regression-fixture	tiny-square	REGRESSION_FIXTURE	lns	2	2	0	0	0	2	0	0	0	0.086883		2
+regression-fixture	tiny-square	REGRESSION_FIXTURE	local	2	2	0	0	0	2	0	0	0	0.072294		2
+regression-fixture	tiny-square	REGRESSION_FIXTURE	mstc	1	1	0	0	0	1	0	0	0	0.081216		1
+regression-fixture	tiny-square	REGRESSION_FIXTURE	partition	1	1	0	0	0	1	0	0	0	0.073646		1
+regression-fixture	tiny-square	REGRESSION_FIXTURE	region-partition	1	1	0	0	0	1	0	0	0	0.074199		1
+regression-fixture	tiny-square	REGRESSION_FIXTURE	stc	1	1	0	0	0	1	0	0	0	0.073826	2260992	0
+regression-fixture	tiny-square	REGRESSION_FIXTURE	strip	1	1	0	0	0	1	0	0	0	0.072703	2244608	0
+regression-fixture	tiny-square	REGRESSION_FIXTURE	tsp-cov	1	1	0	0	0	1	0	0	0	0.075691		1

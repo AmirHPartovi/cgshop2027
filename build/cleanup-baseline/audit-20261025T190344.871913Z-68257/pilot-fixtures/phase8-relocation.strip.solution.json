@@ -1,0 +1,9 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "phase8-relocation",
+  "tours": [
+    {"x": [0,1,2,3,4,5,6,7,8,9,0,0,1,2,3,4,5,6,7,8,9,0,0,1,2,3,4,5,6,7,0,0,1,0], "y": [0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,3,3,3]},
+    {"x": [2,3,4,5,6,7,0,0,1,2,3,4,5,0,0,1,2,3,4,5,0,0,1,2,3,0,0,1,2,3,0,0,1,0,0,1,2], "y": [3,3,3,3,3,3,3,4,4,4,4,4,4,4,5,5,5,5,5,5,5,6,6,6,6,6,7,7,7,7,7,8,8,8,9,9,9]}
+  ],
+  "meta": {"algorithm_implementation": "strip","candidate_source": "strip","cooperative_search_budget_cap_seconds": "8.000000","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","requested_algorithm": "strip"}
+}

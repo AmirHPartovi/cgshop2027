@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "20261025T190344.871913Z",
+  "branch": "main",
+  "head": "f57bf22a7d82b329a6fd39ee5d15a3b23885b502",
+  "git_status_short": [],
+  "cmake_cache": {
+    "CMAKE_BUILD_TYPE:STRING": "Release",
+    "CMAKE_CXX_COMPILER:FILEPATH": "/usr/bin/c++",
+    "KONT_CMD_EXECUTABLE:FILEPATH": "/Applications/kont72/bin/kont_cmd",
+    "Python3_EXECUTABLE:UNINITIALIZED": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python"
+  },
+  "python_version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "python_executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+  "official_pyutils_version": "0.2.0",
+  "machine": {
+    "physical_memory_bytes": 17179869184,
+    "cpu_count": 8
+  },
+  "inputs": [
+    {
+      "instance_uid": "fry33203_11k_1p4",
+      "kind": "real-contest",
+      "path": "data/instances/fry33203_11k_1p4.instance.json"
+    },
+    {
+      "instance_uid": "bgf4475_195k_3l3",
+      "kind": "real-contest",
+      "path": "data/instances/bgf4475_195k_3l3.instance.json"
+    },
+    {
+      "instance_uid": "euronight0070000_8749k_3s12",
+      "kind": "real-contest",
+      "path": "data/instances/euronight0070000_8749k_3s12.instance.json"
+    },
+    {
+      "instance_uid": "phase8-relocation",
+      "kind": "regression-fixture",
+      "path": "tests/fixtures/instances/phase8-relocation.instance.json"
+    },
+    {
+      "instance_uid": "phase8-staircase",
+      "kind": "regression-fixture",
+      "path": "tests/fixtures/instances/phase8-staircase.instance.json"
+    },
+    {
+      "instance_uid": "tiny-hole-multicutter",
+      "kind": "regression-fixture",
+      "path": "tests/fixtures/instances/tiny-hole-multicutter.instance.json"
+    },
+    {
+      "instance_uid": "tiny-single",
+      "kind": "regression-fixture",
+      "path": "tests/fixtures/instances/tiny-single.instance.json"
+    },
+    {
+      "instance_uid": "tiny-square",
+      "kind": "regression-fixture",
+      "path": "tests/fixtures/instances/tiny-square.instance.json"
+    }
+  ]
+}

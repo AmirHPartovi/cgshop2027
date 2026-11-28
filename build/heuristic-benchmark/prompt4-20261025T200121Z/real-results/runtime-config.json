@@ -1,0 +1,96 @@
+{
+  "schema_version": 2,
+  "requested": {
+    "solver_mode": "heuristic",
+    "global_run_deadline_seconds": null,
+    "per_instance_timeout_seconds": 10.0,
+    "per_algorithm_timeout_seconds": 10.0,
+    "ip_kont_timeout_seconds": 30.0,
+    "threads_per_solver": 1,
+    "benchmark_jobs": 1,
+    "memory_limit_mib": 2048,
+    "random_seed": 2027,
+    "algorithms": [
+      "hybrid"
+    ],
+    "algorithm_parameters": {
+      "lns_iterations": 250,
+      "lns_max_anchors": 5000,
+      "lns_max_move_anchors": 16,
+      "tsp_max_anchors": 3500,
+      "two_opt_passes": 12
+    },
+    "difficulty_tier_filter": [
+      "all"
+    ],
+    "exact_solving_policy": "ip_kont_surrogate",
+    "exact_solver_max_candidates": 0,
+    "exact_solver_exploratory_time_budget_seconds": 0.0,
+    "heuristic_portfolio": [
+      "frederickson",
+      "mstc"
+    ],
+    "randomized_repetitions": 1,
+    "output_directory": "build/heuristic-benchmark/prompt4-20261025T200121Z/real-results",
+    "overwrite_existing": false,
+    "logging_verbosity": "info",
+    "official_validation": true
+  },
+  "effective": {
+    "solver_mode": "heuristic",
+    "global_run_deadline_seconds": null,
+    "per_instance_timeout_seconds": 10.0,
+    "per_algorithm_timeout_seconds": 10.0,
+    "ip_kont_timeout_seconds": 30.0,
+    "threads_per_solver": 1,
+    "benchmark_jobs": 1,
+    "memory_limit_mib": 2048,
+    "random_seed": 2027,
+    "algorithms": [
+      "hybrid"
+    ],
+    "algorithm_parameters": {
+      "lns_iterations": 250,
+      "lns_max_anchors": 5000,
+      "lns_max_move_anchors": 16,
+      "tsp_max_anchors": 3500,
+      "two_opt_passes": 12
+    },
+    "difficulty_tier_filter": [
+      "all"
+    ],
+    "exact_solving_policy": "ip_kont_surrogate",
+    "exact_solver_max_candidates": 0,
+    "exact_solver_exploratory_time_budget_seconds": 0.0,
+    "heuristic_portfolio": [
+      "frederickson",
+      "mstc"
+    ],
+    "randomized_repetitions": 1,
+    "output_directory": "build/heuristic-benchmark/prompt4-20261025T200121Z/real-results",
+    "overwrite_existing": false,
+    "logging_verbosity": "info",
+    "official_validation": true
+  },
+  "automatic_adjustments": [],
+  "selected_instance_paths": [
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/fry33203_11k_1p4.instance.json",
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/bgf4475_195k_3l3.instance.json",
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/euronight0070000_8749k_3s12.instance.json"
+  ],
+  "instance_manifest": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/heuristic-benchmark/prompt4-20261025T200121Z/real-instance-manifest.tsv",
+  "instance_manifest_sha256": "8425e65abb5f121c359f4283d4bf9422c2e3708e788134681b7519e41155281a",
+  "instance_validation_timeout_seconds": 300.0,
+  "selected_algorithm_ids": [
+    "hybrid"
+  ],
+  "source_version_fingerprint": "6372ec34c0fca4f50218c9cc023daea8a0ef64dcb156f508173db32e9bb58e3a",
+  "executable_fingerprint_sha256": "f8ce28d42e0c3d754cbe80dc0b5ee633f3e4a45277e4c0895d1a7444c6b92730",
+  "effective_configuration_fingerprint": "9390596af99af8d0fe50dc524a4dc4b6df38f668f8d8c40e7328f4cb735fd34f",
+  "available_cpu_workers": 8,
+  "intended_max_active_solver_workers": 1,
+  "memory_enforcement": "sampled process-tree RSS watchdog",
+  "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+  "global_run_deadline_started_at": null,
+  "official_validation": "enabled"
+}

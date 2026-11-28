@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="520" viewBox="0 0 840 520">
+<rect width='100%' height='100%' fill='white'/>
+<text x='80' y='28' font-family='sans-serif' font-size='18'>Quality Vs Memory</text>
+<path d='M 80 55 V 445 H 810' fill='none' stroke='#333'/>
+<text x='420.0' y='500' text-anchor='middle' font-family='sans-serif'>Peak sampled process-tree RSS (bytes)</text>
+<text x='18' y='260.0' transform='rotate(-90 18 260.0)' text-anchor='middle' font-family='sans-serif'>Ratio to best feasible (lower is better)</text>
+<circle cx='198.84' cy='292.97' r='4' fill='#1f77b4'><title>balanced-greedy: x=2.31014e+06, ratio=1.2105</title></circle>
+<circle cx='80.00' cy='220.25' r='4' fill='#ff7f0e'><title>boustrophedon: x=2.08077e+06, ratio=1.7895</title></circle>
+<circle cx='402.56' cy='319.41' r='4' fill='#2ca02c'><title>connected-growth: x=2.70336e+06, ratio=1</title></circle>
+<circle cx='241.28' cy='319.41' r='4' fill='#d62728'><title>frederickson: x=2.39206e+06, ratio=1</title></circle>
+<circle cx='470.47' cy='319.41' r='4' fill='#9467bd'><title>hybrid: x=2.83443e+06, ratio=1</title></circle>
+<circle cx='436.51' cy='319.41' r='4' fill='#9467bd'><title>hybrid: x=2.7689e+06, ratio=1</title></circle>
+<circle cx='810.00' cy='312.80' r='4' fill='#8c564b'><title>ilp: x=3.48979e+06, ratio=1.0526</title></circle>
+<circle cx='394.07' cy='319.41' r='4' fill='#e377c2'><title>lns: x=2.68698e+06, ratio=1</title></circle>
+<circle cx='504.42' cy='319.41' r='4' fill='#e377c2'><title>lns: x=2.89997e+06, ratio=1</title></circle>
+<circle cx='453.49' cy='312.80' r='4' fill='#7f7f7f'><title>local: x=2.80166e+06, ratio=1.0526</title></circle>
+<circle cx='181.86' cy='319.41' r='4' fill='#7f7f7f'><title>local: x=2.27738e+06, ratio=1</title></circle>
+<circle cx='215.81' cy='55.00' r='4' fill='#17becf'><title>stc: x=2.34291e+06, ratio=3.1053</title></circle>
+<circle cx='190.35' cy='301.46' r='4' fill='#1f77b4'><title>balanced-greedy: x=2.29376e+06, ratio=1.1429</title></circle>
+<circle cx='181.86' cy='238.67' r='4' fill='#ff7f0e'><title>boustrophedon: x=2.27738e+06, ratio=1.6429</title></circle>
+<circle cx='207.33' cy='310.44' r='4' fill='#d62728'><title>frederickson: x=2.32653e+06, ratio=1.0714</title></circle>
+<circle cx='428.02' cy='319.41' r='4' fill='#9467bd'><title>hybrid: x=2.75251e+06, ratio=1</title></circle>
+<circle cx='445.00' cy='319.41' r='4' fill='#9467bd'><title>hybrid: x=2.78528e+06, ratio=1</title></circle>
+<circle cx='504.42' cy='319.41' r='4' fill='#8c564b'><title>ilp: x=2.89997e+06, ratio=1</title></circle>
+<circle cx='368.60' cy='319.41' r='4' fill='#e377c2'><title>lns: x=2.63782e+06, ratio=1</title></circle>
+<circle cx='470.47' cy='319.41' r='4' fill='#e377c2'><title>lns: x=2.83443e+06, ratio=1</title></circle>
+<circle cx='428.02' cy='319.41' r='4' fill='#7f7f7f'><title>local: x=2.75251e+06, ratio=1</title></circle>
+<circle cx='436.51' cy='319.41' r='4' fill='#7f7f7f'><title>local: x=2.7689e+06, ratio=1</title></circle>
+<circle cx='232.79' cy='256.61' r='4' fill='#bcbd22'><title>mstc: x=2.37568e+06, ratio=1.5</title></circle>
+<circle cx='173.37' cy='277.54' r='4' fill='#1f77b4'><title>balanced-greedy: x=2.26099e+06, ratio=1.3333</title></circle>
+<circle cx='215.81' cy='319.41' r='4' fill='#2ca02c'><title>connected-growth: x=2.34291e+06, ratio=1</title></circle>
+<circle cx='351.63' cy='319.41' r='4' fill='#9467bd'><title>hybrid: x=2.60506e+06, ratio=1</title></circle>
+<circle cx='351.63' cy='319.41' r='4' fill='#9467bd'><title>hybrid: x=2.60506e+06, ratio=1</title></circle>
+<circle cx='563.84' cy='319.41' r='4' fill='#8c564b'><title>ilp: x=3.01466e+06, ratio=1</title></circle>
+<circle cx='317.67' cy='319.41' r='4' fill='#7f7f7f'><title>local: x=2.53952e+06, ratio=1</title></circle>
+<circle cx='317.67' cy='319.41' r='4' fill='#7f7f7f'><title>local: x=2.53952e+06, ratio=1</title></circle>
+<circle cx='198.84' cy='151.95' r='4' fill='#17becf'><title>stc: x=2.31014e+06, ratio=2.3333</title></circle>
+<circle cx='258.26' cy='319.41' r='4' fill='#8c564b'><title>ilp: x=2.42483e+06, ratio=1</title></circle>
+<circle cx='173.37' cy='256.61' r='4' fill='#17becf'><title>stc: x=2.26099e+06, ratio=1.5</title></circle>
+<circle cx='164.88' cy='256.61' r='4' fill='#1f77b4'><title>strip: x=2.24461e+06, ratio=1.5</title></circle>
+<circle cx='80' cy='48' r='4' fill='#1f77b4'/><text x='89' y='52' font-family='sans-serif' font-size='11'>balanced-greedy</text>
+<circle cx='270' cy='48' r='4' fill='#ff7f0e'/><text x='279' y='52' font-family='sans-serif' font-size='11'>boustrophedon</text>
+<circle cx='460' cy='48' r='4' fill='#2ca02c'/><text x='469' y='52' font-family='sans-serif' font-size='11'>connected-growth</text>
+<circle cx='650' cy='48' r='4' fill='#d62728'/><text x='659' y='52' font-family='sans-serif' font-size='11'>frederickson</text>
+<circle cx='80' cy='66' r='4' fill='#9467bd'/><text x='89' y='70' font-family='sans-serif' font-size='11'>hybrid</text>
+<circle cx='270' cy='66' r='4' fill='#8c564b'/><text x='279' y='70' font-family='sans-serif' font-size='11'>ilp</text>
+<circle cx='460' cy='66' r='4' fill='#e377c2'/><text x='469' y='70' font-family='sans-serif' font-size='11'>lns</text>
+<circle cx='650' cy='66' r='4' fill='#7f7f7f'/><text x='659' y='70' font-family='sans-serif' font-size='11'>local</text>
+<circle cx='80' cy='84' r='4' fill='#bcbd22'/><text x='89' y='88' font-family='sans-serif' font-size='11'>mstc</text>
+<circle cx='270' cy='84' r='4' fill='#17becf'/><text x='279' y='88' font-family='sans-serif' font-size='11'>stc</text>
+<circle cx='460' cy='84' r='4' fill='#1f77b4'/><text x='469' y='88' font-family='sans-serif' font-size='11'>strip</text>
+</svg>

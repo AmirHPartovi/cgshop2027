@@ -1,0 +1,6 @@
+[2026-10-25T21:30:25][INFO][tid=0x1f87d9300][solver] algorithm=mstc effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T21:30:25][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/bgb4355_76k_2l3.instance.json
+[2026-10-25T21:30:25][INFO][tid=0x1f87d9300][reader] loaded uid=bgb4355_76k_2l3 region_cells=75540 cutters=2
+[2026-10-25T21:30:26][INFO][tid=0x1f87d9300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cgshop2027-study/heuristic-benchmark-20261025T175455.591940Z-retry1/results/bgb4355_76k_2l3.mstc.solution.json tours=2
+[2026-10-25T21:30:26][INFO][tid=0x1f87d9300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cgshop2027-study/heuristic-benchmark-20261025T175455.591940Z-retry1/results/bgb4355_76k_2l3.mstc.solution.json
+[2026-10-25T21:30:26][INFO][tid=0x1f87d9300][solver] validated solution uid=bgb4355_76k_2l3

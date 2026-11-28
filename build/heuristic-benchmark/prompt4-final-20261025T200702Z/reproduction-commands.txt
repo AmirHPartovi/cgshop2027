@@ -1,0 +1,7 @@
+Run from the repository root. These commands use saved verified contest-manifest rows and the complete regression-fixture directory.
+
+.venv/bin/python scripts/benchmark.py --config config/default.json --solver build/bin/solver --instance-manifest build/heuristic-benchmark/prompt4-final-20261025T200702Z/real-instance-manifest.tsv --algorithm hybrid --timeout 10 --repetitions 1 --jobs 1 --official --no-overwrite --output build/heuristic-benchmark/prompt4-final-20261025T200702Z/real-results
+
+.venv/bin/python scripts/benchmark.py --config config/default.json --solver build/bin/solver --instances tests/fixtures/instances --algorithm hybrid --timeout 10 --repetitions 1 --jobs 1 --official --no-overwrite --output build/heuristic-benchmark/prompt4-final-20261025T200702Z/smoke-results
+
+The HEAVY real-instance trial returns TIMEOUT_NO_SOLUTION. Its output, process logs, and failure row are preserved; benchmark.py returns nonzero because that trial did not produce a valid solution.

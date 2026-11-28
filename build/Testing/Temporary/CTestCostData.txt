@@ -1,0 +1,21 @@
+geometry 19 0.000138064
+algorithms 20 0.00197694
+io 19 0.000544678
+execution_control 19 0.000955807
+solution_metrics 19 0.00326266
+runtime_config 19 0.00270517
+instance_profiler 19 0.00351469
+solver_policy 22 0.00296127
+reference_comparison 19 0.0023213
+benchmark_resources 19 0.0950955
+benchmark_cli 18 0.0452296
+benchmark_reports 19 0.0163982
+visualization 19 0.00808035
+official_pyutils_compat 19 0.0344951
+auto_solve_cli 22 0.0813277
+runtime_config_cli 21 0.00462305
+contest_instance_classification 17 0.00995316
+solver_result 9 0.00522161
+decomposition 5 0.26543
+decomposition_official 1 0.199911
+---

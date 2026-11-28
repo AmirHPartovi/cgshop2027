@@ -1,0 +1,7 @@
+[2026-10-25T23:32:46][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/phase8-staircase.instance.json
+[2026-10-25T23:32:46][INFO][tid=0x1f87d9300][reader] loaded uid=phase8-staircase region_cells=40 cutters=2
+[2026-10-25T23:32:46][INFO][tid=0x1f87d9300][solver] algorithm=hybrid effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T23:32:46][INFO][tid=0x1f87d9300][solver.hybrid] starting candidate portfolio timeout=8.000000s
+[2026-10-25T23:32:46][INFO][tid=0x1f87d9300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/heuristic-benchmark/prompt4-20261025T200121Z/smoke-results/phase8-staircase.hybrid.solution.json tours=2
+[2026-10-25T23:32:46][INFO][tid=0x1f87d9300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/heuristic-benchmark/prompt4-20261025T200121Z/smoke-results/phase8-staircase.hybrid.solution.json
+[2026-10-25T23:32:46][INFO][tid=0x1f87d9300][solver] validated solution uid=phase8-staircase

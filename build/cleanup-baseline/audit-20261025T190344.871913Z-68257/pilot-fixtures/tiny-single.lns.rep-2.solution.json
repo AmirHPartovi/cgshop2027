@@ -1,0 +1,8 @@
+{
+  "content_type": "CGSHOP2027_Solution",
+  "instance_uid": "tiny-single",
+  "tours": [
+    {"x": [0], "y": [0]}
+  ],
+  "meta": {"algorithm_implementation": "frederickson","candidate_source": "frederickson","cooperative_search_budget_cap_seconds": "8.000000","effective_route_assignment_scope": "local_search_from_initial_tour","execution_status": "COMPLETED","finalization_reserve_seconds": "2.000000","lns_accepted_moves_with_total_increase": "0","lns_candidates_evaluated": "0","lns_final_makespan": "0","lns_final_total_route_length": "0","lns_improved": "false","lns_infeasible_candidates": "0","lns_initial_candidate_source": "frederickson","lns_initial_makespan": "0","lns_initial_total_route_length": "0","lns_iterations_completed": "0","lns_moves_accepted": "0","lns_runtime_seconds": "0.000011","lns_termination_reason": "single_cutter","requested_algorithm": "lns","requested_route_assignment_scope": "local_search_from_initial_tour"}
+}

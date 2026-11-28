@@ -1,0 +1,108 @@
+{
+  "requested": {
+    "global_run_deadline_seconds": null,
+    "per_instance_timeout_seconds": 10.0,
+    "per_algorithm_timeout_seconds": 10.0,
+    "ip_kont_timeout_seconds": 30.0,
+    "threads_per_solver": 1,
+    "benchmark_jobs": 2,
+    "memory_limit_mib": 2048,
+    "random_seed": 2027,
+    "algorithms": [
+      "strip",
+      "partition",
+      "local",
+      "anchor-cover",
+      "balanced-greedy",
+      "boustrophedon",
+      "stc",
+      "tsp-cov",
+      "frederickson",
+      "mstc",
+      "region-partition",
+      "ilp",
+      "connected-growth",
+      "lns",
+      "hybrid"
+    ],
+    "algorithm_parameters": {
+      "lns_iterations": 250,
+      "lns_max_anchors": 5000,
+      "lns_max_move_anchors": 16,
+      "tsp_max_anchors": 3500,
+      "two_opt_passes": 12
+    },
+    "difficulty_tier_filter": [
+      "all"
+    ],
+    "exact_solving_policy": "ip_kont_surrogate",
+    "exact_solver_max_candidates": 0,
+    "exact_solver_exploratory_time_budget_seconds": 0.0,
+    "heuristic_portfolio": [
+      "boustrophedon",
+      "stc",
+      "frederickson",
+      "mstc",
+      "region-partition",
+      "connected-growth",
+      "tsp-cov"
+    ],
+    "randomized_repetitions": 2,
+    "output_directory": "build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-fixtures",
+    "overwrite_existing": false,
+    "logging_verbosity": "info",
+    "official_validation": true
+  },
+  "effective": {
+    "global_run_deadline_seconds": null,
+    "per_instance_timeout_seconds": 10.0,
+    "per_algorithm_timeout_seconds": 10.0,
+    "ip_kont_timeout_seconds": 30.0,
+    "threads_per_solver": 1,
+    "benchmark_jobs": 2,
+    "memory_limit_mib": 2048,
+    "random_seed": 2027,
+    "algorithms": [
+      "local"
+    ],
+    "algorithm_parameters": {
+      "lns_iterations": 250,
+      "lns_max_anchors": 5000,
+      "lns_max_move_anchors": 16,
+      "tsp_max_anchors": 3500,
+      "two_opt_passes": 12
+    },
+    "difficulty_tier_filter": [
+      "all"
+    ],
+    "exact_solving_policy": "ip_kont_surrogate",
+    "exact_solver_max_candidates": 0,
+    "exact_solver_exploratory_time_budget_seconds": 0.0,
+    "heuristic_portfolio": [
+      "boustrophedon",
+      "stc",
+      "frederickson",
+      "mstc",
+      "region-partition",
+      "connected-growth",
+      "tsp-cov"
+    ],
+    "randomized_repetitions": 1,
+    "output_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-fixtures",
+    "overwrite_existing": false,
+    "logging_verbosity": "info",
+    "official_validation": true,
+    "cooperative_search_budget_cap_seconds": 8.0,
+    "finalization_reserve_seconds": 2.0,
+    "effective_solver_timeout_seconds": 10.0,
+    "effective_per_run_wall_clock_timeout_seconds": 10.0
+  },
+  "automatic_adjustments": [
+    "randomized_repetitions set to 1 for deterministic local",
+    "effective per-run wall-clock timeout is 10s",
+    "cooperative search reserves 2s for validation and output",
+    "seed for this repetition is 2027"
+  ],
+  "repetition_index": 1,
+  "memory_enforcement": "sampled process-tree RSS watchdog"
+}

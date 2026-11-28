@@ -1,0 +1,8 @@
+Repository scope inspected (no source edit made):
+
+- Build and tests: `CMakeLists.txt`, `tests/CMakeLists.txt`, all registered C++ and Python test sources, fixture README.
+- C++: `src/main.cpp`, all `src/core/*`, `src/io/*`, `src/utils/*`, and `src/algorithms/*`.
+- Configuration: `config/default.json`, `config/auto_policy.json`, `config/instance_profiler.json`.
+- Scripts: `runtime_config.py`, `benchmark.py`, `auto_solve.py`, `solver_policy.py`, `solve_all.py`, `run_all.sh`, `run_paper_algorithms.py`, `evaluate_all.py`, `ilp_coverage.py`, `profile_instances.py`, `differential_validate.py`, `validate.py`, `solution_metrics.py`, `reference_comparison.py`, `summarize_benchmark.py`, `analyze_results.py`, `visualize.py`, and visualization helpers.
+- Documentation: all `docs/architecture/*`, `docs/geometry-performance.md`, `docs/ilp-analysis.md`, `docs/results.md`, and `README.md`.
+- Data/cache state: tracked listings for `data/instances`, `data/test`, `tests/fixtures`, `build`, `.venv`; before/after worktree state; SHA-256 of nine pilot inputs and `data/test/master-table.tsv`.

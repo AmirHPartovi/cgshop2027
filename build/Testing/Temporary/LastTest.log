@@ -1,0 +1,437 @@
+Start testing: Oct 25 23:54 +0330
+----------------------------------------------------------
+1/20 Testing: geometry
+1/20 Test: geometry
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/test_geometry"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"geometry" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"geometry" end time: Oct 25 23:54 +0330
+"geometry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/20 Testing: algorithms
+2/20 Test: algorithms
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/test_algorithms"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"algorithms" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-square.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-square region_cells=4 cutters=1
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-hole-multicutter.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-hole-multicutter region_cells=8 cutters=2
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/phase8-relocation.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loaded uid=phase8-relocation region_cells=60 cutters=2
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/phase8-staircase.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loaded uid=phase8-staircase region_cells=40 cutters=2
+[2026-10-25T23:54:22][WARN][tid=0x1f87d9300] KONT surrogate unavailable or did not produce a feasible route; using the validated partition fallback (KONT process exited with code 2)
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][solver.hybrid] starting candidate portfolio timeout=1.000000s
+strip: passed
+partition: passed
+local: passed
+anchor-cover: passed
+balanced-greedy: passed
+boustrophedon: passed
+stc: passed
+tsp-cov: passed
+frederickson: passed
+mstc: passed
+region-partition: passed
+ilp: passed
+connected-growth: passed
+lns: passed
+hybrid: passed
+Summary: 15 algorithms passed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"algorithms" end time: Oct 25 23:54 +0330
+"algorithms" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/20 Testing: io
+3/20 Test: io
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/test_io"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"io" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-single.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-single region_cells=1 cutters=1
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-square.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-square region_cells=4 cutters=1
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-hole-multicutter.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-hole-multicutter region_cells=8 cutters=2
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/invalid/invalid-content-type.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/invalid/malformed.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/invalid/missing-inner-boundaries.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/invalid/self-intersecting.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/invalid/fractional-coordinate.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/invalid/overlapping-holes.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/does-not-exist.instance.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][writer] writing output=/var/folders/w5/1mkrqmbs53lg9vy__m6vlyhh0000gn/T/cgshop2027-test-io-12253129450833.solution.json tours=1
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][writer] solution write complete output=/var/folders/w5/1mkrqmbs53lg9vy__m6vlyhh0000gn/T/cgshop2027-test-io-12253129450833.solution.json
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][writer] writing output=/var/folders/w5/1mkrqmbs53lg9vy__m6vlyhh0000gn/T/cgshop2027-test-io-12253129774833-roundtrip.solution.json tours=1
+[2026-10-25T23:54:22][INFO][tid=0x1f87d9300][writer] solution write complete output=/var/folders/w5/1mkrqmbs53lg9vy__m6vlyhh0000gn/T/cgshop2027-test-io-12253129774833-roundtrip.solution.json
+canonical instance/solution validation, coverage, closed length, escaping, and malformed input checks passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"io" end time: Oct 25 23:54 +0330
+"io" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/20 Testing: execution_control
+4/20 Test: execution_control
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/test_execution_control"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"execution_control" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"execution_control" end time: Oct 25 23:54 +0330
+"execution_control" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/20 Testing: decomposition
+5/20 Test: decomposition
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/test_decomposition"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"decomposition" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-single.instance.json
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-single region_cells=1 cutters=1
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-square.instance.json
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-square region_cells=4 cutters=1
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-hole-multicutter.instance.json
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-hole-multicutter region_cells=8 cutters=2
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/phase8-staircase.instance.json
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loaded uid=phase8-staircase region_cells=40 cutters=2
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-square.instance.json
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-square region_cells=4 cutters=1
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-hole-multicutter.instance.json
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-hole-multicutter region_cells=8 cutters=2
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-single.instance.json
+[2026-10-25T23:54:24][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-single region_cells=1 cutters=1
+decomposition: passed
+<end of output>
+Test time =   1.33 sec
+----------------------------------------------------------
+Test Passed.
+"decomposition" end time: Oct 25 23:54 +0330
+"decomposition" time elapsed: 00:00:01
+----------------------------------------------------------
+
+6/20 Testing: solution_metrics
+6/20 Test: solution_metrics
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_solution_metrics.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"solution_metrics" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"solution_metrics" end time: Oct 25 23:54 +0330
+"solution_metrics" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/20 Testing: runtime_config
+7/20 Test: runtime_config
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_runtime_config.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"runtime_config" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_config" end time: Oct 25 23:54 +0330
+"runtime_config" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/20 Testing: solver_result
+8/20 Test: solver_result
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_solver_result.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"solver_result" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"solver_result" end time: Oct 25 23:54 +0330
+"solver_result" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/20 Testing: instance_profiler
+9/20 Test: instance_profiler
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_instance_profiler.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"instance_profiler" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"instance_profiler" end time: Oct 25 23:54 +0330
+"instance_profiler" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/20 Testing: solver_policy
+10/20 Test: solver_policy
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_solver_policy.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"solver_policy" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+OK
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"solver_policy" end time: Oct 25 23:54 +0330
+"solver_policy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/20 Testing: reference_comparison
+11/20 Test: reference_comparison
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_reference_comparison.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"reference_comparison" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"reference_comparison" end time: Oct 25 23:54 +0330
+"reference_comparison" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/20 Testing: benchmark_resources
+12/20 Test: benchmark_resources
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_benchmark_resources.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"benchmark_resources" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+....
+----------------------------------------------------------------------
+Ran 4 tests in 1.735s
+
+OK
+<end of output>
+Test time =   1.81 sec
+----------------------------------------------------------
+Test Passed.
+"benchmark_resources" end time: Oct 25 23:54 +0330
+"benchmark_resources" time elapsed: 00:00:01
+----------------------------------------------------------
+
+13/20 Testing: benchmark_cli
+13/20 Test: benchmark_cli
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_benchmark_cli.py" "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/solver"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"benchmark_cli" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.722s
+
+OK
+<end of output>
+Test time =   0.81 sec
+----------------------------------------------------------
+Test Passed.
+"benchmark_cli" end time: Oct 25 23:54 +0330
+"benchmark_cli" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/20 Testing: benchmark_reports
+14/20 Test: benchmark_reports
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_benchmark_reports.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"benchmark_reports" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.229s
+
+OK
+<end of output>
+Test time =   0.31 sec
+----------------------------------------------------------
+Test Passed.
+"benchmark_reports" end time: Oct 25 23:54 +0330
+"benchmark_reports" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/20 Testing: visualization
+15/20 Test: visualization
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_visualization.py" "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/internal_solution_check"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"visualization" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.097s
+
+OK
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"visualization" end time: Oct 25 23:54 +0330
+"visualization" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/20 Testing: official_pyutils_compat
+16/20 Test: official_pyutils_compat
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_pyutils_compat.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"official_pyutils_compat" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.280s
+
+OK
+<end of output>
+Test time =   0.66 sec
+----------------------------------------------------------
+Test Passed.
+"official_pyutils_compat" end time: Oct 25 23:54 +0330
+"official_pyutils_compat" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/20 Testing: decomposition_official
+17/20 Test: decomposition_official
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_decomposition_official.py" "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/test_decomposition"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"decomposition_official" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.152s
+
+OK
+<end of output>
+Test time =   0.20 sec
+----------------------------------------------------------
+Test Passed.
+"decomposition_official" end time: Oct 25 23:54 +0330
+"decomposition_official" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/20 Testing: contest_instance_classification
+18/20 Test: contest_instance_classification
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_contest_instance_classification.py"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"contest_instance_classification" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"contest_instance_classification" end time: Oct 25 23:54 +0330
+"contest_instance_classification" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/20 Testing: auto_solve_cli
+19/20 Test: auto_solve_cli
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_auto_solve_cli.py" "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/solver"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"auto_solve_cli" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+......
+----------------------------------------------------------------------
+Ran 6 tests in 1.739s
+
+OK
+<end of output>
+Test time =   1.79 sec
+----------------------------------------------------------
+Test Passed.
+"auto_solve_cli" end time: Oct 25 23:54 +0330
+"auto_solve_cli" time elapsed: 00:00:01
+----------------------------------------------------------
+
+20/20 Testing: runtime_config_cli
+20/20 Test: runtime_config_cli
+Command: "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_runtime_config_cli.py" "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/solver" "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-square.instance.json"
+Directory: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/tests
+"runtime_config_cli" start time: Oct 25 23:54 +0330
+Output:
+----------------------------------------------------------
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.049s
+
+OK
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"runtime_config_cli" end time: Oct 25 23:54 +0330
+"runtime_config_cli" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 25 23:54 +0330

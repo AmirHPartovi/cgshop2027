@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="520" viewBox="0 0 840 520">
+<rect width='100%' height='100%' fill='white'/>
+<text x='80' y='28' font-family='sans-serif' font-size='18'>Runtime Vs Instance Size</text>
+<path d='M 80 55 V 445 H 810' fill='none' stroke='#333'/>
+<text x='420.0' y='500' text-anchor='middle' font-family='sans-serif'>Estimated anchor count (input-size proxy)</text>
+<text x='18' y='260.0' transform='rotate(-90 18 260.0)' text-anchor='middle' font-family='sans-serif'>Wall time (seconds; lower is better)</text>
+<circle cx='810.00' cy='166.13' r='4' fill='#1f77b4'><title>hybrid: x=60, ratio=0.08539</title></circle>
+<circle cx='562.54' cy='179.43' r='4' fill='#1f77b4'><title>hybrid: x=40, ratio=0.081318</title></circle>
+<circle cx='166.61' cy='55.00' r='4' fill='#1f77b4'><title>hybrid: x=8, ratio=0.11942</title></circle>
+<circle cx='80.00' cy='196.37' r='4' fill='#1f77b4'><title>hybrid: x=1, ratio=0.076129</title></circle>
+<circle cx='117.12' cy='172.30' r='4' fill='#1f77b4'><title>hybrid: x=4, ratio=0.083501</title></circle>
+<circle cx='80' cy='48' r='4' fill='#1f77b4'/><text x='89' y='52' font-family='sans-serif' font-size='11'>hybrid</text>
+</svg>

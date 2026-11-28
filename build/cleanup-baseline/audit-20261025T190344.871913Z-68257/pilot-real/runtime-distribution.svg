@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="710">
+<rect width='100%' height='100%' fill='white'/>
+<text x='24' y='28' font-family='sans-serif' font-size='18'>Runtime distributions and timeout counts</text>
+<text x='24' y='65' font-family='sans-serif' font-size='12'>anchor-cover</text>
+<path d='M 616.3 60 H 718.4 M 616.3 55 V 65 M 718.4 55 V 65' stroke='#4c78a8'/><rect x='649.1' y='52' width='51.0' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 681.8 51 V 69' stroke='#102a43' stroke-width='2'/><text x='730' y='65' font-family='sans-serif' font-size='12'>median 9.35s, Q1-Q3 8.71-9.7s (n=3); timeouts=3</text>
+<text x='24' y='107' font-family='sans-serif' font-size='12'>balanced-greedy</text>
+<path d='M 211.4 102 H 720.0 M 211.4 97 V 107 M 720.0 97 V 107' stroke='#4c78a8'/><rect x='448.3' y='94' width='254.3' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 685.2 93 V 111' stroke='#102a43' stroke-width='2'/><text x='730' y='107' font-family='sans-serif' font-size='12'>median 9.41s, Q1-Q3 4.82-9.75s (n=3); timeouts=2</text>
+<text x='24' y='149' font-family='sans-serif' font-size='12'>boustrophedon</text>
+<path d='M 203.7 144 H 717.7 M 203.7 139 V 149 M 717.7 139 V 149' stroke='#4c78a8'/><rect x='223.6' y='136' width='257.0' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 243.4 135 V 153' stroke='#102a43' stroke-width='2'/><text x='730' y='149' font-family='sans-serif' font-size='12'>median 0.842s, Q1-Q3 0.457-5.44s (n=3); timeouts=1</text>
+<text x='24' y='191' font-family='sans-serif' font-size='12'>connected-growth</text>
+<path d='M 617.8 186 H 717.3 M 617.8 181 V 191 M 717.3 181 V 191' stroke='#4c78a8'/><rect x='653.6' y='178' width='49.8' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 689.5 177 V 195' stroke='#102a43' stroke-width='2'/><text x='730' y='191' font-family='sans-serif' font-size='12'>median 9.5s, Q1-Q3 8.8-9.77s (n=3); timeouts=3</text>
+<text x='24' y='233' font-family='sans-serif' font-size='12'>frederickson</text>
+<path d='M 204.0 228 H 717.4 M 204.0 223 V 233 M 717.4 223 V 233' stroke='#4c78a8'/><rect x='231.8' y='220' width='256.7' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 259.6 219 V 237' stroke='#102a43' stroke-width='2'/><text x='730' y='233' font-family='sans-serif' font-size='12'>median 1.16s, Q1-Q3 0.616-5.6s (n=3); timeouts=1</text>
+<text x='24' y='275' font-family='sans-serif' font-size='12'>hybrid</text>
+<path d='M 617.5 270 H 717.9 M 617.5 265 V 275 M 717.9 265 V 275' stroke='#4c78a8'/><rect x='622.1' y='262' width='68.2' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 688.9 261 V 279' stroke='#102a43' stroke-width='2'/><text x='730' y='275' font-family='sans-serif' font-size='12'>median 9.48s, Q1-Q3 8.19-9.51s (n=5); timeouts=5</text>
+<text x='24' y='317' font-family='sans-serif' font-size='12'>ilp</text>
+<path d='M 203.8 312 H 282.9 M 203.8 307 V 317 M 282.9 307 V 317' stroke='#4c78a8'/><rect x='223.6' y='304' width='39.5' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 243.3 303 V 321' stroke='#102a43' stroke-width='2'/><text x='730' y='317' font-family='sans-serif' font-size='12'>median 0.841s, Q1-Q3 0.457-1.22s (n=2); timeouts=0</text>
+<text x='24' y='359' font-family='sans-serif' font-size='12'>lns</text>
+<path d='M 203.8 354 H 719.8 M 203.8 349 V 359 M 719.8 349 V 359' stroke='#4c78a8'/><rect x='230.2' y='346' width='382.3' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 292.7 345 V 363' stroke='#102a43' stroke-width='2'/><text x='730' y='359' font-family='sans-serif' font-size='12'>median 1.8s, Q1-Q3 0.586-8s (n=6); timeouts=2</text>
+<text x='24' y='401' font-family='sans-serif' font-size='12'>local</text>
+<path d='M 203.6 396 H 625.1 M 203.6 391 V 401 M 625.1 391 V 401' stroke='#4c78a8'/><rect x='234.4' y='388' width='316.8' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 331.1 387 V 405' stroke='#102a43' stroke-width='2'/><text x='730' y='401' font-family='sans-serif' font-size='12'>median 2.54s, Q1-Q3 0.667-6.81s (n=6); timeouts=2</text>
+<text x='24' y='443' font-family='sans-serif' font-size='12'>mstc</text>
+<path d='M 203.8 438 H 284.4 M 203.8 433 V 443 M 284.4 433 V 443' stroke='#4c78a8'/><rect x='223.9' y='430' width='40.3' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 244.1 429 V 447' stroke='#102a43' stroke-width='2'/><text x='730' y='443' font-family='sans-serif' font-size='12'>median 0.855s, Q1-Q3 0.464-1.25s (n=2); timeouts=0</text>
+<text x='24' y='485' font-family='sans-serif' font-size='12'>partition</text>
+<path d='M 203.8 480 H 719.7 M 203.8 475 V 485 M 719.7 475 V 485' stroke='#4c78a8'/><rect x='231.0' y='472' width='257.9' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 258.3 471 V 489' stroke='#102a43' stroke-width='2'/><text x='730' y='485' font-family='sans-serif' font-size='12'>median 1.13s, Q1-Q3 0.602-5.61s (n=3); timeouts=1</text>
+<text x='24' y='527' font-family='sans-serif' font-size='12'>region-partition</text>
+<path d='M 203.8 522 H 717.0 M 203.8 517 V 527 M 717.0 517 V 527' stroke='#4c78a8'/><rect x='227.9' y='514' width='256.6' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 252.1 513 V 531' stroke='#102a43' stroke-width='2'/><text x='730' y='527' font-family='sans-serif' font-size='12'>median 1.01s, Q1-Q3 0.542-5.52s (n=3); timeouts=1</text>
+<text x='24' y='569' font-family='sans-serif' font-size='12'>stc</text>
+<path d='M 203.8 564 H 719.2 M 203.8 559 V 569 M 719.2 559 V 569' stroke='#4c78a8'/><rect x='245.9' y='556' width='257.7' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 288.0 555 V 573' stroke='#102a43' stroke-width='2'/><text x='730' y='569' font-family='sans-serif' font-size='12'>median 1.71s, Q1-Q3 0.891-5.89s (n=3); timeouts=1</text>
+<text x='24' y='611' font-family='sans-serif' font-size='12'>strip</text>
+<path d='M 203.7 606 H 287.1 M 203.7 601 V 611 M 287.1 601 V 611' stroke='#4c78a8'/><rect x='224.5' y='598' width='41.7' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 245.4 597 V 615' stroke='#102a43' stroke-width='2'/><text x='730' y='611' font-family='sans-serif' font-size='12'>median 0.88s, Q1-Q3 0.476-1.28s (n=2); timeouts=0</text>
+<text x='24' y='653' font-family='sans-serif' font-size='12'>tsp-cov</text>
+<path d='M 204.1 648 H 716.8 M 204.1 643 V 653 M 716.8 643 V 653' stroke='#4c78a8'/><rect x='234.1' y='640' width='256.4' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 264.2 639 V 657' stroke='#102a43' stroke-width='2'/><text x='730' y='653' font-family='sans-serif' font-size='12'>median 1.25s, Q1-Q3 0.662-5.64s (n=3); timeouts=1</text>
+</svg>

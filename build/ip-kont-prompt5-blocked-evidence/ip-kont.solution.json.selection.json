@@ -1,0 +1,122 @@
+{
+  "effective": {
+    "algorithms_to_run": [],
+    "exact_method_available": false,
+    "exact_method_reason": "the verified exact closed-tour IP-KONT model is not implemented",
+    "exact_method_status": "unavailable",
+    "mode_available": false,
+    "mode_dispatch": "unavailable_exact_model",
+    "requested_policy": "ip-kont",
+    "solver_completion_status": "unavailable",
+    "solver_mode": "ip-kont"
+  },
+  "process": {
+    "child_process_tree_cpu_seconds": 0.0,
+    "exit_code": 1,
+    "limit_error": null,
+    "peak_process_tree_rss_bytes": null,
+    "process_tree_cpu_sample_count": 1,
+    "process_tree_rss_sample_count": 0,
+    "stderr": "[2026-10-25T23:41:56][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-square.instance.json\n[2026-10-25T23:41:56][INFO][tid=0x1f87d9300][reader] loaded uid=tiny-square region_cells=4 cutters=1\n[2026-10-25T23:41:56][ERROR][tid=0x1f87d9300][solver] ip-kont mode unavailable: the verified exact closed-tour IP-KONT model is not implemented; legacy ilp is a surrogate",
+    "stdout": "",
+    "termination_reason": "process_exited",
+    "wall_seconds": 0.07216775000051712
+  },
+  "requested": {
+    "instance": "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-square.instance.json",
+    "output": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/ip-kont-prompt5-blocked-evidence/ip-kont.solution.json",
+    "solver_mode": "ip-kont"
+  },
+  "runtime_configuration": {
+    "automatic_adjustments": [],
+    "effective": {
+      "algorithm_parameters": {
+        "lns_iterations": 250,
+        "lns_max_anchors": 5000,
+        "lns_max_move_anchors": 16,
+        "tsp_max_anchors": 3500,
+        "two_opt_passes": 12
+      },
+      "algorithms": [
+        "hybrid"
+      ],
+      "benchmark_jobs": 1,
+      "difficulty_tier_filter": [
+        "all"
+      ],
+      "exact_solver_exploratory_time_budget_seconds": 0.0,
+      "exact_solver_max_candidates": 0,
+      "exact_solving_policy": "ip_kont_surrogate",
+      "global_run_deadline_seconds": null,
+      "heuristic_portfolio": [
+        "frederickson",
+        "mstc"
+      ],
+      "ip_kont_timeout_seconds": 30.0,
+      "logging_verbosity": "info",
+      "memory_limit_mib": 2048,
+      "official_validation": false,
+      "output_directory": "build/results",
+      "overwrite_existing": false,
+      "per_algorithm_timeout_seconds": 10.0,
+      "per_instance_timeout_seconds": 10.0,
+      "random_seed": 2027,
+      "randomized_repetitions": 1,
+      "solver_mode": "heuristic",
+      "threads_per_solver": 1
+    },
+    "requested": {
+      "algorithm_parameters": {
+        "lns_iterations": 250,
+        "lns_max_anchors": 5000,
+        "lns_max_move_anchors": 16,
+        "tsp_max_anchors": 3500,
+        "two_opt_passes": 12
+      },
+      "algorithms": [
+        "hybrid"
+      ],
+      "benchmark_jobs": 1,
+      "difficulty_tier_filter": [
+        "all"
+      ],
+      "exact_solver_exploratory_time_budget_seconds": 0.0,
+      "exact_solver_max_candidates": 0,
+      "exact_solving_policy": "ip_kont_surrogate",
+      "global_run_deadline_seconds": null,
+      "heuristic_portfolio": [
+        "frederickson",
+        "mstc"
+      ],
+      "ip_kont_timeout_seconds": 30.0,
+      "logging_verbosity": "info",
+      "memory_limit_mib": 2048,
+      "official_validation": false,
+      "output_directory": "build/results",
+      "overwrite_existing": false,
+      "per_algorithm_timeout_seconds": 10.0,
+      "per_instance_timeout_seconds": 10.0,
+      "random_seed": 2027,
+      "randomized_repetitions": 1,
+      "solver_mode": "heuristic",
+      "threads_per_solver": 1
+    }
+  },
+  "schema_version": 1,
+  "solver_result": {
+    "algorithm_implementation": "ip-kont",
+    "candidate_exists": false,
+    "candidate_solution_path": null,
+    "candidate_source": "",
+    "internal_validation_status": "not_run",
+    "official_validation_status": "not_requested",
+    "optimality_model": null,
+    "optimality_objective": null,
+    "optimality_proved": false,
+    "runtime_seconds": 0.001007,
+    "schema_version": 1,
+    "solver_completion_status": "unavailable",
+    "solver_mode": "ip-kont",
+    "termination_reason": "the verified exact closed-tour IP-KONT model is not implemented; legacy ilp is a surrogate"
+  }
+}

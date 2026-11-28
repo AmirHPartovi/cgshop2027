@@ -1,0 +1,85 @@
+{
+  "requested": {
+    "solver_mode": "heuristic",
+    "global_run_deadline_seconds": null,
+    "per_instance_timeout_seconds": 10.0,
+    "per_algorithm_timeout_seconds": 10.0,
+    "ip_kont_timeout_seconds": 30.0,
+    "threads_per_solver": 1,
+    "benchmark_jobs": 1,
+    "memory_limit_mib": 2048,
+    "random_seed": 2027,
+    "algorithms": [
+      "hybrid"
+    ],
+    "algorithm_parameters": {
+      "lns_iterations": 250,
+      "lns_max_anchors": 5000,
+      "lns_max_move_anchors": 16,
+      "tsp_max_anchors": 3500,
+      "two_opt_passes": 12
+    },
+    "difficulty_tier_filter": [
+      "all"
+    ],
+    "exact_solving_policy": "ip_kont_surrogate",
+    "exact_solver_max_candidates": 0,
+    "exact_solver_exploratory_time_budget_seconds": 0.0,
+    "heuristic_portfolio": [
+      "frederickson",
+      "mstc"
+    ],
+    "randomized_repetitions": 1,
+    "output_directory": "build/heuristic-benchmark/prompt4-final-20261025T200702Z/real-results",
+    "overwrite_existing": false,
+    "logging_verbosity": "info",
+    "official_validation": true
+  },
+  "effective": {
+    "solver_mode": "heuristic",
+    "global_run_deadline_seconds": null,
+    "per_instance_timeout_seconds": 10.0,
+    "per_algorithm_timeout_seconds": 10.0,
+    "ip_kont_timeout_seconds": 30.0,
+    "threads_per_solver": 1,
+    "benchmark_jobs": 1,
+    "memory_limit_mib": 2048,
+    "random_seed": 2027,
+    "algorithms": [
+      "hybrid"
+    ],
+    "algorithm_parameters": {
+      "lns_iterations": 250,
+      "lns_max_anchors": 5000,
+      "lns_max_move_anchors": 16,
+      "tsp_max_anchors": 3500,
+      "two_opt_passes": 12
+    },
+    "difficulty_tier_filter": [
+      "all"
+    ],
+    "exact_solving_policy": "ip_kont_surrogate",
+    "exact_solver_max_candidates": 0,
+    "exact_solver_exploratory_time_budget_seconds": 0.0,
+    "heuristic_portfolio": [
+      "frederickson",
+      "mstc"
+    ],
+    "randomized_repetitions": 1,
+    "output_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/heuristic-benchmark/prompt4-final-20261025T200702Z/real-results",
+    "overwrite_existing": false,
+    "logging_verbosity": "info",
+    "official_validation": true,
+    "cooperative_search_budget_cap_seconds": 8.0,
+    "finalization_reserve_seconds": 2.0,
+    "effective_solver_timeout_seconds": 10.0,
+    "effective_per_run_wall_clock_timeout_seconds": 10.0
+  },
+  "automatic_adjustments": [
+    "effective per-run wall-clock timeout is 10s",
+    "cooperative search reserves 2s for validation and output",
+    "seed for this repetition is 2027"
+  ],
+  "repetition_index": 1,
+  "memory_enforcement": "sampled process-tree RSS watchdog"
+}

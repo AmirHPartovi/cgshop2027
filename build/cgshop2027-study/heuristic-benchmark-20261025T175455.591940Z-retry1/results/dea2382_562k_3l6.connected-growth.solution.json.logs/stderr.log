@@ -1,0 +1,5 @@
+[2026-10-25T21:43:37][INFO][tid=0x1f87d9300][solver] algorithm=connected-growth effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T21:43:37][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/dea2382_562k_3l6.instance.json
+[2026-10-25T21:43:38][INFO][tid=0x1f87d9300][reader] loaded uid=dea2382_562k_3l6 region_cells=562212 cutters=3
+[2026-10-25T21:43:45][WARN][tid=0x1f87d9300][solver] requested algorithm exceeded its cooperative deadline; using partition fallback
+solver hard wall-clock deadline exceeded

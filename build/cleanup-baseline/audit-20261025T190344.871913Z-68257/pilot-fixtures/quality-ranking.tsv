@@ -1,0 +1,16 @@
+rank	algorithm_id	attempted_trials	valid_feasible_solutions	officially_validated_solutions	certified_optimal_solutions	feasible_solution_rate	timeout_rate	error_rate	median_makespan	mean_makespan	median_ratio_to_best_known_feasible	mean_ratio_to_best_known_feasible	geometric_mean_ratio_to_best_known_feasible	worst_ratio_to_best_known_feasible	p95_ratio_to_best_known_feasible	certified_optimum_comparison_instance_count	median_ratio_to_certified_optimum	exact_agreement_instance_count	median_additive_difference_from_optimum	mean_additive_difference_from_optimum	median_relative_difference_from_optimum	mean_relative_difference_from_optimum	ratio_instance_denominator
+1	hybrid	10	10	10	0	1.0	0.0	0.0	6.0	15.2	1.0	1.0	1.0	1.0	1.0	0	null	0	null	null	null	null	4
+2	lns	10	10	10	0	1.0	0.0	0.0	6.0	15.2	1.0	1.0	1.0	1.0	1.0	0	null	0	null	null	null	null	4
+3	local	10	10	10	0	1.0	0.0	0.0	6.0	15.4	1.0	1.0	1.0	1.0	1.0	0	null	0	null	null	null	null	4
+4	ilp	5	5	5	0	1.0	0.0	0.0	6.0	15.6	1.0	1.013157894736842	1.01290589497996	1.0526315789473684	1.0447368421052632	0	null	0	null	null	null	null	4
+5	partition	5	5	5	0	1.0	0.0	0.0	6.0	15.6	1.0	1.013157894736842	1.01290589497996	1.0526315789473684	1.0447368421052632	0	null	0	null	null	null	null	4
+6	connected-growth	5	5	5	0	1.0	0.0	0.0	6.0	15.6	1.0	1.0178571428571428	1.0173978273092248	1.0714285714285714	1.0607142857142855	0	null	0	null	null	null	null	4
+7	region-partition	5	5	5	0	1.0	0.0	0.0	6.0	16.0	1.0	1.0263157894736843	1.0253365135777102	1.105263157894737	1.0894736842105264	0	null	0	null	null	null	null	4
+8	frederickson	5	5	5	0	1.0	0.0	0.0	8.0	16.0	1.0357142857142856	1.1011904761904763	1.0932651139290934	1.3333333333333333	1.294047619047619	0	null	0	null	null	null	null	4
+9	balanced-greedy	5	5	5	0	1.0	0.0	0.0	8.0	18.0	1.1766917293233083	1.1716791979949874	1.1654032628133082	1.3333333333333333	1.3149122807017544	0	null	0	null	null	null	null	4
+10	mstc	5	5	5	0	1.0	0.0	0.0	6.0	23.2	1.5	1.4078947368421053	1.3841962003182624	1.631578947368421	1.6118421052631577	0	null	0	null	null	null	null	4
+11	strip	5	5	5	0	1.0	0.0	0.0	6.0	23.2	1.5357142857142856	1.412593984962406	1.388955684404331	1.5789473684210527	1.5778195488721805	0	null	0	null	null	null	null	4
+12	tsp-cov	5	5	5	0	1.0	0.0	0.0	8.0	25.2	1.4880952380952381	1.4414160401002505	1.4070708413090272	1.7894736842105263	1.7674812030075189	0	null	0	null	null	null	null	4
+13	boustrophedon	5	5	5	0	1.0	0.0	0.0	12.0	26.0	1.7161654135338344	1.6080827067669172	1.5571798598142208	2.0	1.9684210526315788	0	null	0	null	null	null	null	4
+14	anchor-cover	5	5	5	0	1.0	0.0	0.0	10.0	36.0	1.9761904761904763	2.0209899749373434	1.9692215902857164	2.6315789473684212	2.579699248120301	0	null	0	null	null	null	null	4
+15	stc	5	5	5	0	1.0	0.0	0.0	14.0	43.2	2.5595238095238093	2.431077694235589	2.345717763163909	3.1052631578947367	3.057330827067669	0	null	0	null	null	null	null	4

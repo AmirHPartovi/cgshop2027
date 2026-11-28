@@ -1,0 +1,8 @@
+command	exit_code	result
+"cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DPython3_EXECUTABLE=""$PWD/.venv/bin/python"""	0	configure succeeded
+cmake --build build --parallel 8	0	Release build succeeded
+ctest --test-dir build --output-on-failure	0	17 passed; 0 failed; 0 skipped
+.venv/bin/python scripts/differential_validate.py --instances tests/fixtures/instances --solver build/bin/solver --internal-checker build/bin/internal_solution_check --results-root build/cleanup-baseline/audit-20261025T190344.871913Z-68257/differential-results --timeout 10	0	5 instances; 52 candidates/checks; 52 agreements; 0 mismatches
+.venv/bin/python scripts/benchmark.py --config build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-real-config.json --instance-manifest build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-real-instance-manifest.tsv --output build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-real	1	54 trials; 31 completed official successes; runner exit 1 due retained timeout/error rows
+.venv/bin/python scripts/benchmark.py --config build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-real-config.json --instance-manifest build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-medium-instance-manifest.tsv --output build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-medium	0	18/18 trials complete; 18 official validations passed
+.venv/bin/python scripts/benchmark.py --config build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-fixture-config.json --instances tests/fixtures/instances --output build/cleanup-baseline/audit-20261025T190344.871913Z-68257/pilot-fixtures	0	90/90 trials complete; 90 official validations passed

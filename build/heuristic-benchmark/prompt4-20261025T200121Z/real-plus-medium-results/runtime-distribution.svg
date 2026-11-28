@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180">
+<rect width='100%' height='100%' fill='white'/>
+<text x='24' y='28' font-family='sans-serif' font-size='18'>Runtime distributions and timeout counts</text>
+<text x='24' y='65' font-family='sans-serif' font-size='12'>hybrid</text>
+<path d='M 207.9 60 H 720.0 M 207.9 55 V 65 M 720.0 55 V 65' stroke='#4c78a8'/><rect x='306.4' y='52' width='162.5' height='16' fill='#9ecae9' stroke='#4c78a8'/><path d='M 362.2 51 V 69' stroke='#102a43' stroke-width='2'/><text x='730' y='65' font-family='sans-serif' font-size='12'>median 3.13s, Q1-Q3 2.05-5.19s (n=4); timeouts=1</text>
+</svg>

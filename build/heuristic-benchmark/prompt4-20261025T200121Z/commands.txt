@@ -1,0 +1,1 @@
+.venv/bin/python scripts/benchmark.py --config config/default.json --solver build/bin/solver --instance-manifest <run>/real-instance-manifest.tsv --algorithm hybrid --timeout 10 --repetitions 1 --jobs 1 --official --no-overwrite --output <run>/real-results

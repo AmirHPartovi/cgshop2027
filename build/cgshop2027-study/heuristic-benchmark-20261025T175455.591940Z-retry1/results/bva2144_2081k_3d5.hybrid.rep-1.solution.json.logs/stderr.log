@@ -1,0 +1,8 @@
+[2026-10-25T21:35:52][INFO][tid=0x1f87d9300][solver] algorithm=hybrid effective_timeout=10.000000s cooperative_search_cap=8.000000s finalization_reserve=2.000000s
+[2026-10-25T21:35:52][INFO][tid=0x1f87d9300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/bva2144_2081k_3d5.instance.json
+[2026-10-25T21:35:53][INFO][tid=0x1f87d9300][reader] loaded uid=bva2144_2081k_3d5 region_cells=2081484 cutters=3
+[2026-10-25T21:35:53][INFO][tid=0x1f87d9300][solver.hybrid] starting candidate portfolio timeout=8.000000s
+[2026-10-25T21:36:00][WARN][tid=0x1f87d9300][solver.hybrid] deadline reached; retaining the best validated incumbent
+[2026-10-25T21:36:00][WARN][tid=0x1f87d9300][solver.hybrid] portfolio produced no validated candidate; falling back to partition
+[2026-10-25T21:36:00][WARN][tid=0x1f87d9300][solver] requested algorithm exceeded its cooperative deadline; using partition fallback
+solver hard wall-clock deadline exceeded
