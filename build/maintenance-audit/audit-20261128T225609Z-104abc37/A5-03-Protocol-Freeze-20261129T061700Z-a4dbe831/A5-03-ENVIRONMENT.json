@@ -1,0 +1,41 @@
+{
+  "a4_provenance_baseline": "2c293ce87ea9141644c4346e45ec18418fc8336f",
+  "execution_head": "06bd8db7cd1606439c183ad10a9212fd9f1a7a83",
+  "hardware": {
+    "available_memory_at_inspection_bytes": 3101933568,
+    "available_memory_at_inspection_gib": 2.8889007568359375,
+    "cpu_model": "Apple M1 Pro",
+    "logical_cores": 8,
+    "physical_cores": 8,
+    "physical_memory_bytes": 17179869184,
+    "physical_memory_gib": 16.0,
+    "storage_free_bytes": 114034049024,
+    "storage_total_bytes": 494384795648
+  },
+  "inspection_timestamp": "2026-11-29T02:50:10.397427+00:00",
+  "license": {
+    "KONT_LICENSE_DIR": "/Applications/kont72/bin",
+    "kont_initialization": "FAIL_TO_INITIALIZE",
+    "license_status": "NOT_CONFIRMED"
+  },
+  "operating_system": {
+    "build": "26B131",
+    "machine": "arm64",
+    "name": "macOS",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "product_version": "27.2.1"
+  },
+  "repository_root": "/Users/amirpartovi/Desktop/Codes/cgshop2027",
+  "software": {
+    "cgshop2027_pyutils_distribution": "0.2.0",
+    "cgshop2027_pyutils_module": "0.1.0",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "other_python_solver_packages": "none among checked highspy,pyscipopt,gurobipy,pulp,ortools,cvxpy",
+    "python_executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "python_version": "3.13.0",
+    "solver_executables": [
+      "/Applications/kont72/bin/kont_cmd"
+    ]
+  }
+}

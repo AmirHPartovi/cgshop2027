@@ -1,0 +1,2 @@
+test	command	status
+P2 focused suite	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B tests/test_rooted_flow.py	PASS

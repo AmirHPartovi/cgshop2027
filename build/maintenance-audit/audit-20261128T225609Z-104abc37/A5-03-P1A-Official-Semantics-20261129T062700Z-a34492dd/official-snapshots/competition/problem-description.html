@@ -1,0 +1,133 @@
+
+
+
+
+    
+        <h1 style="text-align: center;">Multi-Robot Lawn Mowing for Polyominoes</h1>
+
+<p>
+    We are happy to announce the Ninth Computational Geometry Challenge, as part of CG Week 2027 in Bangalore, India.
+</p>
+<p>
+    As in previous years, the objective will be to compute good solutions to instances of a difficult geometric optimization problem. The specific problem chosen for the 2027 Challenge is Lawn Mowing for Polyominoes with a small number of cutters, as follows.
+</p>
+
+<h3> Description </h3>
+<figure style="max-width: 40%; float: right;">
+  <center><img style='max-width: 85%' src='/content_management/media/cgshop_2027_problem_description_example' alt='An example polyomino region (light green & light orange), a small polyomino cutter with center (gray), a (suboptimal) pair of valid tours (dark green and orange) and the region it covers (light blue).'></center>
+  <figcaption style="text-align: center;">An example polyomino region (light green & light orange), a small polyomino cutter with center (gray), a (suboptimal) pair of valid tours (dark green and orange) and the region it covers (light blue).</figcaption>
+  <p style="text-align: center;"></p>
+</figure>
+<figure style="max-width: 40%; float: right; clear: right;">
+  <center><img style='max-width: 85%' src='/content_management/media/cgshop_2027_problem_description_animation' alt='An animation showing a solution with three square cutters.'></center>
+  <figcaption style="text-align: center;">An animation showing a solution with three square cutters.</figcaption>
+  <p style="text-align: center;"></p>
+</figure>
+
+<p>
+Given a polyomino region \(R\) (the “lawn”), a polyomino \(C\) with some identified center \(c\) (the “cutter”), and a number \(k\) (the “swarm size”) of available cutters, this year's challenge problem asks for cutting the lawn with a swarm of k cutters as quickly as possible.
+</p>
+
+<p>
+More formally, we need to find a feasible set of \(k\) closed rectilinear trajectories \(T_i, i=1,\ldots,k\): For each point \(t \in T_i\) on one of the trajectories, placing the center of \(C\) at \(t\) covers a subset \(\tau_t(C)\) of points in \(R\). For a set \(S=\{T_1,...,T_k\}\) of trajectories to be feasible, each point \(p \in R\) must be covered, that is, for each point \(p \in R\), there must be a \(T_i\) in \(S\) and a \(t \in T_i\) such that \(p \in \tau_t(C)\).
+</p>
+
+<p>
+There are no extra constraints; in particular, the trajectories \(T_i\) are allowed to (fully) leave the region \(R\) and cutters are allowed to overlap or collide arbitrarily.
+There is no specified starting point, but each trajectory <em>has to</em> be closed, i.e., the cutter has to return to its starting point.
+</p>
+
+<p>
+We further restrict the movement to turning points with integer coordinates.
+For one cutter, this is without loss of generality, as the movement is rectilinear and both \(R\) and \(T\) are polyominoes; for more than one cutter, this is a true restriction: the optimal solution with arbitrary rational turning points can be better than any solution that is restricted to integer turning points.
+We nonetheless impose that restriction to simplify the problem (and solution verification).
+However, for the challenge instances, we will try to use techniques such as scaling based on the number of cutters to avoid, at the very least, most cases where non-integer turning points could be helpful.
+</p>
+
+<h3>Objective</h3>
+<p>
+    Find a feasible set \(S\) of \(k\) trajectories, such that the longest trajectory is as short as possible.
+</p>
+
+<h3> Motivation </h3>
+<p>The Lawn Mowing Problem (LMP) has been considered in Computational Geometry for more than 30 years and is known to be NP-hard and to have constant factor approximations [1,2]. As with the geometric TSP, the LMP (in some formulations) also has a PTAS [3], but these techniques are primarily of theoretical interest.</p>
+
+<p>On the practical side, the TSP has been shown to be amenable to exact methods for computing provably optimal solutions even for large instances. Recent work such as [3] has provided some inroads for exact methods for the LMP, based on a primal-dual algorithm for the LMP, by iteratively covering an expanding witness set of finitely many points in P, with good (but not necessarily optimal) solutions for a large spectrum of benchmark instances with up to 2000 vertices. This was improved in [5] by an approach that establishes a relationship between TSP tours with turn cost and the LMP, leading to a general construction method for feasible tours, improving some approximation factors for special cases, as well as practical results for even bigger instances.</p>
+
+<p>However, [5] also highlights an additional difficulty of finding optimal tours under Euclidean distances: Even when just mowing a \(2\times 2\) square, finding a closed polygonal path of minimum length for a unit-diameter circular cutter is algebraically hard, imposing significant problems even for verification. These difficulties are sidestepped in the 2027 CG Challenge by considering Manhattan distances and rectilinear shapes for lawn and cutter.</p>
+
+<p>Extending the classical LMP for a single cutter to scenarios with several cutters has some resemblance to Vehicle Routing (which replaces a single traveller in the TSP by multiple agents) and also relates to Multi-Robot Motion Planning (MRMP), also known as Multi-Agent Path Finding (MAPF).</p>
+
+<h3> Instances </h3>
+<p>
+    A diverse collection of approximately 100 to 250 instances will be provided for the competition.
+    Before the release of the actual contest instances, we will also release a set of test instances for the participants to develop their methods on; these instances will <em>not</em> be a part of the official contest instances.
+</p>
+
+<h3> Credit </h3>
+<p>
+We thank several researchers for recommending this problem to us.
+</p>
+
+<h3> Challenge Team </h3>
+<p> 
+    Sándor Fekete, Phillip Keldenich, Stefan Schirra
+</p>
+
+<h3> Advisory Board </h3>
+<p>
+ Bill Cook, Andreas Fabri, Dan Halperin, Michael Kerber, Philipp Kindermann, Joe Mitchell, Kevin Verbeek
+</p>
+
+<h3>Preliminary Timeline</h3>
+<p>
+A first batch of test instances will be released by the end of August;
+the actual benchmark instances for the Challenge will be released in the middle of October.
+The contest will close in late January 2027.
+</p>
+
+<ul>
+  <li>First test instances: <a href="/content_management/media/cgshop_2027_example_instances"><em>released</em></a></li>
+  <li>Python utilities: <a href="https://github.com/CG-SHOP/pyutils27"><em>released</em></a></li>
+  <li>Contest instances: October 15, 2026</li>
+  <li>Contest closes: January 31, 2027 (AOE)</li>
+</ul>
+
+<h3>References</h3>
+<dl>
+    <dt>[1]</dt>
+    <dd>
+       E.M. Arkin, S.P. Fekete, J.S.B. Mitchell.
+       <i>The Lawnmower Problem.</i>
+       Proceedings of the 5th Canadian Conference on Computational Geometry (CCCG '93), pp. 461-466.
+    </dd>
+
+    <dt>[2]</dt>
+    <dd>
+        E.M. Arkin, S.P. Fekete, J.S.B. Mitchell.
+        <i>Approximation Algorithms for Lawn Mowing and Milling.</i>
+        Computational Geometry: Theory and Applications, 17 (2000), pp. 25-50.
+    </dd>
+
+    <dt>[3]</dt>
+    <dd>
+        S.P. Fekete, J.S.B. Mitchell, C. Schmidt.
+        <i>Minimum covering with travel cost.</i>
+        Journal of Combinatorial Optimization, 24(1): 32-51 (2012).
+    </dd>
+
+    <dt>[4]</dt>
+    <dd>
+        S.P. Fekete, D. Krupke, M. Perk, C. Rieck, C. Scheffer.
+        <i>A Closer Cut: Computing Near-Optimal Lawn Mowing Tours.</i>
+        Algorithm Engineering and Experiments (ALENEX), pp. 1-14, 2023.
+    </dd>
+
+    <dt>[5]</dt>
+    <dd>
+        S.P. Fekete, D. Krupke, M. Perk, C. Rieck, C. Scheffer.
+       <i>The Lawn Mowing Problem: From Algebra to Algorithms.</i>
+       European Symposium on Algorithms (ESA),  pp. 45:1-45:18, 2023.
+    </dd>
+</dl>
+    

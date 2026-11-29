@@ -1,0 +1,4 @@
+test	command	status
+normal posix spawn	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B tests/test_posix_spawn_supervisor.py	PASS
+external timeout	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B tests/test_posix_spawn_supervisor.py	PASS
+RSS small allocation	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B tests/test_posix_spawn_supervisor.py	PASS

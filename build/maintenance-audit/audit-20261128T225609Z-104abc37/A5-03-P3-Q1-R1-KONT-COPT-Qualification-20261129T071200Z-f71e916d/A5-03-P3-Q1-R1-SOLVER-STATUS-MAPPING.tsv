@@ -1,0 +1,9 @@
+status	normalized_status
+Optimal	OPTIMAL
+feasible without proof	FEASIBLE_NOT_PROVEN
+time limit with incumbent	TIME_LIMIT_WITH_INCUMBENT
+time limit no incumbent	TIME_LIMIT_NO_INCUMBENT
+infeasible	INFEASIBLE
+unbounded	UNBOUNDED
+numerical	NUMERICAL
+unusable process	ERROR

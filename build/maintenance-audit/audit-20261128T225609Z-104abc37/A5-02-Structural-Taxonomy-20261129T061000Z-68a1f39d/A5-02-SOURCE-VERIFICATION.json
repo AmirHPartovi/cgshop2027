@@ -1,0 +1,16 @@
+{
+  "a4_manifest_sha256": "81a135a4f9665056cd9ca6b5836d7f888eb6c7ace1327fa8c9f6b58dd7d19769",
+  "a4_provenance_baseline": "2c293ce87ea9141644c4346e45ec18418fc8336f",
+  "a4_records_sha256": "2a06776d2c83c6edb1073a1bde0a2c22db4a5635c37cecb60b77592e17ff90e6",
+  "a4_run_id": "8a3ee41422c5408680f907950cac5256",
+  "a4_status": "COMPLETE",
+  "a5_01_repo_head": "2c293ce87ea9141644c4346e45ec18418fc8336f",
+  "a5_02_execution_baseline": "06bd8db7cd1606439c183ad10a9212fd9f1a7a83",
+  "a5_feature_integrity": "PASS",
+  "a5_feature_rows": 250,
+  "a5_run_id": "20261129T055445Z-ab488edf",
+  "a5_source_sha256": "2a06776d2c83c6edb1073a1bde0a2c22db4a5635c37cecb60b77592e17ff90e6",
+  "a5_status": "PASS",
+  "record_count": 250,
+  "schema_version": 2
+}

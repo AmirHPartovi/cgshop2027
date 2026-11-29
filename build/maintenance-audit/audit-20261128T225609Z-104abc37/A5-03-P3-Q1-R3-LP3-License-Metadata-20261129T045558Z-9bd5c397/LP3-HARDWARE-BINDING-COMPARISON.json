@@ -1,0 +1,26 @@
+{
+  "historical_hardware_report": {
+    "local_report_file_found": false,
+    "source_of_nonsecret_summary": "User-provided task context",
+    "utility_version": "KONT v7.1.2",
+    "utility_build_date": "2024-05-23",
+    "execution_date": "2026-09-20",
+    "platform_classification": "Apple M1 Pro",
+    "mac_address_count_reported": 14,
+    "actual_hardware_identifiers_recorded": false
+  },
+  "license_metadata": {
+    "username_field_present": true,
+    "username_matches_current_os_account": "YES",
+    "mac_field_present": true,
+    "mac_candidate_count": 1,
+    "mac_matches_historical_report": "UNKNOWN",
+    "cpuid_field_present": true,
+    "cpuid_candidate_count": 1,
+    "cpuid_matches_historical_report": "UNKNOWN"
+  },
+  "hardware_configuration_changed_since_report": "UNKNOWN",
+  "reason_for_unknown_comparisons": "The historical report's actual MAC and CPU identifier values were not available in local evidence or user-provided context. No identifiers were reconstructed or rerun.",
+  "hardware_utility_rerun": false,
+  "hardware_identifiers_emitted": false
+}

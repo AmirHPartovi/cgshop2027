@@ -1,0 +1,8 @@
+{
+  "backup": "/Applications/kont72-recovery-94b9cd3a",
+  "original_executable_sha256": "1dfb0fef5047ae358bba2022bdff9012bde8c69dcd91580616735f26927c95d4",
+  "staging_executable_sha256": "1dfb0fef5047ae358bba2022bdff9012bde8c69dcd91580616735f26927c95d4",
+  "original_library_sha256": "56d73e0ec86beff48b947ffa7d8f3d858be2dc99b21f9b144b9f061fa438455a",
+  "staging_library_sha256": "56d73e0ec86beff48b947ffa7d8f3d858be2dc99b21f9b144b9f061fa438455a",
+  "backup_verified": true
+}

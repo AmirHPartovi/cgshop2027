@@ -1,0 +1,11 @@
+requirement_id	exact_definition	proof_document	status
+RF-G1	finite Q and unit grid	GRAPH-AND-LATTICE, COMPLETENESS	PROVED
+RF-G2	coverage incidence	COVERAGE-EXACTNESS	PROVED
+RF-G3	exactly k roots	FROZEN-GENERAL RF-C2, SOUNDNESS	PROVED
+RF-G4	Euler balance and reconstruction	SOUNDNESS L3-L4	PROVED
+RF-G5	connectivity root flow	SOUNDNESS L2	PROVED
+RF-G6	closed tour decoding	DECODER-SPECIFICATION, SOUNDNESS L4	PROVED
+RF-G7	maximum length objective	OBJECTIVE-EQUIVALENCE	PROVED
+RF-G8	binary exact encoding	BINARY-EQUIVALENCE	PROVED
+RF-G9	A1 formula reconciliation	A1-COUNT-RECONCILIATION	PROVED
+RF-G10	official verifier feasible solution	DECODER-SPECIFICATION	PENDING_IMPLEMENTATION_ONLY

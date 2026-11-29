@@ -1,0 +1,11 @@
+{
+  "root": "/Applications/kont72",
+  "executable": "/Applications/kont72/bin/kont_cmd",
+  "native_library": "/Applications/kont72/lib/libkont.dylib",
+  "license_dat": "/Applications/kont72/bin/license.dat",
+  "license_key": "/Applications/kont72/bin/license.key",
+  "executable_architectures": ["x86_64", "arm64"],
+  "library_architectures": ["x86_64", "arm64"],
+  "executable_sha256": "1dfb0fef5047ae358bba2022bdff9012bde8c69dcd91580616735f26927c95d4",
+  "library_sha256": "56d73e0ec86beff48b947ffa7d8f3d858be2dc99b21f9b144b9f061fa438455a"
+}

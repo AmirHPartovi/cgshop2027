@@ -1,0 +1,6 @@
+{
+  "process_supervisor": "previously qualified posix_spawn/process-group/RSS supervisor",
+  "synthetic_solver_processes_started": 0,
+  "native_license_probe_exit": 134,
+  "native_license_probe_reason": "ad-hoc-signed libkont.dylib rejected by macOS process policy"
+}

@@ -1,0 +1,83 @@
+{
+  "a4_provenance_baseline": "2c293ce87ea9141644c4346e45ec18418fc8336f",
+  "a5_02_execution_baseline": "06bd8db7cd1606439c183ad10a9212fd9f1a7a83",
+  "end_timestamp": "2026-11-29T02:40:04.006670+00:00",
+  "exact_commands": [
+    "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest discover -s /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-02-Structural-Taxonomy-20261129T061000Z-68a1f39d/tests -p 'test_*.py' -v",
+    "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-02-Structural-Taxonomy-20261129T061000Z-68a1f39d/analysis/analyze_a5_02.py --run-dir /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-02-Structural-Taxonomy-20261129T061000Z-68a1f39d"
+  ],
+  "final_status": "PASS",
+  "known_limitations": [
+    "No scipy/pandas/scikit-learn clustering",
+    "No solver or MILP execution",
+    "No model memory or runtime estimate",
+    "A4 manifest has contemporaneous self-exclusion limitation",
+    "Batch 81 attempt ledger limitation",
+    "pyutils 0.2.0 vs module 0.1.0"
+  ],
+  "matplotlib_version": "3.11.2",
+  "numpy_version": "2.5.3",
+  "output_paths": [
+    "A5-02-BENCHMARK-PORTFOLIO.tsv",
+    "A5-02-DATA-DICTIONARY.tsv",
+    "A5-02-EXPERIMENT-HYPOTHESES.tsv",
+    "A5-02-FORMULATION-PORTFOLIO.tsv",
+    "A5-02-FUTURE-SOLVER-PROTOCOL.md",
+    "A5-02-INTEGRITY-MANIFEST.tsv",
+    "A5-02-MATCHED-PAIRS.tsv",
+    "A5-02-PARETO-FRONTS.tsv",
+    "A5-02-REPORT.md",
+    "A5-02-RUN-MANIFEST.json",
+    "A5-02-SELECTION-METRICS.tsv",
+    "A5-02-SOURCE-VERIFICATION.json",
+    "A5-02-STRUCTURAL-EXTREMES.tsv",
+    "A5-02-STRUCTURAL-TAXONOMY.tsv",
+    "A5-02-TEST-MATRIX.tsv",
+    "analysis/analyze_a5_02.py",
+    "tests/test_matching.py",
+    "tests/test_portfolio.py",
+    "tests/test_taxonomy.py"
+  ],
+  "portfolio_objective": "16 instances, deterministic role coverage and robust log-feature redundancy reduction",
+  "python_executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+  "python_version": "3.13.0",
+  "repository_branch": "main",
+  "repository_head": "06bd8db7cd1606439c183ad10a9212fd9f1a7a83",
+  "run_id": "20261129T061000Z-68a1f39d",
+  "selection_thresholds": {
+    "H_anisotropic": ">=2.00",
+    "H_moderate": ">1.20 and <2.00",
+    "H_square": "<=1.20",
+    "MP-B": "N<=10%,I<=15%,B diff>=3",
+    "MP-IN": "I<=10%,N ratio>=4",
+    "MP-K": "N/M/P<=10%,k differs",
+    "MP-NI": "N/A<=10%,I ratio>=4",
+    "MP-S": "N<=10%,I<=15%,one aspect<=1.2 and other>=2",
+    "elevated": "q75",
+    "extreme": "q90",
+    "quantile_convention": "numpy linear/type-7"
+  },
+  "source_a4_path": "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/aggregate/records.jsonl",
+  "source_a4_run_id": "8a3ee41422c5408680f907950cac5256",
+  "source_a4_sha256": "2a06776d2c83c6edb1073a1bde0a2c22db4a5635c37cecb60b77592e17ff90e6",
+  "source_a5_01_path": "build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-01-Descriptive-Profile-20261129T055445Z-ab488edf/A5-01-RUN-MANIFEST.json",
+  "source_a5_01_run_id": "20261129T055445Z-ab488edf",
+  "source_a5_01_sha256": "4c3e64e8f92eec35354adab5bc2a2cb97bd2d845b8a2eed81b081ed8f7407bbe",
+  "start_timestamp": "2026-11-29T02:40:03.805502+00:00",
+  "taxonomy_definitions": {
+    "B": "B or expansion ratios >=q75",
+    "C": "I_total or coverage shares >=q75",
+    "G": "N/A/General size >=q75",
+    "H": "explicit aspect bands",
+    "K": "k=1,2,3",
+    "X": "at least two p90 extrema"
+  },
+  "test_results": {
+    "exit_status": 0,
+    "modules": [
+      "test_taxonomy.py",
+      "test_matching.py",
+      "test_portfolio.py"
+    ]
+  }
+}

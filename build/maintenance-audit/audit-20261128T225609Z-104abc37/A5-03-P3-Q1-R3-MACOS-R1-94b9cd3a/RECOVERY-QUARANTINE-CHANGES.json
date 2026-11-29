@@ -1,0 +1,11 @@
+{
+  "changed_paths": [
+    "/Applications/kont72-recovery-94b9cd3a",
+    "/Applications/kont72-recovery-94b9cd3a/bin",
+    "/Applications/kont72-recovery-94b9cd3a/lib",
+    "/Applications/kont72-recovery-94b9cd3a/bin/kont_cmd",
+    "/Applications/kont72-recovery-94b9cd3a/lib/libkont.dylib"
+  ],
+  "attribute_removed": "com.apple.quarantine",
+  "original_paths_changed": false
+}

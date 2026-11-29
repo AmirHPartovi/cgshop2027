@@ -1,0 +1,4 @@
+case	status	general_variables	binary_variables	general_rows	binary_rows	general_nz	binary_nz
+1x1 zero-arc PASS canonical reconciliation	2/1/2/5	2/0/2/4 not applicable	N/A	10	10	18	18
+2x1 one robot PASS canonical reconciliation	canonical count API used	domains reconciled	rows reconciled	nz reconciled	136	164	136	164
+250 official records	no full models; canonical count API read-only	aggregate invariants available outside this table	not built	not built	not built	not built

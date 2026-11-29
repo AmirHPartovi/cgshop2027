@@ -1,0 +1,70 @@
+{
+  "run_id": "20261129T044235Z-0c767434",
+  "phase": "P3-Q1-R3-LP2",
+  "repository": "AmirHPartovi/cgshop2027",
+  "branch": "main",
+  "head": "06bd8db7cd1606439c183ad10a9212fd9f1a7a83",
+  "finding": "LICENSE_DISCOVERED_BUT_REJECTED",
+  "specific_validation_cause": "UNRESOLVED",
+  "prior_integrity": {
+    "LP1": "14/14",
+    "R1": "12/12",
+    "macOS_R3": "14/14",
+    "R2": "13/13"
+  },
+  "LP2_integrity": {
+    "eligible_artifacts_verified": 16,
+    "eligible_artifacts_total": 16,
+    "license_payload_copies_excluded": 8,
+    "manifest_self_excluded": true
+  },
+  "api_contract": {
+    "verified": true,
+    "function": "KONT_CreateEnvWithPath",
+    "argument": "directory of license files",
+    "LP1_argument_used_correctly": true,
+    "trailing_separator_required": false,
+    "error_code_4_documented_meaning": "generic license validation failure"
+  },
+  "search_path_matrix": {
+    "HOME_default": "tested; code 4; isolated candidate pair discovered and rejected",
+    "KONT_LICENSE_DIR": "tested; visible to child; code 4; isolated candidate pair discovered and rejected",
+    "installation_local": "tested via explicit path beside isolated CLI copy; code 4",
+    "explicit_API_path": "tested with absolute directory; code 4",
+    "no_pair_control": "code 0; explicit no-license log; limited non-commercial mode",
+    "explicit_path_and_environment": "each can supply the candidate pair; variable supplements explicit path"
+  },
+  "license_pair": {
+    "source_directory": "/Users/amirpartovi/Downloads/amirp120",
+    "payload_contents_inspected": false,
+    "payload_hashes_recorded": false,
+    "source_modified": false,
+    "same_as_R1_content_identity": "UNKNOWN"
+  },
+  "native_validator": "KONT_NATIVE_VALIDATOR_DOCUMENTATION_ONLY",
+  "original_installation_modified": false,
+  "R1_staging_installation_modified": false,
+  "global_macos_security_weakened": false,
+  "solver_model_or_benchmark_executed": false,
+  "readiness_flags": {
+    "P3_KONT_API_PATH_CONTRACT_VERIFIED": "YES",
+    "P3_KONT_LICENSE_ERROR_SEMANTICS_VERIFIED": "YES",
+    "P3_KONT_HOME_PATH_TEST": "YES",
+    "P3_KONT_ENV_PATH_TEST": "YES",
+    "P3_KONT_INSTALLATION_LOCAL_PATH_TEST": "YES",
+    "P3_KONT_EXPLICIT_API_PATH_TEST": "YES",
+    "P3_KONT_LICENSE_DISCOVERY_CONFIRMED": "YES",
+    "P3_KONT_NATIVE_VALIDATOR_STATUS": "KONT_NATIVE_VALIDATOR_DOCUMENTATION_ONLY",
+    "P3_KONT_LICENSE_INITIALIZATION": "NO",
+    "P3_KONT_LICENSE_VALID": "NO",
+    "P3_KONT_RESEARCH_USE_SCOPE": "NO",
+    "P3_KONT_NATIVE_BACKEND_CANDIDATE": "NO",
+    "P3_KONT_P2_ADAPTER_QUALIFIED": "NO",
+    "P3_SOLVER_EXPERIMENT_READY": "NO"
+  },
+  "integrity_policy": {
+    "LP2_manifest_self_excluded": true,
+    "license_payloads_excluded": true,
+    "preliminary_confounded_results_preserved": true
+  }
+}

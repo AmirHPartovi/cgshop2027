@@ -1,0 +1,12 @@
+{
+  "solver": "Gurobi",
+  "version": "13.0.2 build v13.0.2rc1",
+  "threads": 1,
+  "seed": 20261129,
+  "time_limit_seconds": 300,
+  "presolve": "Gurobi default",
+  "feasibility_tolerance": "Gurobi default",
+  "integrality_tolerance": "Gurobi default",
+  "optimality_tolerance": "Gurobi default",
+  "logging": "per-probe log in run synthetic-probes"
+}

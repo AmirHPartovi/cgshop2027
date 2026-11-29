@@ -1,0 +1,6 @@
+U	category	z_family	upper_bound_row	A1_interpretation
+0	Z	absent	absent	no arc multiplicity encoding
+1	S	present	absent	exact one-bit saturated encoding
+2	N	present	present	two bits with code3 unused
+3	S	present	absent	exact two-bit saturated encoding
+7	S	present	absent	exact three-bit saturated encoding

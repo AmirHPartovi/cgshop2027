@@ -1,0 +1,337 @@
+
+
+
+
+    
+        <p>
+    This <code>pydantic</code> schema represents an instance for the <strong>CGSHOP 2027 challenge</strong>.
+    It contains a potentially non-simple region, a simple cutter shape and the number of cutters.
+</p>
+
+<section aria-labelledby="python">
+  <h2 id="python">Python Pydantic Model</h2>
+  <pre><code class="language-python">from typing import Literal
+from pydantic import BaseModel, Field, PositiveInt, model_validator
+
+Coordinate = int
+CoordinateList = list[Coordinate]
+
+
+class PointSequence(BaseModel):
+    """
+    This schema represents a sequence of points in 2D space;
+    it is *implicitly* closed and must be a simple polyomino;
+    it can be either CW or CCW-oriented, and must not self-intersect.
+    """
+    x: CoordinateList = Field(..., description="X coordinates of the points.")
+    y: CoordinateList = Field(..., description="Y coordinates of the points.")
+
+
+class PolyominoWithHoles(BaseModel):
+    """
+    This schema represents a polyomino with holes.
+
+    The polyomino consists of an outer boundary and zero or more
+    inner boundaries (holes). Each boundary is represented as a
+    pair of lists of integer x and y coordinates, which define the
+    vertices of the polygon in CCW order (outer boundary) or CW order
+    (inner boundaries).
+    """
+
+    outer_boundary: PointSequence = Field(
+        ..., description="Outer boundary of the polyomino in CCW order."
+    )
+    inner_boundaries: list[PointSequence] = Field(
+        ..., description="Inner boundaries (holes) of the polyomino in CW order."
+    )
+
+
+class CGSHOP2027Instance(BaseModel):
+    """
+    This schema represents an instance for the CG:SHOP 2027 challenge.
+    It contains a region to cover, a cutter shape, the center of the cutter,
+    and the number of cutters.
+    """
+
+    content_type: Literal["CGSHOP2027_Instance"] = "CGSHOP2027_Instance"
+
+    instance_uid: str = Field(..., description="Unique identifier of the instance.")
+
+    region_to_cover: PolyominoWithHoles = Field(
+        ...,
+        description="The region that needs to be covered, represented as a polyomino with holes.",
+    )
+
+    cutter: PointSequence = Field(
+        ...,
+        description="The cutter shape that will be used to cover the region, "
+        "represented as a sequence of points.",
+    )
+
+    cutter_center: tuple[Coordinate, Coordinate] = Field(
+        ...,
+        description="The center of the cutter shape, represented as a tuple of (x, y) coordinates.",
+    )
+
+    number_of_cutters: PositiveInt = Field(
+        ...,
+        description="The number of cutter shapes for covering the region.",
+    )</code></pre>
+</section>
+
+<section aria-labelledby="fields">
+  <h2 id="fields">Fields</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Field</th>
+        <th>Type</th>
+        <th>Required</th>
+        <th>Description</th>
+        <th>Constraints</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>content_type</code></td>
+        <td><code>string</code> (literal)</td>
+        <td>Yes</td>
+        <td>Discriminator for the schema.</td>
+        <td>Must be exactly <code>"CGSHOP2027_Instance"</code>.</td>
+      </tr>
+      <tr>
+        <td><code>instance_uid</code></td>
+        <td><code>string</code></td>
+        <td>Yes</td>
+        <td>Unique identifier of the instance.</td>
+        <td>Non-empty; unique among all instances.</td>
+      </tr>
+      <tr>
+        <td><code>region_to_cover</code></td>
+        <td><code>PolyominoWithHoles</code></td>
+        <td>Yes</td>
+        <td>A polyomino with holes.</td>
+        <td>Consists of an outer boundary and a (potentially empty) list of inner boundaries.</td>
+      </tr>
+      <tr>
+        <td><code>cutter</code></td>
+        <td><code>PointSequence</code></td>
+        <td>Yes</td>
+        <td>An implicitly closed sequence of points defining the cutter outline (CCW order).</td>
+        <td>Must encode a rectilinear sequence of points with at least 4 points.</td>
+      </tr>
+      <tr>
+        <td><code>cutter_center</code></td>
+        <td><code>tuple<int, int></code></td>
+        <td>Yes</td>
+        <td>
+          The coordinates of the center of the cutter; lies within the cutter or on its boundary.
+        </td>
+        <td>
+           The cutter center lies within the cutter or on its boundary.
+        </td>
+      </tr>
+      <tr>
+        <td><code>number_of_cutters</code></td>
+        <td><code>int</code></td>
+        <td>Yes</td>
+        <td>
+          The number of cutters, and thus the number of trajectories expected in a solution.
+        </td>
+        <td>
+           Must be strictly positive.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section aria-labelledby="example">
+  <h2 id="example">Example Instance</h2>
+
+    <pre><code>{
+    "content_type": "CGSHOP2027_Instance",
+    "instance_uid": "lmp_example_instance1",
+    "region_to_cover": {
+        "outer_boundary": {
+            "x": [
+                4, 4, 8, 8, 9, 9, 11, 11, 12,
+                12, 16, 16, 17, 17, 19, 19, 20,
+                20, 24, 24, 20, 20, 19, 19, 17,
+                17, 16, 16, 12, 12, 11, 11, 9,
+                9, 8, 8
+            ],
+            "y": [
+                40, 36, 36, 24, 24, 27, 27, 24, 24,
+                36, 36, 24, 24, 27, 27, 24, 24, 36,
+                36, 40, 40, 51, 51, 48, 48, 51, 51,
+                40, 40, 51, 51, 48, 48, 51, 51, 40
+            ]
+        },
+        "inner_boundaries": []
+    },
+    "cutter": {
+        "x": [1, 0, 0, 1, 1, 3, 3, 4, 4, 3, 3, 1],
+        "y": [3, 3, 1, 1, 0, 0, 1, 1, 3, 3, 4, 4]
+    },
+    "cutter_center": [2, 2],
+    "number_of_cutters": 2
+}</code></pre>
+
+<h2>Solution Format</h2>
+<p>
+  To make automated scanning easier, name each solution file inside your uploaded <code>.zip</code> archives with the extension
+  <code>.solution.json</code>. A solution references one instance (by its
+  <code>instance_uid</code>) and provides <code>number_of_cutters</code>
+  trajectories that together cover the region.
+</p>
+
+<section aria-labelledby="python">
+  <h3 id="python">Python Pydantic Model</h3>
+  <pre><code class="language-python">class CutterTour(BaseModel):
+    """
+    This schema represents the closed tour of a single cutter, given as the
+    sequence of corner points its center passes through.
+
+    The tour is *implicitly* closed: the cutter travels from the last point
+    back to the first one. Consecutive points -- the closing pair included --
+    must be axis-parallel (differ in exactly one coordinate).
+    A point may be visited multiple times, but not immediately.
+
+    Every point is a position of the cutter's center: the footprint at a
+    position `p` is the instance's cutter shape translated so that its
+    `cutter_center` lands on `p`. A tour of a single point is a cutter that
+    does not move.
+    """
+
+    x: CoordinateList = Field(..., description="X coordinates of the tour's points.")
+    y: CoordinateList = Field(..., description="Y coordinates of the tour's points.")
+ 
+    @property
+    def length(self) -> int:
+        """
+        The distance the center travels once around the tour,
+        the way back from the last point to the first one included.
+        """
+        ...
+
+
+class CGSHOP2027Solution(BaseModel):
+    """
+    This schema represents a solution for the CG:SHOP 2027 challenge.
+    The objective is `max_tour_length`, the length of the longest tour, and is
+    to be minimized.
+    """
+    content_type: Literal["CGSHOP2027_Solution"] = "CGSHOP2027_Solution"
+
+    instance_uid: str = Field(..., description="Unique identifier of the instance.")
+
+    tours: list[CutterTour] = Field(
+        ..., description="The closed tour of each cutter used by this solution."
+    )
+
+    meta: dict[str, Any] = Field(
+        default_factory=dict,
+        description="Optional metadata about the solution, e.g., the name of the algorithm used to compute it.",
+    )
+
+    @property
+    def max_tour_length(self) -> int:
+        """
+        The length of the longest tour, i.e. the objective value.
+        """
+        return max((tour.length for tour in self.tours), default=0)
+  </code></pre>
+</section>
+
+
+<section aria-labelledby="solution-fields">
+  <h3 id="solution-fields">Fields</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Field</th>
+        <th>Type</th>
+        <th>Required</th>
+        <th>Description</th>
+        <th>Constraints</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>content_type</code></td>
+        <td><code>string</code> (literal)</td>
+        <td>Yes</td>
+        <td>Discriminator for the schema.</td>
+        <td>Must be exactly <code>"CGSHOP2027_Solution"</code>.</td>
+      </tr>
+      <tr>
+        <td><code>instance_uid</code></td>
+        <td><code>string</code></td>
+        <td>Yes</td>
+        <td>Identifier of the instance this solution applies to.</td>
+        <td>Must equal the target instance’s <code>instance_uid</code>.</td>
+      </tr>
+      <tr>
+        <td><code>tours</code></td>
+        <td><code>array&lt;CutterTour&gt;</code></td>
+        <td>Yes</td>
+        <td>
+          A list of exactly <code>instance.number_of_cutters</code> tours for the cutters.
+        </td>
+        <td>
+          Length equals the number of cutters in the instance; together, the tours cover the instance's <code>region_to_cover</code>.
+        </td>
+      </tr>
+      <tr>
+        <td><code>meta</code></td>
+        <td><code>object</code></td>
+        <td>No</td>
+        <td>Free-form metadata (algorithm name, parameters, seed, runtime, etc.).</td>
+        <td>Keys are strings; values should be JSON-serializable.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section aria-labelledby="solution-example">
+  <h3 id="solution-example">Example Solution</h3>
+  <p>
+    Below is a solution for the example instance above.
+  </p>
+  <pre><code>{
+    "content_type": "CGSHOP2027_Solution",
+    "instance_uid": "lmp_example_instance1",
+    "tours": [
+        {
+            "x": [6, 4, 4, 19, 19, 9, 9, 22, 22, 6],
+            "y": [44, 44, 49, 49, 45, 45, 41, 41, 37, 37]
+        },
+        {
+            "x": [6, 19, 19, 18, 18, 10, 10, 6],
+            "y": [33, 33, 32, 32, 25, 25, 31, 31]
+        }
+    ],
+    "meta": {
+        "source": "hand-drawn example",
+        "note": "see figure below"
+    }
+}</code></pre>
+<center><figure style="max-width: 40%;">
+<img style='max-width: 85%' src='/content_management/media/cgshop_2027_problem_description_example' alt='An example polyomino region (light green & light orange), a small polyomino cutter with center (gray), a (suboptimal) pair of valid tours (dark green and orange) and the region it covers (light blue).'>
+  <figcaption style="text-align: center;">Visualization of the example instance and solution.</figcaption>
+  <p style="text-align: center;"></p>
+</figure></center>
+</section>
+
+<section aria-labelledby="solution-file-checklist">
+  <h3 id="solution-file-checklist">File Checklist</h3>
+  <ul>
+    <li>Filename ends with <code>.solution.json</code>.</li>
+    <li><code>content_type</code> is <code>"CGSHOP2027_Solution"</code>.</li>
+    <li><code>instance_uid</code> matches the instance file exactly.</li>
+    <li><code>instance.number_of_cutters == solution.tours.length</code>.</li>
+    <li>All point sequences contain the same number of <code>x</code>- and <code>y</code>-coordinates.</li>
+  </ul>
+</section>
+    

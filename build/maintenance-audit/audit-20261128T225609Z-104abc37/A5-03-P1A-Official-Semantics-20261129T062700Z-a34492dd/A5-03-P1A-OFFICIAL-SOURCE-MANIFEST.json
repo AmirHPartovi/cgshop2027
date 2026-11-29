@@ -1,0 +1,20 @@
+{
+  "retrieval_date": "2026-11-29",
+  "competition_problem_url": "https://cgshop.ibr.cs.tu-bs.de/competition/cg-shop-2027/problem-description",
+  "competition_instance_format_url": "https://cgshop.ibr.cs.tu-bs.de/competition/cg-shop-2027/instance-format",
+  "official_repository_url": "https://github.com/CG-SHOP/pyutils27",
+  "official_repository_main_readme_url": "https://github.com/CG-SHOP/pyutils27/blob/main/README.md",
+  "pinned_commit": "80ce533adc3a09cd90e3bf74666f26a85a8bc367",
+  "snapshot_sources": [
+    {"url": "https://cgshop.ibr.cs.tu-bs.de/competition/cg-shop-2027/problem-description", "path": "official-snapshots/competition/problem-description.html", "sha256": "80058ec07c2fd6f14679d12b9576b78d7c7e4c960f4f750c5af3a27077abc9a0"},
+    {"url": "https://cgshop.ibr.cs.tu-bs.de/competition/cg-shop-2027/instance-format", "path": "official-snapshots/competition/instance-format.html", "sha256": "ad5f02c7f67b17bf8e02123ea01fd335ac502c60750448fd28ddc6a1dbe09b1d"},
+    {"url": "https://raw.githubusercontent.com/CG-SHOP/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/README.md", "path": "official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/README.md", "sha256": "9bb1f0a76b0c8c1717fa12faffdf853e6be99a2b9f53b91f265dc42252942b6d"},
+    {"url": "https://raw.githubusercontent.com/CG-SHOP/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/verify.py", "path": "official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/verify.py", "sha256": "e32238029f5fd51c291d357ade1085fd69e9cd6c6d203f30777832353ab9f71f"},
+    {"url": "https://raw.githubusercontent.com/CG-SHOP/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/grid.py", "path": "official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/grid.py", "sha256": "873f796adbd31ef8e39684f4c1f840b7f28c8d1e16476ce80073c05bdcd42b00"},
+    {"url": "https://raw.githubusercontent.com/CG-SHOP/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/schemas/instance.py", "path": "official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/schemas/instance.py", "sha256": "0598ecb66c15900231b7ef2695b61005b60872b5bf6444e433e47123c2fe75ef"},
+    {"url": "https://raw.githubusercontent.com/CG-SHOP/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/schemas/solution.py", "path": "official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/schemas/solution.py", "sha256": "2ac1950754c056731312932b2082a90af6061ac488cdf65056ff0e61ead9c800"},
+    {"url": "https://raw.githubusercontent.com/CG-SHOP/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/tests/test_verify.py", "path": "official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/tests/test_verify.py", "sha256": "90d3c104f1191d0872f83f40382867f5e09bba2fbe300b0f2ace8144ef4141d5"},
+    {"url": "https://raw.githubusercontent.com/CG-SHOP/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/tests/test_schemas.py", "path": "official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/tests/test_schemas.py", "sha256": "1cae12a5beb68c7148b848ee5ace70b6770174b3b5186b46631b5ca39d16ef09"},
+    {"url": "https://raw.githubusercontent.com/CG-SHOP/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/tests/test_grid.py", "path": "official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/tests/test_grid.py", "sha256": "02b32133995386156edda52e0cde8dec453d96593ec638302ef35f352d4a78bf"}
+  ]
+}

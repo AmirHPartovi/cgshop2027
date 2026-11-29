@@ -1,0 +1,14 @@
+{
+  "distribution_name": "cgshop2027-pyutils",
+  "distribution_version": "0.2.0",
+  "module_version": "0.1.0",
+  "module_location": ".venv/lib/python3.13/site-packages/cgshop2027_pyutils",
+  "official_commit": "80ce533adc3a09cd90e3bf74666f26a85a8bc367",
+  "source_hash_match": true,
+  "verified_files": [
+    {"path": ".venv/lib/python3.13/site-packages/cgshop2027_pyutils/verify.py", "sha256": "e32238029f5fd51c291d357ade1085fd69e9cd6c6d203f30777832353ab9f71f"},
+    {"path": ".venv/lib/python3.13/site-packages/cgshop2027_pyutils/grid.py", "sha256": "873f796adbd31ef8e39684f4c1f840b7f28c8d1e16476ce80073c05bdcd42b00"},
+    {"path": ".venv/lib/python3.13/site-packages/cgshop2027_pyutils/schemas/instance.py", "sha256": "0598ecb66c15900231b7ef2695b61005b60872b5bf644e433e47123c2fe75ef"},
+    {"path": ".venv/lib/python3.13/site-packages/cgshop2027_pyutils/schemas/solution.py", "sha256": "2ac1950754c056731312932b2082a90af6061ac488cdf65056ff0e61ead9c800"}
+  ]
+}

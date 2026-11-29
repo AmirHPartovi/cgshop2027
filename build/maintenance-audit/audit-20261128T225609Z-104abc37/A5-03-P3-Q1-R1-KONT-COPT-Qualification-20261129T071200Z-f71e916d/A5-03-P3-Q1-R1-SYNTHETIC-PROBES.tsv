@@ -1,0 +1,7 @@
+probe	status
+mixed integer	not executed against KONT/COPT
+continuous	not executed against KONT/COPT
+infeasible	not executed against KONT/COPT
+bounds	not executed against KONT/COPT
+maximization	not executed against KONT/COPT
+IR translation	not executed against KONT/COPT

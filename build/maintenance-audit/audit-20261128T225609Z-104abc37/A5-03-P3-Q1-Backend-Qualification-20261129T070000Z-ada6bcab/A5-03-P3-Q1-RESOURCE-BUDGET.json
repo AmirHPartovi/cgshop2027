@@ -1,0 +1,9 @@
+{
+  "physical_memory_bytes": 17179869184,
+  "available_memory_at_inspection_bytes": 3170861056,
+  "memory_cap_formula": "min(0.50*physical_memory,0.75*available_memory_at_experiment_start)",
+  "memory_cap_at_initial_inspection_bytes": 2378145792,
+  "time_limit_seconds": 300,
+  "rss_monitor_status": "BLOCKED_BY_PROCESS_FORK_EXHAUSTION",
+  "watchdog_status": "IMPLEMENTED_NOT_FULLY_RSS_VALIDATED"
+}

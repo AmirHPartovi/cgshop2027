@@ -1,0 +1,8 @@
+test_id	test	status
+TEST-BIN-Z-SATURATED	U=1 with no unused codes; z remains present	PASS
+TEST-BIN-UPPER-BOUND-SATURATED	U=1 with no unused codes; upper-bound row absent	PASS
+TEST-DECODER-REPEATED-MULTIPLICITY	x=2/3 consumes two/three occurrences	PASS
+bin_upper_bound_nonsaturated	U=2; upper-bound row present	PASS
+bin_zero_boundary	U=0; no z and no upper-bound row	PASS
+two_vertex repeated cycle	general/binary objective8	PASS
+omitted_and_duplicated_multiplicity	omitted and duplicated arc occurrences explicitly rejected	PASS

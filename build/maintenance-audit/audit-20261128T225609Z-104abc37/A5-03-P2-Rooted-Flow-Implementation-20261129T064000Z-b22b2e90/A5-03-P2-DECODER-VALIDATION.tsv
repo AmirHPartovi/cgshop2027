@@ -1,0 +1,6 @@
+case	status	result
+stationary 1x1 general	PASS	decode objective 0
+stationary 1x1 binary	PASS	decode objective 0
+2x1 cycle general	PASS	recomputed objective 2
+2x1 cycle binary	PASS	recomputed objective 2
+disconnected missing assignment	PASS	AssignmentError

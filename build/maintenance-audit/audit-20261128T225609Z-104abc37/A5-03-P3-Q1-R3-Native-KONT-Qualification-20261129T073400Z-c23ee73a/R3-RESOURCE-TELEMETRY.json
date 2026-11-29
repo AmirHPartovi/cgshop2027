@@ -1,0 +1,8 @@
+{
+  "process_supervisor": "qualified posix_spawn/process-group/RSS supervisor",
+  "KONT_startup_processes": 1,
+  "KONT_startup_exit": 0,
+  "KONT_startup_watchdog": false,
+  "KONT_startup_peak_rss_bytes": 9486336,
+  "synthetic_solver_processes": 0
+}

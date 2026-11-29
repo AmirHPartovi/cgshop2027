@@ -1,0 +1,20 @@
+{
+  "available_memory_at_start_bytes": 3101933568,
+  "failed_observation_policy": "retain failed/timed-out/resource-terminated observations; no silent removal",
+  "memory_cap_at_inspection_bytes": 2326450176,
+  "memory_cap_at_inspection_gib": 2.166675567626953,
+  "memory_cap_formula": "min(0.50*physical_memory,0.75*available_memory_at_experiment_start)",
+  "memory_limit_enforcement": "not established; manual stop policy prohibited until process monitoring is validated",
+  "monitoring_status": "NOT_VALIDATED",
+  "physical_memory_bytes": 17179869184,
+  "solver_invocation_wall_clock_limit_seconds": 300,
+  "termination_classes": [
+    "VALID",
+    "TIMED_OUT",
+    "MEMORY_TERMINATED",
+    "INFRASTRUCTURE_FAILURE",
+    "PROCESS_FAILED",
+    "UNSTABLE",
+    "NOT_RUN"
+  ]
+}

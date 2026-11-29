@@ -1,0 +1,32 @@
+{
+  "run_id": "20261129T043220Z-6b71b6d2",
+  "r1_staging_installation": "/Applications/kont72-recovery-94b9cd3a",
+  "test_license_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP1-License-Path-20261129T043220Z-6b71b6d2/license",
+  "copy_method": "cp -p",
+  "source_files": [
+    {
+      "path": "/Users/amirpartovi/Downloads/amirp120/license.dat",
+      "destination": "license/license.dat",
+      "size_bytes": 537,
+      "mtime": "2026-09-21T18:11:00+0330",
+      "mode": "0664",
+      "uid": 501,
+      "gid": 20
+    },
+    {
+      "path": "/Users/amirpartovi/Downloads/amirp120/license.key",
+      "destination": "license/license.key",
+      "size_bytes": 870,
+      "mtime": "2026-09-21T18:11:00+0330",
+      "mode": "0664",
+      "uid": 501,
+      "gid": 20
+    }
+  ],
+  "test_directory_mode": "0700",
+  "destination_metadata_matches_source": true,
+  "source_metadata_unchanged_after_copy": true,
+  "license_contents_displayed_decoded_or_hashed": false,
+  "r1_staging_license_files_modified": false,
+  "original_license_files_modified": false
+}

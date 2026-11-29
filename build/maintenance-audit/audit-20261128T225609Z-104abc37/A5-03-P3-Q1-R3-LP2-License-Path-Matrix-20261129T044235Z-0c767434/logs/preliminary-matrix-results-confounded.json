@@ -1,0 +1,115 @@
+[
+  {
+    "test": "home_default",
+    "started_utc": "2026-11-29T04:43:18.032305+00:00",
+    "ended_utc": "2026-11-29T04:43:18.884820+00:00",
+    "command_arguments": [
+      "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/bin/license_matrix_probe",
+      "default"
+    ],
+    "environment": {
+      "KONT_HOME": "/Applications/kont72-recovery-94b9cd3a",
+      "HOME": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/home-default",
+      "KONT_LICENSE_DIR": null
+    },
+    "exit_status": 1,
+    "wall_seconds": 0.8522647500030871,
+    "watchdog_terminated": false,
+    "memory_terminated": false,
+    "peak_rss_bytes": 32768,
+    "stdout_stderr_combined_sanitized": "banner=KONT v7.2.4. Build date Mar 14 2025\nmode=default\ncreate_env_code=4\nretcode_message=API call failed: invalid license\nhome_visible=yes\nkont_license_dir_visible=no\nlicense_message_code=0\nlicense_message_class=other_redacted\n",
+    "raw_license_message_recorded": false,
+    "model_created": false
+  },
+  {
+    "test": "environment_variable",
+    "started_utc": "2026-11-29T04:43:18.885233+00:00",
+    "ended_utc": "2026-11-29T04:43:18.940305+00:00",
+    "command_arguments": [
+      "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/bin/license_matrix_probe",
+      "default"
+    ],
+    "environment": {
+      "KONT_HOME": "/Applications/kont72-recovery-94b9cd3a",
+      "HOME": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/environment-variable/home",
+      "KONT_LICENSE_DIR": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/environment-variable"
+    },
+    "exit_status": 1,
+    "wall_seconds": 0.05502458299815771,
+    "watchdog_terminated": false,
+    "memory_terminated": false,
+    "peak_rss_bytes": 4587520,
+    "stdout_stderr_combined_sanitized": "banner=KONT v7.2.4. Build date Mar 14 2025\nmode=default\ncreate_env_code=4\nretcode_message=API call failed: invalid license\nhome_visible=yes\nkont_license_dir_visible=yes\nlicense_message_code=0\nlicense_message_class=other_redacted\n",
+    "raw_license_message_recorded": false,
+    "model_created": false
+  },
+  {
+    "test": "installation_local",
+    "started_utc": "2026-11-29T04:43:18.940676+00:00",
+    "ended_utc": "2026-11-29T04:43:18.996705+00:00",
+    "command_arguments": [
+      "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/bin/license_matrix_probe",
+      "explicit",
+      "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/installation-local/bin"
+    ],
+    "environment": {
+      "KONT_HOME": "/Applications/kont72-recovery-94b9cd3a",
+      "HOME": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/installation-local",
+      "KONT_LICENSE_DIR": null
+    },
+    "exit_status": 1,
+    "wall_seconds": 0.05597533399850363,
+    "watchdog_terminated": false,
+    "memory_terminated": false,
+    "peak_rss_bytes": 4554752,
+    "stdout_stderr_combined_sanitized": "banner=KONT v7.2.4. Build date Mar 14 2025\nmode=explicit\ncreate_env_code=4\nretcode_message=API call failed: invalid license\nhome_visible=yes\nkont_license_dir_visible=no\nlicense_message_code=0\nlicense_message_class=other_redacted\n",
+    "raw_license_message_recorded": false,
+    "model_created": false
+  },
+  {
+    "test": "explicit_api_path",
+    "started_utc": "2026-11-29T04:43:18.997095+00:00",
+    "ended_utc": "2026-11-29T04:43:19.053708+00:00",
+    "command_arguments": [
+      "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/bin/license_matrix_probe",
+      "explicit",
+      "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/explicit-api-path"
+    ],
+    "environment": {
+      "KONT_HOME": "/Applications/kont72-recovery-94b9cd3a",
+      "HOME": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/environment-variable/home",
+      "KONT_LICENSE_DIR": null
+    },
+    "exit_status": 1,
+    "wall_seconds": 0.05655887499960954,
+    "watchdog_terminated": false,
+    "memory_terminated": false,
+    "peak_rss_bytes": 3948544,
+    "stdout_stderr_combined_sanitized": "banner=KONT v7.2.4. Build date Mar 14 2025\nmode=explicit\ncreate_env_code=4\nretcode_message=API call failed: invalid license\nhome_visible=yes\nkont_license_dir_visible=no\nlicense_message_code=0\nlicense_message_class=other_redacted\n",
+    "raw_license_message_recorded": false,
+    "model_created": false
+  },
+  {
+    "test": "missing_pair_control",
+    "started_utc": "2026-11-29T04:43:19.054062+00:00",
+    "ended_utc": "2026-11-29T04:43:19.108153+00:00",
+    "command_arguments": [
+      "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/bin/license_matrix_probe",
+      "explicit",
+      "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/no-license-control"
+    ],
+    "environment": {
+      "KONT_HOME": "/Applications/kont72-recovery-94b9cd3a",
+      "HOME": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/environment-variable/home",
+      "KONT_LICENSE_DIR": null
+    },
+    "exit_status": 0,
+    "wall_seconds": 0.054008541999792214,
+    "watchdog_terminated": false,
+    "memory_terminated": false,
+    "peak_rss_bytes": 1966080,
+    "stdout_stderr_combined_sanitized": "2026-11-29 08:13:19 [INFO] checks license for KONT v7.2.4 20250314\n2026-11-29 08:13:19 [WARN] no license files in specified folder: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/no-license-control\n2026-11-29 08:13:19 [WARN] no license files in current working folder: /Users/amirpartovi/Desktop/Codes/cgshop2027\n2026-11-29 08:13:19 [WARN] no license files in binary folder: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/bin\n2026-11-29 08:13:19 [WARN] no license files in HOME folder: /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP2-License-Path-Matrix-20261129T044235Z-0c767434/tests/environment-variable/ho\n2026-11-29 08:13:19 [INFO] empty environment variable: KONT_LICENSE_DIR\n2026-11-29 08:13:19 [WARN] no license files in EV 'KONT_LICENSE_DIR': \n\nNo license found. Starting KONT with size limitations for non-commercial use\n\nbanner=KONT v7.2.4. Build date Mar 14 2025\nmode=explicit\ncreate_env_code=0\nretcode_message=API call finished okay\nhome_visible=yes\nkont_license_dir_visible=no\nlicense_message_code=0\nlicense_message_class=other_redacted\n",
+    "raw_license_message_recorded": false,
+    "model_created": false
+  }
+]

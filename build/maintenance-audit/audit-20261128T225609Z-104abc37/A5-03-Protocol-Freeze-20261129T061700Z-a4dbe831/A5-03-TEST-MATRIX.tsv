@@ -1,0 +1,7 @@
+test	requirement	command	status	exit_status	evidence
+repetition_assignment	repetition counts and seed assignment	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest discover -s tests -p 'test_*.py' -v	PASS	0	3/3 construction and solver policy fixtures
+memory_cap	memory formula and resource budget	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest discover -s tests -p 'test_*.py' -v	PASS	0	memory cap independently recomputed
+tier0_identity	5 exact Tier 0 instance identities	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest discover -s tests -p 'test_*.py' -v	PASS	0	5 unique names; no substitutions
+duplicate_cells	no duplicate instance/formulation/stage cells	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest discover -s tests -p 'test_*.py' -v	PASS	0	20 unique matrix rows
+h3_h6_separation	H3/H6 evidence separation and MP-B zero	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest discover -s tests -p 'test_*.py' -v	PASS	0	MP-B=0; equivalence not established
+source_hashes	A4 and manifest source hash lengths and provenance	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest discover -s tests -p 'test_*.py' -v	PASS	0	full SHA-256 fields present

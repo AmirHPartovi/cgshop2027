@@ -1,0 +1,3 @@
+fixture	result	status
+valid 2x2 unit-cutter tour	official check empty	QUALIFIED
+stationary uncovered tour	official checker reports uncovered region	QUALIFIED

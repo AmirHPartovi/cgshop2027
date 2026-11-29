@@ -1,0 +1,10 @@
+{
+  "process_spawn": "os.posix_spawnp",
+  "process_group": "post-spawn os.setpgid",
+  "wall_clock_default_seconds": 300,
+  "rss_sampling": "ps process tree",
+  "memory_cap_policy": "min(0.50*physical,0.75*available_start)",
+  "solver_backend": "not qualified",
+  "copt_identity": "unconfirmed",
+  "kont_alias": "unverified"
+}

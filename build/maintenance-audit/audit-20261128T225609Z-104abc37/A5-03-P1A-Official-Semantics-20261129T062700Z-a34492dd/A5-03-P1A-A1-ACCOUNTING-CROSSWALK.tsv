@@ -1,0 +1,17 @@
+family_or_variable	A1_expression	official_abstract_mapping	status	ambiguity
+general_binary	k*(2N+A)	y,r,w plus no x-bit variables	defined	explicit
+general_integer	k*A	x	defined	explicit
+general_continuous	k*(A+N+1)+1	f,s,L plus aggregate S	defined	S_i treated as k variables plus L
+coverage	M coverage rows	kMP nonzeros	derived	coverage incidence is exact under C0
+root_selection	k rows	k*N nonzeros	derived	one root per robot
+root_to_visited_linking	k*N rows	2kN nonzeros	derived	r<=y
+euler_balance	kN rows if A>0	2kA general or 2kAB binary	derived	zero-arc omission
+arc_activation	2kA rows	4kA general or 2kA(B+1) binary	derived
+arc_endpoint_linking	2kA rows	4kA nonzeros	derived
+visited_support	kN rows	2kN+2kA nonzeros	derived
+root_supply_linearization	3kN rows	7kN nonzeros	derived
+root_supply_definition	k rows	k(N+1) nonzeros	derived	explicit S_i equality
+flow_conservation	kN rows	2kA+2kN nonzeros	derived
+flow_capacity	kA rows	2kA nonzeros	derived
+makespan	k rows	k(A+1) general or k(AB+1) binary	derived
+binary_upper_bound	kA rows	kAB nonzeros	derived	only if unused codes exist

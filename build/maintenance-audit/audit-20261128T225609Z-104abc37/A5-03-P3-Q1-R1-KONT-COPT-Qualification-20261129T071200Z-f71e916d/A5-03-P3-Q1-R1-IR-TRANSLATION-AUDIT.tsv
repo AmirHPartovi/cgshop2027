@@ -1,0 +1,5 @@
+component	status
+P2 IR variable/domain preservation	not translated to COPT
+P2 IR coefficient preservation	not translated to COPT
+P2 root/flow equations	not translated to COPT
+reason	identity/license and COPT capability blocked

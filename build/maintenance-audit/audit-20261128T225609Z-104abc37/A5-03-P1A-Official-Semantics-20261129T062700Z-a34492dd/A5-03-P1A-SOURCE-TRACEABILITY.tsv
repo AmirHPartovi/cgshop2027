@@ -1,0 +1,13 @@
+source_id	source_type	path_or_url	version_or_commit_sha256	classification_supported_claims	limitation
+S-T01	authoritative problem statement	https://cgshop.ibr.cs.tu-bs.de/competition/cg-shop-2027/problem-description	current page	authoritative problem definition	k trajectories, coverage, objective, integer turning points, overlap outside region	page snapshot hash in source manifest
+S-T02	authoritative instance format	https://cgshop.ibr.cs.tu-bs.de/competition/cg-shop-2027/instance-format	current page	authoritative schemas	instance and solution JSON fields
+S-T03	official utility README	https://github.com/CG-SHOP/pyutils27/blob/main/README.md	80ce533adc3a09cd90e3bf74666f26a85a8bc367	implementation documentation	summary of verifier and objective
+S-T04	official utility verify.py	pinned snapshot	80ce533 commit	authoritative feasibility implementation	coverage and tour count behavior
+S-T05	official utility grid.py	pinned snapshot	80ce533 commit	authoritative sweep/rasterization implementation	unit-cell and segment equivalence
+S-T06	official utility schemas	pinned snapshot	80ce533 commit	authoritative solution/instance schema	integer, orthogonal, closure constraints
+S-T07	official utility tests	pinned snapshot	80ce533 commit	verifier test evidence	edge cases and naive reference
+S-T08	local rooted-flow derivation	docs/ip-kont-formulation.md	current repository	derivation/proof	abstract MILP semantics and A-G proof
+S-T09	phase02 addendum	build/exact-ip/phase02/MATHEMATICAL-STATUS-ADDENDUM.md	7be91d5 report hash	derivation/proof A-G	abstract only, KONT deferred
+S-T10	A1 counter	tools/instance_census/model_counts.py	f408f067... canonical A1 hash	accounting implementation	not proof of correctness
+S-T11	A1 tests	tests/test_instance_census_model_counts.py	4604f2c... canonical A1 test hash	accounting regression independent sparse oracle
+S-T12	existing KONT wrapper	src/algorithms/IlpAlgorithm.cpp	current repository	DOCUMENTED_SURROGATE	column-assignment model, not rooted flow

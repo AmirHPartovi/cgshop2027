@@ -1,0 +1,88 @@
+{
+  "run_id": "20261129T043220Z-6b71b6d2",
+  "inspection_scope": [
+    "/Users/amirpartovi/Downloads",
+    "/Applications/kont72/bin",
+    "/Applications/kont72-recovery-94b9cd3a/bin"
+  ],
+  "current_download_pair": {
+    "directory": "/Users/amirpartovi/Downloads/amirp120",
+    "pairing_basis": "Only one current same-directory .dat/.key pair was found in Downloads; both were regular files with matching modification times.",
+    "files": [
+      {
+        "path": "/Users/amirpartovi/Downloads/amirp120/license.dat",
+        "size_bytes": 537,
+        "mtime": "2026-09-21T18:11:00+0330",
+        "mode": "0664",
+        "uid": 501,
+        "gid": 20,
+        "file_type": "regular"
+      },
+      {
+        "path": "/Users/amirpartovi/Downloads/amirp120/license.key",
+        "size_bytes": 870,
+        "mtime": "2026-09-21T18:11:00+0330",
+        "mode": "0664",
+        "uid": 501,
+        "gid": 20,
+        "file_type": "regular"
+      }
+    ]
+  },
+  "existing_kont_location_metadata": [
+    {
+      "directory": "/Applications/kont72/bin",
+      "files": [
+        {
+          "path": "/Applications/kont72/bin/license.dat",
+          "size_bytes": 537,
+          "mtime": "2026-09-21T18:11:00+0330",
+          "mode": "0664",
+          "uid": 501,
+          "gid": 20,
+          "file_type": "regular"
+        },
+        {
+          "path": "/Applications/kont72/bin/license.key",
+          "size_bytes": 870,
+          "mtime": "2026-09-21T18:11:00+0330",
+          "mode": "0664",
+          "uid": 501,
+          "gid": 20,
+          "file_type": "regular"
+        }
+      ]
+    },
+    {
+      "directory": "/Applications/kont72-recovery-94b9cd3a/bin",
+      "files": [
+        {
+          "path": "/Applications/kont72-recovery-94b9cd3a/bin/license.dat",
+          "size_bytes": 537,
+          "mtime": "2026-09-21T18:11:00+0330",
+          "mode": "0664",
+          "uid": 501,
+          "gid": 80,
+          "file_type": "regular"
+        },
+        {
+          "path": "/Applications/kont72-recovery-94b9cd3a/bin/license.key",
+          "size_bytes": 870,
+          "mtime": "2026-09-21T18:11:00+0330",
+          "mode": "0664",
+          "uid": 501,
+          "gid": 80,
+          "file_type": "regular"
+        }
+      ]
+    }
+  ],
+  "r1_pair_identity": {
+    "content_identity_established": false,
+    "metadata_comparison": "Downloads files have the same respective sizes and modification times as the original and R1-staging license files.",
+    "reason_not_established": "License contents were not read, compared, or hashed, as required."
+  },
+  "path_observation": "An earlier scan observed the same filenames and metadata under Downloads/amirp120 2; that path was absent at the later scan, when the current pair was under Downloads/amirp120. No content-level identity claim is made.",
+  "source_unchanged_after_copy": true,
+  "content_read_or_hash": false
+}

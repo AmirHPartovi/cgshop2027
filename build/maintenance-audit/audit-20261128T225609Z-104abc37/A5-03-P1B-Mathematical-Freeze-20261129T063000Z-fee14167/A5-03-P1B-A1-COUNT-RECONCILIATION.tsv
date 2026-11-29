@@ -1,0 +1,24 @@
+object_or_family	symbolic_expression_A1	derivation_basis	status
+general_binary_variables	k(2N+A)	y,r=2kN; w=kA	established
+general_integer_variables	kA	x=kA	established
+general_continuous_variables	k(A+N+1)+1	f=kA,s=kN,S=k,L=1	established
+binary_variables	k(2N+A+AB)	y,r=2kN,w=kA,z=kAB	established
+binary_continuous_variables	k(A+N+1)+1	f=kA,s=kN,S=k,L=1	established
+coverage_rows	M	M target rows	established
+root_selection_rows	k	k row roots	established
+root_to_visited_rows	kN	kN r<=y rows	established
+euler_rows	kN if A>0	else 0	empty graph omission	established
+euler_nonzeros_general	2kA	one out and in coefficient per arc	established
+euler_nonzeros_binary	2kAB	B-weighted coefficients for x	established
+arc_activation_rows	2kA	two inequalities per arc	established
+arc_activation_nonzeros_general	4kA	w,x and upper-bound rows	established
+arc_activation_nonzeros_binary	2kA(B+1)	first row B+1 coefficients; second B+1 coefficients	established
+arc_endpoint_rows	2kA	tail and head row per arc	established
+visited_support_rows	kN	one support row per vertex	established
+root_supply_linearization_rows	3kN	three product linearization rows	established
+root_supply_definition_rows	k	S=sum y one row per robot	established
+flow_conservation_rows	kN	one balance row per vertex	established
+flow_capacity_rows	kA	one per arc	established
+makespan_rows	k	k ell<=L rows	established
+binary_upper_bound_rows	kA if required	one row per arc-bit? A1 uses kA rows	established under x<=U definition
+binary_upper_bound_nonzeros	kAB	k weighted digit coefficients per arc	established

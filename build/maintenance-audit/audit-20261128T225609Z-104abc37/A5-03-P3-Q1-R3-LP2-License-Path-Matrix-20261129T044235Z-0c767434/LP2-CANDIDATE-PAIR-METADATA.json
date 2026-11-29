@@ -1,0 +1,40 @@
+{
+  "source": "LP1-identified current Downloads pair",
+  "pair_directory": "/Users/amirpartovi/Downloads/amirp120",
+  "pairing_basis": "Only two .dat/.key candidates were present in this directory; both were regular files with matching modification times and constitute the LP1-identified pair.",
+  "directory_metadata": {
+    "mode": "0700",
+    "uid": 501,
+    "gid": 20
+  },
+  "files": [
+    {
+      "path": "/Users/amirpartovi/Downloads/amirp120/license.dat",
+      "name_case": "license.dat",
+      "size_bytes": 537,
+      "mtime": "2026-09-21T18:11:00+0330",
+      "mode": "0664",
+      "uid": 501,
+      "gid": 20,
+      "file_type": "regular file"
+    },
+    {
+      "path": "/Users/amirpartovi/Downloads/amirp120/license.key",
+      "name_case": "license.key",
+      "size_bytes": 870,
+      "mtime": "2026-09-21T18:11:00+0330",
+      "mode": "0664",
+      "uid": 501,
+      "gid": 20,
+      "file_type": "regular file"
+    }
+  ],
+  "download_package_context": "The pair was in the same Downloads subdirectory; no associated archive or other package metadata was identified there.",
+  "same_as_r1_pair": {
+    "content_identity_established": false,
+    "metadata": "Each file has the same respective size and modification time as the corresponding original and R1-staging license file.",
+    "limitation": "No license content was read, compared, decoded, or hashed."
+  },
+  "source_modified": false,
+  "license_payload_hashes_recorded": false
+}

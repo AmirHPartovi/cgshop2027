@@ -1,0 +1,8 @@
+probe	expected	status
+MIP feasible	minimum 1	qualified in retry
+continuous	minimum 2	qualified in retry
+infeasible	no feasible solution	qualified in retry
+integer maximize	maximum 3	qualified in retry
+time watchdog	child terminated	qualified
+RSS memory allocation	monitor/terminate blocked by fork exhaustion	UNQUALIFIED
+official checker valid/invalid	schema and feasibility behavior	qualified

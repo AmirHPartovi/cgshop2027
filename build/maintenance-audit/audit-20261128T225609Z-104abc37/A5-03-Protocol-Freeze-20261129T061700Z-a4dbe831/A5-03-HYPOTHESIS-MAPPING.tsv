@@ -1,0 +1,7 @@
+hypothesis_id	layer	independent_variables	dependent_variables	matched_evidence	falsification	status
+H1	empirical	N,A,M,P,k,I_total	model-build wall time,export time,model size	MP-IN and MP-NI	Predefine monotonic or controlled-difference criterion after implementation	PROTOCOL_READY_PENDING_IMPLEMENTATION
+H2	algebraic plus empirical	kMP,I_total,coverage share	family nonzeros,build time	MP-NI	Direct formula disagreement or no controlled nonzero response	ALGEBRA_READY_EMPIRICAL_BLOCKED
+H3	algebraic plus within-instance	B,binary/general ratios	actual counts,construction time,export,solver outcomes	No MP-B pairs; canonical within-instance pairs only	No exact implementation; falsification requires measured paired outcomes	BLOCKED_BY_MP-B_ZERO_AND_IMPLEMENTATION
+H4	empirical	k	robot-indexed sizes and I_total	MP-K=9	Measured robot-indexed scaling contradicting controlled formula	PROTOCOL_READY_PENDING_IMPLEMENTATION
+H5	empirical	aspect ratio	model characteristics/build behavior	MP-S=11	No controlled structural/measurement contrast beyond formulas	PROTOCOL_READY_PENDING_IMPLEMENTATION
+H6	within-instance empirical	formulation encoding	construction,presolve,solver,gap,solution	same Tier 0 instance across two formulations	Requires equivalence; no fixed size-only outcome assumed	BLOCKED_BY_IMPLEMENTATION_AND_EQUIVALENCE

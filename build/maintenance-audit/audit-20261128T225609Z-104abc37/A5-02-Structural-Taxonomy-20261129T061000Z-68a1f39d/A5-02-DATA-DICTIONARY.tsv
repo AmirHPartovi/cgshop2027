@@ -1,0 +1,20 @@
+field	type	unit_or_interpretation	mathematical_definition	stored_or_derived	source_fields	dependencies	zero_valid	log_valid	interpretation
+Nx	integer	columns	geometry.Nx	stored	A and N		Nx>=1	No	center-grid width
+Ny	integer	rows	geometry.Ny	stored	A and N		Ny>=1	No	center-grid height
+N	integer	vertices	Nx*Ny	derived	Nx,Ny	Nx,Ny	N>0	log10	center-domain vertex count
+A	integer	directed arcs	2*((Nx-1)*Ny+Nx*(Ny-1))	derived	Nx,Ny		A>=0	log10	rectangular-grid coupling
+M	integer	target cells	geometry.M	stored	I and coverage		M>=1	log10	not density
+P	integer	cutter cells	geometry.P	stored	I and coverage		P>=1	log10	not occupancy
+k	integer	robot count	record.robots	stored	I and robot axes		k>=1	No	observed 1,2,3
+D	integer	steps	(Nx-1)+(Ny-1)	derived	Nx,Ny		D>=0	log10	diameter bound
+U	integer	M*D	M*D	derived	M,D	M,D	U>=0	log10	multiplicity upper bound
+B	integer	bits	U.bit_length()	derived	U		B>=0	No	standard bit_length
+I_per_robot	integer	incidences	M*P	derived	M,P	M,P	I>0	log10	structural incidence
+I_coverage_total	integer	incidences	k*M*P	derived	k,M,P	k,M,P	I>0	log10	not memory cost
+aspect	float	dimensionless	max(Nx,Ny)/min(Nx,Ny)	derived	Nx,Ny	Nx,Ny	valid >0	log10	shape, not hardness
+M_N	float	dimensionless	M/N	derived	M,N	M,N	N>0	No	target count/center vertex count, not density
+coverage_share_general	float	fraction	coverage nonzeros/general nonzeros	derived	family,total	denominator	0..1	No	denominator zero handled
+coverage_share_binary	float	fraction	coverage nonzeros/binary nonzeros	derived	family,total	denominator	0..1	No	denominator zero handled
+variable_ratio	float	dimensionless	binary variables/general variables	derived	both totals	denominator	valid >0	log10	binary/general expansion
+row_ratio	float	dimensionless	binary rows/general rows	derived	both totals	denominator	valid >0	log10	binary/general expansion
+nonzero_ratio	float	dimensionless	binary nonzeros/general nonzeros	derived	both totals	denominator	valid >0	log10	binary/general expansion

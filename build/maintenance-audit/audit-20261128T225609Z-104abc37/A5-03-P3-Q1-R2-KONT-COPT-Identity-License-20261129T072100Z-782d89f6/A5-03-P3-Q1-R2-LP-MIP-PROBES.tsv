@@ -1,0 +1,4 @@
+probe	status
+KONT LP synthetic	not authorized
+KONT binary MIP synthetic	not authorized
+KONT general integer MIP synthetic	not authorized

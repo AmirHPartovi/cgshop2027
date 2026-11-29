@@ -1,0 +1,6 @@
+issue_id	status	limitation	prevents_P2
+P1B-01	closed	integer-lattice graph exactness no	none
+P1B-02	closed	continuous unit-edge coverage exact	no
+P1B-03	closed	binary encoding exact	no
+P1B-04	implementation_pending	no production decoder/model builder exists	yes, implementation gate not mathematical
+P1B-05	implementation_pending	no official-pyutils integration exists	yes, independent verification gate

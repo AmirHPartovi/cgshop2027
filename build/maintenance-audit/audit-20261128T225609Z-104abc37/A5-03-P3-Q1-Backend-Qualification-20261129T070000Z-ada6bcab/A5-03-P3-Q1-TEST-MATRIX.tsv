@@ -1,0 +1,8 @@
+test	status
+mixed_integer_feasible	PASS_or_SKIPPED_BY_RESOURCE
+continuous_linear	PASS_or_SKIPPED_BY_RESOURCE
+infeasible_model	PASS_or_SKIPPED_BY_RESOURCE
+integer_maximize	PASS_or_SKIPPED_BY_RESOURCE
+watchdog_normal_and_timeout	PASS
+memory_policy_and_allocation	BLOCKED
+official_schema_and_verifier	PASS

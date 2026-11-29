@@ -1,0 +1,6 @@
+U	B	2^B-1	category	z_condition	result
+0	0	0	Z	none	no z variables
+1	1	1	S	z generated because U>0	one z per arc
+2	2	3	N	z generated because U>0	two z variables per arc
+3	2	3	S	z generated because U>0	two z variables per arc
+7	3	7	S	z generated because U>0	three z variables per arc

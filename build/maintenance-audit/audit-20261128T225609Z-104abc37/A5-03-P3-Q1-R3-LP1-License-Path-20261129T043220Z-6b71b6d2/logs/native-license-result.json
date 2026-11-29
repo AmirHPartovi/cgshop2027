@@ -1,0 +1,14 @@
+{
+  "supervisor": "tools.solver_qualification.posix_spawn_supervisor.run_isolated",
+  "exit_status": 1,
+  "wall_seconds": 1.3490860409983725,
+  "terminated_by_watchdog": false,
+  "memory_terminated": false,
+  "peak_rss_bytes": 212992,
+  "stdout_stderr_combined": "banner=KONT v7.2.4. Build date Mar 14 2025\ncreate_env_code=4\nretcode_message=API call failed: invalid license\nlicense_message_class=other_redacted\n",
+  "environment_overrides": {
+    "KONT_HOME": "/Applications/kont72-recovery-94b9cd3a",
+    "KONT_LICENSE_DIR": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP1-License-Path-20261129T043220Z-6b71b6d2/license"
+  },
+  "test_scope": "KONT_CreateEnvWithPath license initialization only; no model created"
+}

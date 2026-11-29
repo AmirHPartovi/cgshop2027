@@ -1,0 +1,15 @@
+case	intended_property	current_status	proof_or_missing_constraint
+disconnected selected component	single Euler connected route	R HANDLED	flow reachability and balance prove no disconnected visited active component
+invalid root supply	siv exact S r	handled	three root-supply rows force exact product
+zero-flow selected structure	stationary zero-arc robot	handled	S=1,r root,s=1,flow=0
+multiple roots	one root only	reject	one sum r=1 per robot
+repeated movements	preserve repeated arc traversals	handled	x general integer or encoded integer counts copies
+boundary coverage	closed unit-square contact	requires official incidence	uses C0 and closed unit square relation
+route leaves region	and returns	Q and no containment restriction	handled	Q is finite usefulness domain, clamping cannot increase length
+long segment	subdivide exact unit arcs	handled	each unit edge has unit length and union sweep
+intermediate coverage	cover at unit endpoint positions	handled	proven endpoint union
+position near Q boundary	keep true boundary positions and edges	handled	Q integer intervals include extrema
+unused binary codes	must be excluded	handled	x<=U
+binary upper-bound violation	z pattern above U	rejected	x<=U
+objective mismatch	no sum or area objective	mismatch absent	L=max ell
+multiple robots	exact k roots and coverage	handled	k independent tours and global coverage

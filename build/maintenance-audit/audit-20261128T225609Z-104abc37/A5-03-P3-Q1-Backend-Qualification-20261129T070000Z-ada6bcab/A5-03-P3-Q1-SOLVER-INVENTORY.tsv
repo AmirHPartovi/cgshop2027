@@ -1,0 +1,3 @@
+backend	executable_or_package	version	availability	license	status
+Gurobi	/usr/local/bin/gurobi_cl	13.0.2	available	license file /Users/amirpartovi/gurobi.lic	usable for synthetic qualification, exact license details not exposed
+KONT	/Applications/kont72/bin/kont_cmd	unknown	not initialized	license unknown	not target backend

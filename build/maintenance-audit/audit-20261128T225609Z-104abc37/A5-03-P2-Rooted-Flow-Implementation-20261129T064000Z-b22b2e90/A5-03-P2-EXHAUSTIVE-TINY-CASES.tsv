@@ -1,0 +1,5 @@
+case	formulation_reference	enumeration_scope	result
+1x1 stationary both	one vertex, zero arcs	unit root assignment	handled
+2x1 directed cycle both	2 vertices, 2 arcs	single-robot cycle assignment	handled
+binary boundary	U=0/ U=2	bit count 0/2	handled
+disconnected component	synthetic missing assignment	invalid assignment rejected

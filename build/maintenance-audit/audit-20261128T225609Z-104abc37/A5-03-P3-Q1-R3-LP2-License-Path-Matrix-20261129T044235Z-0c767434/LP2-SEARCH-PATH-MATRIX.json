@@ -1,0 +1,144 @@
+{
+  "run_id": "20261129T044235Z-0c767434",
+  "staging_library": "/Applications/kont72-recovery-94b9cd3a/lib/libkont.dylib",
+  "test_pair_source": "/Users/amirpartovi/Downloads/amirp120",
+  "pair_copies": {
+    "method": "ditto --rsrc --extattr --acl",
+    "exact_lowercase_filenames": true,
+    "metadata_preserved": true,
+    "license_payload_hashes_recorded": false,
+    "per_test_directories": {
+      "tests/home-default/kont": [
+        {"name": "license.dat", "size_bytes": 537, "mode": "0664", "uid": 501, "gid": 20},
+        {"name": "license.key", "size_bytes": 870, "mode": "0664", "uid": 501, "gid": 20}
+      ],
+      "tests/environment-variable": [
+        {"name": "license.dat", "size_bytes": 537, "mode": "0664", "uid": 501, "gid": 20},
+        {"name": "license.key", "size_bytes": 870, "mode": "0664", "uid": 501, "gid": 20}
+      ],
+      "tests/installation-local/bin": [
+        {"name": "license.dat", "size_bytes": 537, "mode": "0664", "uid": 501, "gid": 20},
+        {"name": "license.key", "size_bytes": 870, "mode": "0664", "uid": 501, "gid": 20}
+      ],
+      "tests/explicit-api-path": [
+        {"name": "license.dat", "size_bytes": 537, "mode": "0664", "uid": 501, "gid": 20},
+        {"name": "license.key", "size_bytes": 870, "mode": "0664", "uid": 501, "gid": 20}
+      ]
+    }
+  },
+  "runner": "tools.solver_qualification.posix_spawn_supervisor.run_isolated",
+  "timeout_seconds": 20,
+  "rss_cap_bytes": 536870912,
+  "preliminary_run": {
+    "artifact": "logs/preliminary-matrix-results-confounded.json",
+    "used_for_conclusions": false,
+    "reason": "KONT_HOME pointed to R1 staging, which already contained an older pair."
+  },
+  "controlled_matrix": [
+    {
+      "test": "home_default",
+      "api": "KONT_CreateEnv",
+      "license_path": "tests/home-default/kont",
+      "environment": {
+        "HOME": "tests/home-default",
+        "KONT_LICENSE_DIR": "unset",
+        "KONT_HOME": "empty isolated test directory"
+      },
+      "other_search_roots": "empty",
+      "exit_status": 1,
+      "kont_return_code": 4,
+      "license_message_class": "other_redacted",
+      "watchdog_or_memory_termination": false,
+      "outcome": "LICENSE_DISCOVERED_BUT_REJECTED"
+    },
+    {
+      "test": "environment_variable",
+      "api": "KONT_CreateEnv",
+      "license_path": "tests/environment-variable",
+      "environment": {
+        "HOME": "empty isolated test directory",
+        "KONT_LICENSE_DIR": "tests/environment-variable",
+        "KONT_HOME": "empty isolated test directory"
+      },
+      "kont_license_dir_visible_to_child": true,
+      "other_search_roots": "empty",
+      "exit_status": 1,
+      "kont_return_code": 4,
+      "license_message_class": "other_redacted",
+      "watchdog_or_memory_termination": false,
+      "outcome": "LICENSE_DISCOVERED_BUT_REJECTED"
+    },
+    {
+      "test": "installation_local",
+      "api": "KONT_CreateEnvWithPath",
+      "license_path": "tests/installation-local/bin",
+      "local_cli_copy": "byte-for-byte KONT 7.2.4 CLI copy; not executed",
+      "environment": {
+        "HOME": "empty isolated test directory",
+        "KONT_LICENSE_DIR": "unset",
+        "KONT_HOME": "isolated test installation"
+      },
+      "exit_status": 1,
+      "kont_return_code": 4,
+      "license_message_class": "other_redacted",
+      "watchdog_or_memory_termination": false,
+      "outcome": "LICENSE_DISCOVERED_BUT_REJECTED"
+    },
+    {
+      "test": "explicit_api_path",
+      "api": "KONT_CreateEnvWithPath",
+      "license_path": "tests/explicit-api-path",
+      "argument": "absolute directory path without trailing separator",
+      "environment": {
+        "HOME": "empty isolated test directory",
+        "KONT_LICENSE_DIR": "unset",
+        "KONT_HOME": "empty isolated test directory"
+      },
+      "exit_status": 1,
+      "kont_return_code": 4,
+      "license_message_class": "other_redacted",
+      "watchdog_or_memory_termination": false,
+      "outcome": "LICENSE_DISCOVERED_BUT_REJECTED"
+    },
+    {
+      "test": "missing_pair_control",
+      "api": "KONT_CreateEnvWithPath",
+      "license_path": "tests/no-license-control",
+      "environment": {
+        "HOME": "empty isolated test directory",
+        "KONT_LICENSE_DIR": "unset",
+        "KONT_HOME": "empty isolated test directory"
+      },
+      "exit_status": 0,
+      "kont_return_code": 0,
+      "diagnostic": "No license found; KONT starts with size limitations for non-commercial use.",
+      "search_log": "No license files in specified directory, current working directory, helper binary directory, HOME, or KONT_LICENSE_DIR.",
+      "watchdog_or_memory_termination": false,
+      "outcome": "LICENSE_NOT_FOUND"
+    },
+    {
+      "test": "explicit_pair_with_empty_env",
+      "api": "KONT_CreateEnvWithPath",
+      "explicit_directory": "tests/explicit-api-path (contains pair)",
+      "KONT_LICENSE_DIR": "tests/explicit-env-empty (empty)",
+      "exit_status": 1,
+      "kont_return_code": 4,
+      "outcome": "Explicit directory is independently considered; empty environment path does not override it."
+    },
+    {
+      "test": "empty_explicit_with_env_pair",
+      "api": "KONT_CreateEnvWithPath",
+      "explicit_directory": "tests/no-license-control (empty)",
+      "KONT_LICENSE_DIR": "tests/environment-variable (contains pair)",
+      "exit_status": 1,
+      "kont_return_code": 4,
+      "outcome": "KONT_LICENSE_DIR is also considered when an explicit path is supplied; this is supplementary lookup behavior."
+    }
+  ],
+  "overall_result": "All candidate locations returned KONT_RETCODE_LICENSE (4); the no-pair control returned KONT_RETCODE_OK (0) with an explicit no-license diagnostic. This isolates discovery from the subsequent generic validation failure.",
+  "documented_home_vs_environment_precedence": "KONT install guide states that when both $HOME/kont and KONT_LICENSE_DIR contain pairs, the HOME pair is checked and used first. Not separately tested with two different pairs; LP2 preserved one candidate pair only.",
+  "copied_cli_sha256_matches_staging": "1dfb0fef5047ae358bba2022bdff9012bde8c69dcd91580616735f26927c95d4",
+  "raw_license_message_recorded": false,
+  "license_payload_hashes_recorded": false,
+  "model_created": false
+}

@@ -1,0 +1,19 @@
+{
+  "checked_solver": "KONT",
+  "exact_rooted_flow_binary_implementation": false,
+  "exact_rooted_flow_general_integer_implementation": false,
+  "exact_version": "not established",
+  "executable": "/Applications/kont72/bin/kont_cmd",
+  "executable_exists": true,
+  "ip_kont_exact_mode": "unavailable",
+  "license_available": "uncertain",
+  "license_initialization": "failed; executable reported Fail to initialize KONT command-line tool",
+  "memory_limit_configurable": "OS/process monitoring not yet validated",
+  "one_thread_configurable": "not established",
+  "protocol_status": "BLOCKED",
+  "python_api": "unavailable",
+  "seed_control": "not established",
+  "statistics_extractable": "existing surrogate wrapper captures limited raw log/status",
+  "surrogate_only": "vertical-column assignment surrogate",
+  "time_limit_configurable": "existing wrapper supports process timeout but exact KONT MIP controls not established"
+}

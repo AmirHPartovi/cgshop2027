@@ -1,0 +1,6 @@
+{
+  "ad_hoc_resign_performed": false,
+  "original_modified": false,
+  "staging_signature_changed": false,
+  "reason": "staging CLI starts and native library loads without re-signing"
+}

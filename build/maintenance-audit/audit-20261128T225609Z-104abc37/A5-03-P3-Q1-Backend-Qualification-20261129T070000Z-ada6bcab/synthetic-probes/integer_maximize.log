@@ -1,0 +1,212 @@
+
+Gurobi 13.0.2 (mac64[arm], gurobi_cl) logging started Sun Nov 29 07:00:55 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865720
+Set parameter TimeLimit to value 300
+Set parameter LogFile to value "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.log"
+Set parameter Seed to value 20261129
+Set parameter Threads to value 1
+Using license file /Users/amirpartovi/gurobi.lic
+
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (mac64[arm] - Darwin 27.2.0 26B131)
+Copyright (c) 2026, Gurobi Optimization, LLC
+
+Read LP format model from file /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.lp
+Reading time = 0.00 seconds
+obj: 1 rows, 2 columns, 2 nonzeros
+
+Using Gurobi shared library /Library/gurobi1302/macos_universal2/lib/libgurobi130.dylib
+
+CPU model: Apple M1 Pro
+Thread count: 8 physical cores, 8 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  300
+Seed  20261129
+Threads  1
+
+Optimize a model with 1 rows, 2 columns and 2 nonzeros (Max)
+Model fingerprint: 0xe3aef047
+Model has 2 linear objective coefficients
+Variable types: 0 continuous, 2 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [3e+00, 3e+00]
+  RHS range        [3e+00, 3e+00]
+
+Found heuristic solution: objective 3.0000000
+Presolve removed 1 rows and 2 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 3 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.000000000000e+00, best bound 3.000000000000e+00, gap 0.0000%
+
+Wrote result file '/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.sol'
+
+
+Gurobi 13.0.2 (mac64[arm], gurobi_cl) logging started Sun Nov 29 07:02:09 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865720
+Set parameter TimeLimit to value 300
+Set parameter LogFile to value "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.log"
+Set parameter Seed to value 20261129
+Set parameter Threads to value 1
+Using license file /Users/amirpartovi/gurobi.lic
+
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (mac64[arm] - Darwin 27.2.0 26B131)
+Copyright (c) 2026, Gurobi Optimization, LLC
+
+Read LP format model from file /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.lp
+Reading time = 0.00 seconds
+obj: 1 rows, 2 columns, 2 nonzeros
+
+Using Gurobi shared library /Library/gurobi1302/macos_universal2/lib/libgurobi130.dylib
+
+CPU model: Apple M1 Pro
+Thread count: 8 physical cores, 8 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  300
+Seed  20261129
+Threads  1
+
+Optimize a model with 1 rows, 2 columns and 2 nonzeros (Max)
+Model fingerprint: 0xe3aef047
+Model has 2 linear objective coefficients
+Variable types: 0 continuous, 2 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [3e+00, 3e+00]
+  RHS range        [3e+00, 3e+00]
+
+Found heuristic solution: objective 3.0000000
+Presolve removed 1 rows and 2 columns
+Presolve time: 0.01s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.01 seconds (0.00 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 3 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.000000000000e+00, best bound 3.000000000000e+00, gap 0.0000%
+
+Wrote result file '/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.sol'
+
+
+Gurobi 13.0.2 (mac64[arm], gurobi_cl) logging started Sun Nov 29 07:03:28 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865720
+Set parameter TimeLimit to value 300
+Set parameter LogFile to value "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.log"
+Set parameter Seed to value 20261129
+Set parameter Threads to value 1
+Using license file /Users/amirpartovi/gurobi.lic
+
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (mac64[arm] - Darwin 27.2.0 26B131)
+Copyright (c) 2026, Gurobi Optimization, LLC
+
+Read LP format model from file /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.lp
+Reading time = 0.00 seconds
+obj: 1 rows, 2 columns, 2 nonzeros
+
+Using Gurobi shared library /Library/gurobi1302/macos_universal2/lib/libgurobi130.dylib
+
+CPU model: Apple M1 Pro
+Thread count: 8 physical cores, 8 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  300
+Seed  20261129
+Threads  1
+
+Optimize a model with 1 rows, 2 columns and 2 nonzeros (Max)
+Model fingerprint: 0xe3aef047
+Model has 2 linear objective coefficients
+Variable types: 0 continuous, 2 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [3e+00, 3e+00]
+  RHS range        [3e+00, 3e+00]
+
+Found heuristic solution: objective 3.0000000
+Presolve removed 1 rows and 2 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 3 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.000000000000e+00, best bound 3.000000000000e+00, gap 0.0000%
+
+Wrote result file '/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.sol'
+
+
+Gurobi 13.0.2 (mac64[arm], gurobi_cl) logging started Sun Nov 29 07:03:43 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2865720
+Set parameter TimeLimit to value 300
+Set parameter LogFile to value "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.log"
+Set parameter Seed to value 20261129
+Set parameter Threads to value 1
+Using license file /Users/amirpartovi/gurobi.lic
+
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (mac64[arm] - Darwin 27.2.0 26B131)
+Copyright (c) 2026, Gurobi Optimization, LLC
+
+Read LP format model from file /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.lp
+Reading time = 0.00 seconds
+obj: 1 rows, 2 columns, 2 nonzeros
+
+Using Gurobi shared library /Library/gurobi1302/macos_universal2/lib/libgurobi130.dylib
+
+CPU model: Apple M1 Pro
+Thread count: 8 physical cores, 8 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  300
+Seed  20261129
+Threads  1
+
+Optimize a model with 1 rows, 2 columns and 2 nonzeros (Max)
+Model fingerprint: 0xe3aef047
+Model has 2 linear objective coefficients
+Variable types: 0 continuous, 2 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [3e+00, 3e+00]
+  RHS range        [3e+00, 3e+00]
+
+Found heuristic solution: objective 3.0000000
+Presolve removed 1 rows and 2 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 3 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.000000000000e+00, best bound 3.000000000000e+00, gap 0.0000%
+
+Wrote result file '/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-Backend-Qualification-20261129T070000Z-ada6bcab/synthetic-probes/integer_maximize.sol'
+

@@ -1,0 +1,10 @@
+{
+  "executable": "/Applications/kont72/bin/kont_cmd",
+  "sha256": "1dfb0fef5047ae358bba2022bdff9012bde8c69dcd91580616735f26927c95d4",
+  "file_type": "Mach-O universal binary",
+  "architectures": ["x86_64", "arm64"],
+  "signature": "ad-hoc, linker-signed",
+  "banner": "KONT v7.2.4. Build date Mar 14 2025",
+  "library": "/Applications/kont72/lib/libkont.dylib",
+  "library_sha256": "56d73e0ec86beff48b947ffa7d8f3d858be2dc99b21f9b144b9f061fa438455a"
+}

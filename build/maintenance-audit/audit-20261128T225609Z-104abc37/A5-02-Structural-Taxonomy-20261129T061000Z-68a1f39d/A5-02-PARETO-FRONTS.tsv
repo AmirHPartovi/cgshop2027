@@ -1,0 +1,22 @@
+front_objective_x	front_objective_y	direction	instance	objective_x_value	objective_y_value	Nx	Ny	aspect
+I_coverage_total	B	maximize both	euronight0070000_8749k_3s12.instance.json	136058413824	36	4583	3185	1.4389324960753531
+I_coverage_total	B	maximize both	octa2104_8486k_3l8.instance.json	36659640960	37	5003	5297	1.0587647411553067
+N	I_coverage_total	maximize both	euronight0070000_8749k_3s12.instance.json	14596855	136058413824	4583	3185	1.4389324960753531
+N	I_coverage_total	maximize both	iso14835_5525k_3d5.instance.json	33720835	12531090096	5273	6395	1.2127820974777166
+N	I_coverage_total	maximize both	octa2104_8486k_3l8.instance.json	26500891	36659640960	5003	5297	1.0587647411553067
+N	I_coverage_total	maximize both	srpg133_3600k_3d12.instance.json	18113527	43541680896	4259	4253	1.0014107688690337
+N	aspect	maximize N, maximize aspect	boa28924_2546k_3l12.instance.json	4143865	2.5411119812059515	1277	3245	2.5411119812059515
+N	aspect	maximize N, maximize aspect	euronight0070000_8749k_3s12.instance.json	14596855	1.4389324960753531	4583	3185	1.4389324960753531
+N	aspect	maximize N, maximize aspect	fjr3672_65k_2p4.instance.json	191915	11.183206106870228	131	1465	11.183206106870228
+N	aspect	maximize N, maximize aspect	fqm5087_1335k_3l3.instance.json	2175175	8.013435700575815	4175	521	8.013435700575815
+N	aspect	maximize N, maximize aspect	iso14835_5525k_3d5.instance.json	33720835	1.2127820974777166	5273	6395	1.2127820974777166
+N	aspect	maximize N, maximize aspect	iso4319_1832k_2x11.instance.json	7119607	1.4590312358533273	2209	3223	1.4590312358533273
+N	aspect	maximize N, maximize aspect	isoa22945_6183k_3l3.instance.json	18056533	1.2563967290952256	3791	4763	1.2563967290952256
+N	aspect	maximize N, maximize aspect	octa6025_3600k_3p12.instance.json	16035517	1.2588960493135333	3569	4493	1.2588960493135333
+binary_variables	binary_nonzeros	maximize both	euronight0070000_8749k_3s12.instance.json	6785766475	176641640961	4583	3185	1.4389324960753531
+binary_variables	binary_nonzeros	maximize both	iso14835_5525k_3d5.instance.json	15677527975	106292770413	5273	6395	1.2127820974777166
+binary_variables	binary_nonzeros	maximize both	octa2104_8486k_3l8.instance.json	12638514811	112252221789	5003	5297	1.0587647411553067
+general_variables	general_nonzeros	maximize both	euronight0070000_8749k_3s12.instance.json	656718655	139692238389	4583	3185	1.4389324960753531
+general_variables	general_nonzeros	maximize both	iso14835_5525k_3d5.instance.json	1517227555	20926387881	5273	6395	1.2127820974777166
+general_variables	general_nonzeros	maximize both	octa2104_8486k_3l8.instance.json	1192354699	43257312225	5003	5297	1.0587647411553067
+general_variables	general_nonzeros	maximize both	srpg133_3600k_3d12.instance.json	814955503	48051080901	4259	4253	1.0014107688690337

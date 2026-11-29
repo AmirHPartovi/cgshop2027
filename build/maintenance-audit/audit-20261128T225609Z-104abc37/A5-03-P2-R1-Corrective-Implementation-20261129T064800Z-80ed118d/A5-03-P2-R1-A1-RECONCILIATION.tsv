@@ -1,0 +1,6 @@
+case	status	result
+U0 general/binary	PASS	no z, no upper-bound row
+U1 saturated general/binary	PASS	B1 z present, no upper-bound row
+U2 nonsaturated general/binary	PASS	two z bits, upper-bound row present
+U3 saturated general/binary	PASS	two z bits, no upper-bound row
+250 canonical records	PASS	variable,row,nonzero,family counts checked in test

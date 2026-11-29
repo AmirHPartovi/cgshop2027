@@ -1,0 +1,5 @@
+KONT v7.2.4. Build date Mar 14 2025
+KONT> get version
+KONT>  exit
+  Unknown KONT parameter or attribute: version
+  Exiting KONT ...

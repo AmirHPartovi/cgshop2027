@@ -1,0 +1,76 @@
+{
+  "run_id": "20261129T045558Z-9bd5c397",
+  "phase": "P3-Q1-R3-LP3",
+  "repository": "AmirHPartovi/cgshop2027",
+  "branch": "main",
+  "head": "06bd8db7cd1606439c183ad10a9212fd9f1a7a83",
+  "primary_result": "LICENSE_REJECTION_CAUSE_UNRESOLVED",
+  "prior_integrity": {
+    "LP1": "14/14",
+    "LP2": "16/16 eligible artifacts",
+    "R1": "12/12",
+    "macOS_R3": "14/14",
+    "R2": "13/13"
+  },
+  "license_inspection": {
+    "documented_format": "plaintext key-value metadata",
+    "license_dat_read_locally": true,
+    "license_key_opened": false,
+    "raw_license_values_emitted": false,
+    "license_payload_hashes_computed": false,
+    "license_files_modified": false
+  },
+  "sanitized_findings": {
+    "license_version_major": 7,
+    "license_version_minor": 2,
+    "version_major_compatible_with_kont_7_2_4": true,
+    "expiry_date": "2027-01-30",
+    "expired_on_lp1_lp2_or_lp3_date": false,
+    "username_field_matches_current_account": true,
+    "mac_field_present_match": "UNKNOWN",
+    "cpuid_field_present_match": "UNKNOWN",
+    "license_type_identified": "UNKNOWN",
+    "product_identifier_field_present": false,
+    "entitlement_metadata_present": false
+  },
+  "hardware_report": {
+    "local_copy_found": false,
+    "actual_identifiers_emitted": false,
+    "hardware_utility_rerun": false,
+    "binding_comparison": "UNKNOWN"
+  },
+  "native_validation": {
+    "latest_result": "KONT_RETCODE_LICENSE",
+    "validator_status": "DOCUMENTED_KONT_LICGEN_ABSENT",
+    "cryptographic_validity": "UNKNOWN",
+    "entitlement_validity": "UNKNOWN",
+    "root_cause": "UNKNOWN"
+  },
+  "original_installation_modified": false,
+  "R1_staging_installation_modified": false,
+  "source_license_files_modified": false,
+  "solver_model_or_benchmark_executed": false,
+  "readiness_flags": {
+    "P3_KONT_LICENSE_FORMAT_IDENTIFIED": "YES",
+    "P3_KONT_LICENSE_VERSION_IDENTIFIED": "YES",
+    "P3_KONT_LICENSE_VERSION_COMPATIBLE": "YES",
+    "P3_KONT_LICENSE_EXPIRED": "NO",
+    "P3_KONT_LICENSE_USERNAME_MATCH": "YES",
+    "P3_KONT_LICENSE_MAC_MATCH": "UNKNOWN",
+    "P3_KONT_LICENSE_CPUID_MATCH": "UNKNOWN",
+    "P3_KONT_LICENSE_HARDWARE_BINDING_MATCH": "UNKNOWN",
+    "P3_KONT_LICENSE_METADATA_CONSISTENT": "UNKNOWN",
+    "P3_KONT_LICENSE_CRYPTOGRAPHIC_VALIDITY": "UNKNOWN",
+    "P3_KONT_LICENSE_ENTITLEMENT_VALIDITY": "UNKNOWN",
+    "P3_KONT_LICENSE_NATIVE_VALIDATION": "NO",
+    "P3_KONT_LICENSE_ROOT_CAUSE": "UNKNOWN",
+    "P3_KONT_NATIVE_BACKEND_CANDIDATE": "NO",
+    "P3_KONT_P2_ADAPTER_QUALIFIED": "NO",
+    "P3_SOLVER_EXPERIMENT_READY": "NO"
+  },
+  "integrity_policy": {
+    "LP3_manifest_self_excluded": true,
+    "license_payloads_excluded": true,
+    "hardware_identifiers_present": false
+  }
+}

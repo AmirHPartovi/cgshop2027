@@ -1,0 +1,40 @@
+{
+  "run_id": "20261129T063000Z-fee14167",
+  "start_timestamp": "2026-11-29T06:30:00Z",
+  "end_timestamp": "2026-11-29T06:40:00Z",
+  "repository_branch": "main",
+  "repository_head": "06bd8db7cd1606439c183ad10a9212fd9f1a7a83",
+  "a4_provenance_baseline": "2c293ce87ea9141644c4346e45ec18418fc8336f",
+  "a4_records_sha256": "2a06776d2c83c6edb1073a1bde0a2c22db4a5635c37cecb60b77592e17ff90e6",
+  "a4_manifest_sha256": "81a135a4f9665056cd9ca6b5836d7f888eb6c7ace1327fa8c9f6b58dd7d19769",
+  "a5_01_run_id": "20261129T055445Z-ab488edf",
+  "a5_02_run_id": "20261129T061000Z-68a1f39d",
+  "a5_03_p0_run_id": "20261129T061700Z-a4dbe831",
+  "a5_03_p1a_run_id": "20261129T062700Z-a34492dd",
+  "a5_03_p1a_integrity_entries": 24,
+  "official_pyutils_commit": "80ce533adc3a09cd90e3bf74666f26a85a8bc367",
+  "final_status": "PASS",
+  "P2_IMPLEMENTATION_READY": "YES",
+  "known_limitations": [
+    "No production model builder or official-verifier integration is implemented in this phase.",
+    "Completeness is proved for official integer-lattice turning points, not arbitrary rational turning points.",
+    "Solver/MILP syntax, license, and numerical implementation remain future gates."
+  ],
+  "output_paths": [
+    "A5-03-P1B-A1-COUNT-RECONCILIATION.tsv",
+    "A5-03-P1B-BINARY-EQUIVALENCE-PROOF.md",
+    "A5-03-P1B-COMPLETENESS-PROOF.md",
+    "A5-03-P1B-COUNTEREXAMPLE-MATRIX.tsv",
+    "A5-03-P1B-COVERAGE-EXACTNESS-PROOF.md",
+    "A5-03-P1B-DECODER-SPECIFICATION.md",
+    "A5-03-P1B-FROZEN-BINARY-FORMULATION.md",
+    "A5-03-P1B-FROZEN-GENERAL-INTEGER-FORMULATION.md",
+    "A5-03-P1B-GRAPH-AND-LATTICE-DEFINITION.md",
+    "A5-03-P1B-OBJECTIVE-EQUIVALENCE.md",
+    "A5-03-P1B-REPORT.md",
+    "A5-03-P1B-REQUIREMENT-TRACEABILITY.tsv",
+    "A5-03-P1B-RUN-MANIFEST.json",
+    "A5-03-P1B-SOUNDNESS-PROOF.md",
+    "A5-03-P1B-UNRESOLVED-ISSUES.tsv"
+  ]
+}

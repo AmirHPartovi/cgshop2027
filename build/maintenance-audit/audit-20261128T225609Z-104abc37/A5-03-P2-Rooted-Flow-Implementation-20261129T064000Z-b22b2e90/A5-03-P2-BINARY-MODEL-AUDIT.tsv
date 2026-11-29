@@ -1,0 +1,7 @@
+family	status	variable_or_row_expression
+y/r/w	binary k(2N+A)	implemented
+z	binary kAB	implemented
+f/s/S/L	continuous k(A+N+1)+1	implemented
+coverage/root/visited/flow/euler/endpoint/linking/makespan	P1B shared semantics	implemented
+arc_activation	binary weighted encoding	implemented
+binary_upper_bound	kA rows only if unused codes exist	implemented

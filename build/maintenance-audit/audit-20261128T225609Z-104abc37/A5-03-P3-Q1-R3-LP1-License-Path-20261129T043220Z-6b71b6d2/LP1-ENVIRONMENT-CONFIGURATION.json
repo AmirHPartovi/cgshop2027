@@ -1,0 +1,15 @@
+{
+  "initial_process_environment": {
+    "HOME": "/Users/amirpartovi",
+    "KONT_HOME": "/Applications/kont72",
+    "KONT_LICENSE_DIR": "/Applications/kont72/bin",
+    "COPT_LICENSE_DIR": null,
+    "other_documented_license_path_variables_found": []
+  },
+  "test_child_environment_overrides": {
+    "KONT_HOME": "/Applications/kont72-recovery-94b9cd3a",
+    "KONT_LICENSE_DIR": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P3-Q1-R3-LP1-License-Path-20261129T043220Z-6b71b6d2/license"
+  },
+  "override_scope": "Temporary child-process environment for the LP1 native initialization test only.",
+  "persistent_shell_or_launchd_configuration_changed": false
+}

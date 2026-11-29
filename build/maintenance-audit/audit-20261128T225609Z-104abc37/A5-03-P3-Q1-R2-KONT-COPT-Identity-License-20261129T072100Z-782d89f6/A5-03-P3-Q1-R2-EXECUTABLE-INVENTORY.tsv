@@ -1,0 +1,2 @@
+candidate	full_path	file_type	architecture	size_bytes	sha256	identity_status
+kont_cmd	/Applications/kont72/bin/kont_cmd	Mach-O universal	x86_64 arm64	29454256	1dfb0fef5047ae358bba2022bdff9012bde8c69dcd91580616735f26927c95d4	KONT_IDENTITY_UNCONFIRMED_AS_COPT

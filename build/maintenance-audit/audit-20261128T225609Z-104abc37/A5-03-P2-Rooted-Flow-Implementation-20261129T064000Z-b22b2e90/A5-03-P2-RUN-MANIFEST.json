@@ -1,0 +1,63 @@
+{
+  "run_id": "20261129T064000Z-b22b2e90",
+  "repository_branch": "main",
+  "repository_head": "06bd8db7cd1606439c183ad10a9212fd9f1a7a83",
+  "a4_provenance_baseline": "2c293ce87ea9141644c4346e45ec18418fc8336f",
+  "a4_records_sha256": "2a06776d2c83c6edb1073a1bde0a2c22db4a5635c37cecb60b77592e17ff90e6",
+  "a4_manifest_sha256": "81a135a4f9665056cd9ca6b5836d7f888eb6c7ace1327fa8c9f6b58dd7d19769",
+  "p1b_run_id": "20261129T063000Z-fee14167",
+  "p1b_status": "PASS",
+  "p1b_implementation_ready": "YES",
+  "official_pyutils_commit": "80ce533adc3a09cd90e3bf74666f26a85a8bc367",
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B tests/test_rooted_flow.py",
+  "test_result": {
+    "tests": 9,
+    "failures": 0,
+    "exit_status": 0
+  },
+  "final_status": "PASS_WITH_LIMITATIONS",
+  "P3_SOLVER_EXPERIMENT_READY": "NO",
+  "known_limitations": [
+    "Official live instance-object integration is not complete.",
+    "No solver backend or optimization execution.",
+    "No Tier 0 benchmark execution.",
+    "No RSS enforcement."
+  ],
+  "output_paths": [
+    "A5-03-P2-A1-RECONCILIATION.tsv",
+    "A5-03-P2-BINARY-MODEL-AUDIT.tsv",
+    "A5-03-P2-CODE-QUALITY-AUDIT.md",
+    "A5-03-P2-DECODER-VALIDATION.tsv",
+    "A5-03-P2-EXHAUSTIVE-TINY-CASES.tsv",
+    "A5-03-P2-GENERAL-MODEL-AUDIT.tsv",
+    "A5-03-P2-IMPLEMENTATION-PLAN.md",
+    "A5-03-P2-INTEGRITY-MANIFEST.tsv",
+    "A5-03-P2-IR-SPECIFICATION.md",
+    "A5-03-P2-LIMITATIONS.md",
+    "A5-03-P2-REPORT.md",
+    "A5-03-P2-RUN-MANIFEST.json",
+    "A5-03-P2-SOURCE-MANIFEST.tsv",
+    "A5-03-P2-TEST-MATRIX.tsv",
+    "A5-03-P2-VERIFIER-VALIDATION.tsv",
+    "tests/test_rooted_flow.py",
+    "tools/rooted_flow/__init__.py",
+    "tools/rooted_flow/a1.py",
+    "tools/rooted_flow/builder.py",
+    "tools/rooted_flow/decoder.py",
+    "tools/rooted_flow/graph.py",
+    "tools/rooted_flow/ir.py",
+    "tools/rooted_flow/pyutils_adapter.py",
+    "tools/rooted_flow/verifier.py"
+  ],
+  "modified_paths": [
+    "tools/rooted_flow/__init__.py",
+    "tools/rooted_flow/ir.py",
+    "tools/rooted_flow/graph.py",
+    "tools/rooted_flow/builder.py",
+    "tools/rooted_flow/decoder.py",
+    "tools/rooted_flow/verifier.py",
+    "tools/rooted_flow/a1.py",
+    "tools/rooted_flow/pyutils_adapter.py",
+    "tests/test_rooted_flow.py"
+  ]
+}

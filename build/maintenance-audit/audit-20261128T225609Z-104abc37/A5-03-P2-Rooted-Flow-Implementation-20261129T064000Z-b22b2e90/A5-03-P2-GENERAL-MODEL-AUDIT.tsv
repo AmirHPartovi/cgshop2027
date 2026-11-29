@@ -1,0 +1,21 @@
+family	status	variable_or_row_expression
+y	r binary kN	implemented
+r	r binary kN	implemented
+w	binary kA	implemented
+x	general_integer kA	implemented
+f	continuous kA	implemented
+s	continuous kN	implemented
+S	continuous k	implemented
+L	continuous 1	implemented
+coverage	M rows	implemented
+root_selection	k rows	implemented
+root_to_visited_linking	kN rows	implemented
+euler_balance	kN rows if A>0	implemented
+arc_activation	2kA rows	implemented
+arc_endpoint_linking	2kA rows	implemented
+visited_support	kN rows	implemented
+root_supply_linearization	3kN rows	implemented
+root_supply_definition	k rows	implemented
+flow_conservation	kN rows	implemented
+flow_capacity	kA rows	implemented
+makespan	k rows	implemented

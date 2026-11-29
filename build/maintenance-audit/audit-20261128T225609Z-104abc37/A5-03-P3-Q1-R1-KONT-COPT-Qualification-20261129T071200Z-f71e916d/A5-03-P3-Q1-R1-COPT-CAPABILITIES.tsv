@@ -1,0 +1,11 @@
+capability	status
+LP parsing	not verified
+MIP solving	not verified
+binary variables	not verified
+general integer variables	not verified
+continuous variables	not verified
+time limit	not verified
+gap	not verified
+solution export	not verified
+thread control	not verified
+mem limit	not verified

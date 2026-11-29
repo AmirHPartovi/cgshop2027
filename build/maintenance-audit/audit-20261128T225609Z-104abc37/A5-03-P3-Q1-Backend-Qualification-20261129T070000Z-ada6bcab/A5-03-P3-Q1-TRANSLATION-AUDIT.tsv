@@ -1,0 +1,6 @@
+IR_dimension	expected	backend	check
+variable_domains	binary/general_integer/continuous	preserved in LP sections	PASS
+bounds	lower/upper exact	LP Bounds	PASS
+constraint_senses	= <= >=	LP syntax	PASS
+integer_coefficients	exact integer	text LP	PASS
+objective	sense and coefficients	text LP	PASS

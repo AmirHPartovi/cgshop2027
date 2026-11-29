@@ -1,0 +1,5 @@
+case	status
+valid stationary solution	VALID
+valid 2x1 cycle	VALID
+missing route count	invalid if tested
+official pyutils live instance object	INDETERMINATE by documented adapter boundary

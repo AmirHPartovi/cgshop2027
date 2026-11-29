@@ -1,0 +1,5 @@
+library_or_dependency	identity_status
+Accelerate unrelated system framework	no COPT evidence
+LDAP/system libraries	no COPT evidence
+libc++	no COPT evidence
+KONT headers/namespace	non-COPT KONT naming

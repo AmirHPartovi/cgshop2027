@@ -1,0 +1,10 @@
+family	symbol	domain	index_set	definition	intended_semantics	source_status
+y_iv	y	{0,1}	i=1..k, v in V	visited vertex	y visited by robot i	Explicit from abstract derivation
+r_iv	r	{0,1}	i=1..k, v in V	one root at v	r root and y true	Explicit
+w_ia	w	{0,1}	i=1..k, a in D	arc activation	used directed arc	Explicit
+x_ia	x	Z>=0	i=1..k, a in D	unit arc multiplicity	traversal count bounded by U	Explicit
+f_ia	f	R>=0	i=1..k, a in D	connectivity flow	0<=f<= (N-1)w	Explicit
+s_iv	s	R>=0	i=1..k, v in V	root-supply linearization	s=S_i r_iv	Explicit
+S_i	S	Z>=0	i=1..k	sum_v y_iv	number visited vertices	root supply aggregate	Explicit
+L	L	R>=0	global maximum tour length	minimize L	Explicit
+z_iab	z	{0,1}	i=1..k, a in D, b=0..B-1	binary multiplicity bits	x=sum 2^b z	Binary expansion explicit

@@ -1,0 +1,7 @@
+{
+  "LP": "NOT_RUN",
+  "binary_MIP": "NOT_RUN",
+  "general_integer_MIP": "NOT_RUN",
+  "infeasible_LP": "NOT_RUN",
+  "reason": "license validity and native library loading not established"
+}

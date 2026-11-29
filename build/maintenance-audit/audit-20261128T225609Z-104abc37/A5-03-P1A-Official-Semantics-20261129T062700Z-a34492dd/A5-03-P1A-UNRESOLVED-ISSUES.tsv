@@ -1,0 +1,6 @@
+issue_id	issue	status	impact	required_resolution
+P1A-01	exact production rooted-flow model builder absent	UNRESOLVED	build and solve implementation unavailable	implement and test exact builder in a later phase
+P1A-02	binary/general model equivalence not exercised by implementation	UNRESOLVED	abstract proof only	tiny exhaustive encode/decode tests
+P1A-03	KONT exact LP support and license	UNRESOLVED	not solver evidence	license and LP dialect verification
+P1A-04	independent solution verifier integration	not yet implemented	python official verifier available but not production wired	future input/output contract and tests
+P1A-05	arbitrary rational turning points	restricted by challenge integer rule	no modeled rational domain	none for official integer-lattice contest restriction
