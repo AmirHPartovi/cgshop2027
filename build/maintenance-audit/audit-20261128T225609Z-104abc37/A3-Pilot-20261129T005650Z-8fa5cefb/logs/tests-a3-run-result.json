@@ -1,0 +1,10 @@
+{
+  "exit_status": 0,
+  "started_utc": "2026-11-29T00:59:48.310875+00:00",
+  "completed_utc": "2026-11-29T00:59:48.497850+00:00",
+  "elapsed_seconds": 0.18697476387023926,
+  "stdout_log": "logs/tests-a3.stdout.log",
+  "stderr_log": "logs/tests-a3.stderr.log",
+  "test_count": 8,
+  "reported_elapsed_seconds": 0.002
+}

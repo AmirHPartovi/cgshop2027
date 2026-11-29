@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "pilot_id": "A3-Pilot-20261129T005650Z-8fa5cefb",
+  "status": "PASS",
+  "scope": {
+    "official_instances_processed": 4,
+    "official_roster_size": 250,
+    "maximum_allowed": 5,
+    "full_census_run": false,
+    "historically_unresolved_instances_processed": 0,
+    "solver_or_optimization_pipeline_run": false
+  },
+  "repository": {
+    "root": "/Users/amirpartovi/Desktop/Codes/cgshop2027",
+    "branch": "main",
+    "preflight_head": "1fddbddfb799953f07d2b208d4684760e12340fe",
+    "expected_a2_r1_1_head": "c95351f67c2023486758f95c4f12d5ffb41636e5",
+    "preflight_head_parent": "c95351f67c2023486758f95c4f12d5ffb41636e5",
+    "preflight_index_clean": true,
+    "preflight_tracked_worktree_clean": true,
+    "final_index_clean": true,
+    "final_tracked_worktree_clean": true,
+    "remote_operations": 0,
+    "commits_created": 0
+  },
+  "environment": {
+    "python_executable": ".venv/bin/python",
+    "python_version": "3.13.0",
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "module_version": "0.1.0",
+    "version_discrepancy_preserved": true,
+    "dependencies_changed": false
+  },
+  "source_root": "data/instances",
+  "selection_file": "A3-PILOT-SELECTION.tsv",
+  "selected_names_file": "selected_names.txt",
+  "selected_instances": [
+    {
+      "role": "small",
+      "basename": "iso4763_6282_1x3.instance.json",
+      "size_bytes": 11632,
+      "sha256": "925fa87e384824abbd563df35b3c93c035c861b2b2b518f1add4c6682d3cc102",
+      "k": 1,
+      "M": 6282,
+      "P": 9,
+      "Nx": 186,
+      "Ny": 199,
+      "N": 37014,
+      "A": 147286
+    },
+    {
+      "role": "middle_scale",
+      "basename": "iso3713_104k_2p5.instance.json",
+      "size_bytes": 22889,
+      "sha256": "e682e725ca25768288d8f470168ae11986b15d87ab7d89b66cf43c24e23fc8",
+      "k": 2,
+      "M": 103736,
+      "P": 84,
+      "Nx": 583,
+      "Ny": 541,
+      "N": 315403,
+      "A": 1259364
+    },
+    {
+      "role": "large_within_budget",
+      "basename": "bva2144_231k_2d5.instance.json",
+      "size_bytes": 6437,
+      "sha256": "8cf980f736af7e318b1d84764b2ac24f15d74aa734cbeb02285af632f36fcbe6",
+      "k": 2,
+      "M": 231276,
+      "P": 84,
+      "Nx": 857,
+      "Ny": 413,
+      "N": 353941,
+      "A": 1413224
+    },
+    {
+      "role": "structural_diversity",
+      "basename": "xqd4966_18k_1p5.instance.json",
+      "size_bytes": 2962,
+      "sha256": "19d08dcc43f16d73d28a972958df3d432dabb41f79955eda93678cf3b1eb762c",
+      "k": 1,
+      "M": 18473,
+      "P": 21,
+      "Nx": 466,
+      "Ny": 78,
+      "N": 36348,
+      "A": 144304
+    }
+  ],
+  "results": {
+    "census": {
+      "status": "PASS",
+      "exit_status": 0,
+      "run_manifest_status": "COMPLETE",
+      "record_count": 4,
+      "elapsed_seconds": 0.8662428855895996,
+      "selected_sources_match_before_and_after": true
+    },
+    "independent_geometry": {
+      "status": "PASS",
+      "comparisons": 80,
+      "mismatches": 0,
+      "numeric_comparison": "exact",
+      "official_duplicate_coordinate_observations": 0
+    },
+    "independent_model_structure": {
+      "status": "PASS",
+      "comparisons": 304,
+      "mismatches": 0,
+      "family_breakdown_reconciliations": 64,
+      "instances_not_run": 0
+    },
+    "reconciliation": {
+      "status": "PASS",
+      "exit_status": 0,
+      "record_count": 4,
+      "census_run_id": "f78bc621873a43069d6f2f6c6de1b0e4"
+    },
+    "deterministic_report": {
+      "status": "PASS",
+      "exit_status": 0,
+      "path": "census/validated-report.md",
+      "record_count": 4
+    },
+    "tests": {
+      "A1": {
+        "status": "PASS",
+        "count": 10
+      },
+      "A2": {
+        "status": "PASS",
+        "count": 32
+      },
+      "A3": {
+        "status": "PASS",
+        "count": 8
+      },
+      "in_memory_syntax_compilation": "PASS",
+      "prohibited_production_helper_ast_check": "PASS"
+    },
+    "protection": {
+      "frozen_paths": 3755,
+      "hash_mismatches": 0,
+      "A1_required_hashes": "PASS"
+    }
+  },
+  "resource_guard": {
+    "largest_candidate": "bva2144_231k_2d5.instance.json",
+    "planning_budget_bytes": 100000000,
+    "estimated_traced_peak_bytes": 26550000,
+    "estimate_basis": "linear scaling from A2-R1.1 synthetic benchmark with 100000 region and 10000 cutter coordinates, 11481692-byte Python-traced peak",
+    "actual_peak_rss_measured": false,
+    "processing_order": "sequential"
+  },
+  "static_analysis": {
+    "status": "NOT_RUN",
+    "unavailable_tools": [
+      "ruff",
+      "mypy",
+      "pyright",
+      "pyre"
+    ],
+    "tools_installed": false
+  },
+  "artifacts": {
+    "selection": "A3-PILOT-SELECTION.tsv",
+    "raw_reparse": "A3-PILOT-RAW-REPARSE.tsv",
+    "model_counts": "A3-PILOT-MODEL-COUNTS.tsv",
+    "test_matrix": "A3-PILOT-TEST-MATRIX.tsv",
+    "report": "A3-PILOT-REPORT.md",
+    "integrity_manifest": "A3-PILOT-INTEGRITY-MANIFEST.tsv",
+    "census_manifest": "census/run_manifest.json",
+    "records": "census/records.jsonl",
+    "logs_directory": "logs/"
+  },
+  "limitations": [
+    "Four selected instances do not validate the full 250-instance collection.",
+    "No verified official A=0 candidate was selected; only a synthetic singleton exercised the zero-arc case.",
+    "Actual peak RSS was not measured; resource estimate is based on traced allocation.",
+    "Compatible static-analysis tools were unavailable.",
+    "Distribution and module version discrepancy remains unresolved by design."
+  ]
+}

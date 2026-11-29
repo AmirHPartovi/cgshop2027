@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "run_id": "f78bc621873a43069d6f2f6c6de1b0e4",
+  "status": "COMPLETE",
+  "selected_files": [
+    "iso4763_6282_1x3.instance.json",
+    "iso3713_104k_2p5.instance.json",
+    "bva2144_231k_2d5.instance.json",
+    "xqd4966_18k_1p5.instance.json"
+  ],
+  "sources": [
+    {
+      "file": "iso4763_6282_1x3.instance.json",
+      "relative_path": "iso4763_6282_1x3.instance.json",
+      "sha256": "925fa87e384824abbd563df35b3c93c035c861b2b2b518f1add4c6682d3cc102",
+      "size_bytes": 11632
+    },
+    {
+      "file": "iso3713_104k_2p5.instance.json",
+      "relative_path": "iso3713_104k_2p5.instance.json",
+      "sha256": "e682e725ca25768288d8f470168ae11986b15d87fdab7d89b66cf43c24e23fc8",
+      "size_bytes": 22889
+    },
+    {
+      "file": "bva2144_231k_2d5.instance.json",
+      "relative_path": "bva2144_231k_2d5.instance.json",
+      "sha256": "8cf980f736af7e318b1d84764b2ac24f15d74aa734cbeb02285af632f36fcbe6",
+      "size_bytes": 6437
+    },
+    {
+      "file": "xqd4966_18k_1p5.instance.json",
+      "relative_path": "xqd4966_18k_1p5.instance.json",
+      "sha256": "19d08dcc43f16d73d28a972958df3d432dabb41f79955eda93678cf3b1eb762c",
+      "size_bytes": 2962
+    }
+  ],
+  "python": {
+    "executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]"
+  },
+  "geometry_library": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "module_version": "0.1.0",
+    "version_discrepancy": "distribution metadata 0.2.0; module __version__ 0.1.0"
+  },
+  "tool": {
+    "repository_head": "1fddbddfb799953f07d2b208d4684760e12340fe"
+  },
+  "record_count": 4,
+  "artifacts": {
+    "records.jsonl": "e32d3a260331b53d21637015e953fe7018ad8b23443722ad4854f5e5467a6071"
+  },
+  "error": null
+}

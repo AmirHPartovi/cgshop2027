@@ -1,0 +1,9 @@
+{
+  "exit_status": 0,
+  "started_utc": "2026-11-29T00:59:21.720827+00:00",
+  "completed_utc": "2026-11-29T00:59:21.895024+00:00",
+  "elapsed_seconds": 0.17419695854187012,
+  "stdout_log": "logs/report.stdout.log",
+  "stderr_log": "logs/report.stderr.log",
+  "result": "wrote reconciled report: build/maintenance-audit/audit-20261128T225609Z-104abc37/A3-Pilot-20261129T005650Z-8fa5cefb/census/validated-report.md"
+}

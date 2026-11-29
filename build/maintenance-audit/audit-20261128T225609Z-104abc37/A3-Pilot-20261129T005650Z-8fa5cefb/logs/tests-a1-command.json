@@ -1,0 +1,12 @@
+{
+  "exact_command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B tests/test_instance_census_model_counts.py",
+  "argv": [
+    ".venv/bin/python",
+    "-B",
+    "tests/test_instance_census_model_counts.py"
+  ],
+  "cwd": "/Users/amirpartovi/Desktop/Codes/cgshop2027",
+  "python_version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "started_utc": "2026-11-29T00:59:39.571437+00:00",
+  "started_monotonic": 9184.934829791
+}

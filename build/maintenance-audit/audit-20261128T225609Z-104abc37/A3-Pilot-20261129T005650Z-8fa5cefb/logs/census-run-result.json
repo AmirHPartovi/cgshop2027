@@ -1,0 +1,11 @@
+{
+  "exit_status": 0,
+  "started_utc": "2026-11-29T00:58:07.712510+00:00",
+  "completed_utc": "2026-11-29T04:28:08.578753+03:30",
+  "elapsed_seconds": 0.8662428855895996,
+  "run_manifest_status": "COMPLETE",
+  "record_count": 4,
+  "source_hashes_unchanged": true,
+  "stdout_log": "logs/census.stdout.log",
+  "stderr_log": "logs/census.stderr.log"
+}

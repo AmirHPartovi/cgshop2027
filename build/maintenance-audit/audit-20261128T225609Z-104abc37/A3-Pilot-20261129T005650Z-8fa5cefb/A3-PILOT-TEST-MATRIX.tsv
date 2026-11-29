@@ -1,0 +1,21 @@
+check_id	command_or_method	status	evidence	limitations
+preflight_state	Git status/branch/HEAD and protected artifact inspection	PASS	main at 1fddbddfb799953f07d2b208d4684760e12340fe; parent equals reported c95351f67c2023486758f95c4f12d5ffb41636e5; clean index/tracked worktree; A0/A2/A2-R1.1 artifacts present	Actual HEAD differed from supplied expected HEAD by the A2-R1.1 commit
+environment	.venv/bin/python and installed metadata inspection	PASS_WITH_RECORDED_DISCREPANCY	Python 3.13.0; cgshop2027-pyutils metadata 0.2.0; module version 0.1.0	Version discrepancy intentionally not changed
+selection_constraints	Frozen selection and names list checked against official inventory/root/exclusion set	PASS	4 unique basenames; all regular in-root files; no excluded names; source size/hash match	No full-roster parse
+source_integrity	Pre/post raw source size and SHA-256 checks	PASS	4 of 4 files MATCH before and after; run manifest links exact source hashes	None for selected sources
+census_execution	Maintained census CLI with explicit names file	PASS	Exit 0; 4 records; status COMPLETE; elapsed 0.866 s	Pilot only
+raw_geometry	Independent official parser/rasterizer reparse and exact field comparison	PASS	80 exact comparisons; 0 mismatches; see A3-PILOT-RAW-REPARSE.tsv	No selected official A=0 input
+model_structure	Independent streamed grid/row-family structural oracle vs A1 and serialized record	PASS	304 exact comparisons; 0 mismatches; 64 family-breakdown checks reconcile; see A3-PILOT-MODEL-COUNTS.tsv	All four completed; no NOT RUN
+reconciliation	Maintained read-only reconciliation command	PASS	Exit 0; validated 4 records for run f78bc621873a43069d6f2f6c6de1b0e4	Validates only selected records
+report_generation	Maintained deterministic report builder after reconciliation	PASS	Exit 0; output contains only 4 reconciled pilot records	No full-collection ranking claim
+A1_suite	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B tests/test_instance_census_model_counts.py	PASS	10 tests passed; exit 0	None
+A2_suites	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest tests.test_instance_census_geometry tests.test_instance_census_records tests.test_instance_census_pipeline	PASS	32 tests passed; exit 0	None
+A3_tests	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest tests.test_instance_census_a3_pilot_audit	PASS	8 tests passed; exit 0	Synthetic fixtures only; no dataset dependency
+syntax_compilation	In-memory compile of both new Python files	PASS	Both files compiled without bytecode generation	None
+independence_guard	AST inspection for prohibited production geometry/census helper imports/calls	PASS	No prohibited imports or calls used for expected values	Verifier deliberately remains pilot-only
+dependency_scope	Review changed paths/imports and dependency/environment files	PASS	No dependency manifests/environment files changed; no new third-party dependency	None
+A1_hash_preservation	Post-run SHA-256 verification	PASS	Both required A1 hashes exactly match expected values	None
+protected_artifacts	Post-run hash comparison against frozen A3 protection baseline	PASS	3755 baseline paths; 0 mismatches	A2 manifest's own documented self-hash exclusion protected by separate frozen hash
+tracked_scope	Final Git status and staged/unstaged tracked diff checks	PASS	Index clean; tracked worktree clean; only authorized new source/test and run output untracked	Audit outputs intentionally remain local/untracked
+static_analysis	Check already installed compatible tools	NOT_RUN	ruff, mypy, pyright, and pyre unavailable	No tool installed, per scope
+peak_rss	Process RSS measurement	NOT_MEASURED	Only conservative estimate from A2-R1.1 traced-allocation benchmark	Do not interpret estimate as measured RSS

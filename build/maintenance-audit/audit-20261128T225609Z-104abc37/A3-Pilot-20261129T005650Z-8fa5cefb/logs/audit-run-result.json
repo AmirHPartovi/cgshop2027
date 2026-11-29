@@ -1,0 +1,20 @@
+{
+  "exit_status": 0,
+  "started_utc": "2026-11-29T00:58:38.802009+00:00",
+  "completed_utc": "2026-11-29T00:58:48.641554+00:00",
+  "elapsed_seconds": 9.839544534683228,
+  "stdout_log": "logs/audit.stdout.log",
+  "stderr_log": "logs/audit.stderr.log",
+  "geometry_comparisons": 80,
+  "geometry_mismatches": 0,
+  "model_comparisons": 304,
+  "model_mismatches": 0,
+  "record_count": 4,
+  "selected_files": [
+    "iso4763_6282_1x3.instance.json",
+    "iso3713_104k_2p5.instance.json",
+    "bva2144_231k_2d5.instance.json",
+    "xqd4966_18k_1p5.instance.json"
+  ],
+  "status": "PASS"
+}

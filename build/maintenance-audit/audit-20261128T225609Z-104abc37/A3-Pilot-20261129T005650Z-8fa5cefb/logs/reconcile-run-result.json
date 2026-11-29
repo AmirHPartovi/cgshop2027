@@ -1,0 +1,9 @@
+{
+  "exit_status": 0,
+  "started_utc": "2026-11-29T00:59:16.759592+00:00",
+  "completed_utc": "2026-11-29T00:59:17.040184+00:00",
+  "elapsed_seconds": 0.2805917263031006,
+  "stdout_log": "logs/reconcile.stdout.log",
+  "stderr_log": "logs/reconcile.stderr.log",
+  "result": "validated 4 records for run f78bc621873a43069d6f2f6c6de1b0e4"
+}

@@ -1,0 +1,28 @@
+{
+  "exact_command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m tools.instance_census.census --data-dir data/instances --names-file build/maintenance-audit/audit-20261128T225609Z-104abc37/A3-Pilot-20261129T005650Z-8fa5cefb/selected_names.txt --output-dir build/maintenance-audit/audit-20261128T225609Z-104abc37/A3-Pilot-20261129T005650Z-8fa5cefb/census",
+  "argv": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A3-Pilot-20261129T005650Z-8fa5cefb/selected_names.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A3-Pilot-20261129T005650Z-8fa5cefb/census"
+  ],
+  "cwd": "/Users/amirpartovi/Desktop/Codes/cgshop2027",
+  "python_version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "started_utc": "2026-11-29T00:58:07.712510+00:00",
+  "started_monotonic": 9093.076019041,
+  "selection_sha256": "31197969627aaec87564fcb11d23cd136822ef10c73eaa6af0201684662bd2e3",
+  "selected_names_sha256": "7326b8e66eba2d7fac69f5133d172e11f0ce555c642f18d03c56b4a17df99d24",
+  "source_sha256_at_launch": {
+    "iso4763_6282_1x3.instance.json": "925fa87e384824abbd563df35b3c93c035c861b2b2b518f1add4c6682d3cc102",
+    "iso3713_104k_2p5.instance.json": "e682e725ca25768288d8f470168ae11986b15d87fdab7d89b66cf43c24e23fc8",
+    "bva2144_231k_2d5.instance.json": "8cf980f736af7e318b1d84764b2ac24f15d74aa734cbeb02285af632f36fcbe6",
+    "xqd4966_18k_1p5.instance.json": "19d08dcc43f16d73d28a972958df3d432dabb41f79955eda93678cf3b1eb762c"
+  },
+  "exit_status": "recorded separately after exec"
+}
