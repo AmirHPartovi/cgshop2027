@@ -8,9 +8,11 @@ import shutil
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from tools.instance_census.build_report import ReportError, render_report, write_report
 from tools.instance_census.census import (
+    CensusBootstrapError,
     CensusError,
     CensusRunError,
     build_parser,
@@ -122,6 +124,131 @@ class CensusPipelineTests(unittest.TestCase):
                 repository_head=_TEST_HEAD,
             )
         self.assertEqual(marker.read_text(encoding="utf-8"), "unchanged")
+
+    def test_initial_manifest_staging_write_failure_has_bootstrap_semantics(self):
+        self._select()
+        loader_calls = []
+
+        def fail_loader(path):
+            loader_calls.append(path)
+            raise AssertionError("geometry loader must not run")
+
+        def partial_staging_failure(run_dir, _content):
+            partial = run_dir / ".run_manifest-injected.tmp"
+            partial.write_text("partial", encoding="utf-8")
+            raise OSError("injected staging write failure")
+
+        with patch(
+            "tools.instance_census.census._write_staging_file",
+            side_effect=partial_staging_failure,
+        ):
+            with self.assertRaises(CensusBootstrapError) as raised:
+                run_census(
+                    names_file=self.names,
+                    data_dir=self.data,
+                    output_dir=self.output,
+                    repository_head=_TEST_HEAD,
+                    geometry_loader=fail_loader,
+                )
+        self.assertEqual(loader_calls, [])
+        self.assertIn("bootstrap failed before processing", str(raised.exception))
+        self.assertIn("cleaned 1 owned staging file", str(raised.exception))
+        self.assertFalse(self.output.exists())
+        self.assertFalse((self.output / "run_manifest.json").exists())
+
+    def test_initial_manifest_installation_failure_removes_empty_owned_output(self):
+        self._select()
+        loader_calls = []
+
+        def fail_loader(path):
+            loader_calls.append(path)
+            raise AssertionError("geometry loader must not run")
+
+        with patch(
+            "tools.instance_census.census.os.link",
+            side_effect=OSError("injected manifest installation failure"),
+        ):
+            with self.assertRaises(CensusBootstrapError) as raised:
+                run_census(
+                    names_file=self.names,
+                    data_dir=self.data,
+                    output_dir=self.output,
+                    repository_head=_TEST_HEAD,
+                    geometry_loader=fail_loader,
+                )
+        self.assertEqual(loader_calls, [])
+        self.assertIn("bootstrap failed before processing", str(raised.exception))
+        self.assertIn("new empty output directory removed", str(raised.exception))
+        self.assertFalse(self.output.exists())
+
+    def test_processing_failure_after_running_persists_failed_manifest(self):
+        self._select()
+        observed_running = []
+        import tools.instance_census.census as census_module
+
+        original_bootstrap = census_module._write_manifest_for_initialization
+
+        def bootstrap_and_observe(run_dir, manifest):
+            original_bootstrap(run_dir, manifest)
+            observed_running.append(
+                json.loads(
+                    (run_dir / "run_manifest.json").read_text(encoding="utf-8")
+                )
+            )
+
+        def fail_loader(_path):
+            raise ValueError("synthetic loader failure after RUNNING")
+
+        with patch(
+            "tools.instance_census.census._write_manifest_for_initialization",
+            side_effect=bootstrap_and_observe,
+        ):
+            with self.assertRaises(CensusRunError):
+                run_census(
+                    names_file=self.names,
+                    data_dir=self.data,
+                    output_dir=self.output,
+                    repository_head=_TEST_HEAD,
+                    geometry_loader=fail_loader,
+                )
+        self.assertEqual(len(observed_running), 1)
+        self.assertEqual(observed_running[0]["status"], "RUNNING")
+        manifest = json.loads(
+            (self.output / "run_manifest.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(manifest["status"], "FAILED")
+        self.assertIn("synthetic loader failure after RUNNING", manifest["error"])
+        self.assertTrue((self.output / "records.jsonl.partial").is_file())
+        with self.assertRaisesRegex(ReconciliationError, "not complete"):
+            reconcile_run(self.output, self.data)
+
+    def test_failed_manifest_update_preserves_running_and_original_error(self):
+        self._select()
+
+        def fail_loader(_path):
+            raise ValueError("original geometry failure")
+
+        with patch(
+            "tools.instance_census.census._write_manifest",
+            side_effect=CensusError("injected FAILED-manifest update failure"),
+        ):
+            with self.assertRaises(CensusRunError) as raised:
+                run_census(
+                    names_file=self.names,
+                    data_dir=self.data,
+                    output_dir=self.output,
+                    repository_head=_TEST_HEAD,
+                    geometry_loader=fail_loader,
+                )
+        message = str(raised.exception)
+        self.assertIn("original geometry failure", message)
+        self.assertIn("FAILED-manifest persistence failed", message)
+        self.assertIn("last valid RUNNING manifest", message)
+        manifest = json.loads(
+            (self.output / "run_manifest.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(manifest["status"], "RUNNING")
+        self.assertTrue((self.output / "records.jsonl.partial").is_file())
 
     def test_successful_fixture_run_reconciles_and_reports(self):
         run = self._run()

@@ -1,0 +1,9 @@
+area	test_module_or_command	coverage	result	test_count	exit_status
+A1 unchanged	tests/test_instance_census_model_counts.py	Canonical counter sparse-row oracle	PASS	10	0
+Geometry	tests/test_instance_census_geometry.py	Single-pass iterable, duplicate/generator/type validation, larger synthetic geometry, tracemalloc benchmark	PASS	11	0
+Records unchanged	tests/test_instance_census_records.py	Closed schema-v2 validation and JSONL	PASS	6	0
+Pipeline and bootstrap	tests/test_instance_census_pipeline.py	CLI/safety, successful run, initial write failure, initial install failure, processing failure, FAILED-update failure	PASS	15	0
+Syntax	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B in-memory ast.parse and compile	geometry.py, census.py, geometry test, pipeline test, and no-code-change README	PASS	4 Python files	0
+Memory benchmark	Isolated tracemalloc script	100,000 region cells and 10,000 cutter cells	PASS	2 peak measurements	0
+Static analysis	Approved virtual-environment availability probe	No installed module or supported tool used	PASS	7 probes	0
+Scope guard	Git and manual verification	Only five authorized files changed; no census/solver/CMake/commit	PASS	N/A	0

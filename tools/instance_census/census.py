@@ -9,6 +9,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 import uuid
 from dataclasses import dataclass
 from pathlib import Path, PurePosixPath, PureWindowsPath
@@ -46,6 +47,13 @@ class CensusRunError(CensusError):
     def __init__(self, message: str, run_dir: Path):
         super().__init__(message)
         self.run_dir = run_dir
+
+
+class CensusBootstrapError(CensusRunError):
+    """Raised when a run cannot be durably initialized as RUNNING."""
+
+    def __init__(self, message: str, run_dir: Path):
+        super().__init__(message, run_dir)
 
 
 @dataclass(frozen=True)
@@ -159,26 +167,85 @@ def _manifest_source(source: SelectedSource) -> dict:
     }
 
 
-def _write_new_file(path: Path, content: str) -> None:
-    with path.open("x", encoding="utf-8", newline="\n") as output:
-        output.write(content)
-        output.flush()
-        os.fsync(output.fileno())
+def _fsync_directory(directory: Path) -> None:
+    try:
+        descriptor = os.open(directory, os.O_RDONLY)
+    except OSError:
+        return
+    try:
+        os.fsync(descriptor)
+    finally:
+        os.close(descriptor)
+
+
+def _write_staging_file(run_dir: Path, content: str) -> Path:
+    descriptor, name = tempfile.mkstemp(
+        prefix=".run_manifest-", suffix=".tmp", dir=run_dir
+    )
+    staging = Path(name)
+    try:
+        with os.fdopen(
+            descriptor, "w", encoding="utf-8", newline="\n"
+        ) as output:
+            output.write(content)
+            output.flush()
+            os.fsync(output.fileno())
+        return staging
+    except BaseException:
+        try:
+            os.close(descriptor)
+        except OSError:
+            pass
+        _cleanup_owned_staging(staging)
+        raise
+
+
+def _cleanup_owned_staging(staging: Path) -> bool:
+    try:
+        if staging.is_file() or staging.is_symlink():
+            staging.unlink()
+            return True
+    except OSError:
+        pass
+    return False
 
 
 def _write_manifest(
     run_dir: Path, manifest: dict, *, replace_existing: bool = False
 ) -> None:
     target = run_dir / "run_manifest.json"
-    temporary = run_dir / "run_manifest.json.tmp"
-    if temporary.exists() or (target.exists() and not replace_existing):
-        raise CensusError("run manifest destination unexpectedly exists")
-    _write_new_file(temporary, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
-    if replace_existing:
-        os.replace(temporary, target)
-    else:
-        os.link(temporary, target)
-        temporary.unlink()
+    if target.exists() or target.is_symlink():
+        if not replace_existing:
+            raise CensusError("run manifest destination unexpectedly exists")
+    staging: Path | None = None
+    try:
+        staging = _write_staging_file(
+            run_dir,
+            json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+        )
+        if replace_existing:
+            try:
+                existing = json.loads(target.read_text(encoding="utf-8"))
+            except (OSError, UnicodeError, json.JSONDecodeError) as error:
+                raise CensusError(
+                    f"cannot verify existing manifest before replacement: {error}"
+                ) from error
+            if (
+                type(existing) is not dict
+                or existing.get("run_id") != manifest["run_id"]
+                or existing.get("status") != "RUNNING"
+            ):
+                raise CensusError(
+                    "existing manifest is not the RUNNING manifest owned by this run"
+                )
+            os.replace(staging, target)
+        else:
+            os.link(staging, target)
+            staging.unlink()
+        _fsync_directory(run_dir)
+    finally:
+        if staging is not None:
+            _cleanup_owned_staging(staging)
 
 
 def _finalize_new_file(staged: Path, target: Path) -> None:
@@ -186,6 +253,39 @@ def _finalize_new_file(staged: Path, target: Path) -> None:
         raise CensusError(f"final output unexpectedly exists: {target}")
     os.link(staged, target)
     staged.unlink()
+    _fsync_directory(target.parent)
+
+
+def _write_manifest_for_initialization(
+    run_dir: Path, manifest: dict
+) -> None:
+    target = run_dir / "run_manifest.json"
+    if target.exists() or target.is_symlink():
+        raise CensusError("run manifest destination unexpectedly exists")
+    staging: Path | None = None
+    try:
+        staging = _write_staging_file(
+            run_dir,
+            json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+        )
+        os.link(staging, target)
+        staging.unlink()
+        _fsync_directory(run_dir)
+        try:
+            installed = json.loads(target.read_text(encoding="utf-8"))
+        except (OSError, UnicodeError, json.JSONDecodeError) as error:
+            raise CensusError(
+                f"cannot verify installed RUNNING manifest: {error}"
+            ) from error
+        if (
+            type(installed) is not dict
+            or installed.get("run_id") != manifest["run_id"]
+            or installed.get("status") != "RUNNING"
+        ):
+            raise CensusError("installed manifest is not a valid RUNNING manifest")
+    finally:
+        if staging is not None:
+            _cleanup_owned_staging(staging)
 
 
 def _artifact_hash(run_dir: Path, name: str) -> str:
@@ -246,6 +346,57 @@ def _output_path(path: Path, data_root: Path) -> Path:
     return output
 
 
+def _cleanup_bootstrap_output(output: Path) -> str:
+    cleaned_staging = 0
+    try:
+        for entry in output.iterdir():
+            if (
+                entry.name.startswith(".run_manifest-")
+                and entry.name.endswith(".tmp")
+                and (entry.is_file() or entry.is_symlink())
+            ):
+                try:
+                    entry.unlink()
+                    cleaned_staging += 1
+                except OSError:
+                    pass
+    except OSError as error:
+        return f"preserved without cleanup because directory could not be inspected: {error}"
+    try:
+        entries = list(output.iterdir())
+    except OSError as error:
+        return f"preserved without cleanup because directory could not be inspected: {error}"
+    if not entries:
+        try:
+            output.rmdir()
+            detail = (
+                f"; cleaned {cleaned_staging} owned staging file(s)"
+                if cleaned_staging
+                else ""
+            )
+            return "new empty output directory removed" + detail
+        except OSError as error:
+            return f"preserved because empty-directory removal failed: {error}"
+    return (
+        f"preserved with {len(entries)} unexpected or evidence entry(s): "
+        + ", ".join(sorted(entry.name for entry in entries))
+        + f"; cleaned {cleaned_staging} owned staging file(s)"
+    )
+
+
+def _running_manifest_installed(output: Path, run_id: str) -> bool:
+    target = output / "run_manifest.json"
+    try:
+        value = json.loads(target.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError):
+        return False
+    return (
+        type(value) is dict
+        and value.get("run_id") == run_id
+        and value.get("status") == "RUNNING"
+    )
+
+
 def run_census(
     *,
     names_file: Path,
@@ -269,7 +420,22 @@ def run_census(
     partial_records = output / "records.jsonl.partial"
     record_count = 0
     current_name = "selection"
-    _write_manifest(output, manifest)
+    try:
+        _write_manifest_for_initialization(output, manifest)
+    except BaseException as bootstrap_error:
+        running_installed = _running_manifest_installed(output, run_id)
+        cleanup_status = _cleanup_bootstrap_output(output)
+        if running_installed:
+            cleanup_status = (
+                "preserved a valid RUNNING manifest; processing was not started; "
+                + cleanup_status
+            )
+        raise CensusBootstrapError(
+            f"bootstrap failed before processing: "
+            f"{type(bootstrap_error).__name__}: {bootstrap_error}; "
+            f"cleanup status: {cleanup_status}; run directory: {output}",
+            output,
+        ) from bootstrap_error
     try:
         with partial_records.open("x", encoding="utf-8", newline="\n") as stream:
             for source in sources:
@@ -328,8 +494,11 @@ def run_census(
             _write_manifest(output, manifest, replace_existing=True)
         except (OSError, CensusError) as manifest_error:
             raise CensusRunError(
-                f"run failed at {current_name}: {error}; failed to persist manifest: "
-                f"{manifest_error}; run directory: {output}",
+                f"run failed at {current_name}: "
+                f"{type(error).__name__}: {error}; FAILED-manifest persistence "
+                f"failed: {type(manifest_error).__name__}: {manifest_error}; "
+                f"the last valid RUNNING manifest is preserved and this run "
+                f"must not be treated as COMPLETE; run directory: {output}",
                 output,
             ) from error
         raise CensusRunError(

@@ -43,15 +43,27 @@ class LoadedInstanceGeometry:
     geometry: GeometrySummary
 
 
-def _validated_cells(
+@dataclass(frozen=True)
+class _CoordinateSummary:
+    count: int
+    bounds: Bounds
+
+
+def _summarize_cells(
     name: str, coordinates: Iterable[Coordinate]
-) -> frozenset[Coordinate]:
-    result: set[Coordinate] = set()
+) -> _CoordinateSummary:
+    """Validate and summarize one coordinate iterable in a single pass."""
     try:
         iterator = iter(coordinates)
     except TypeError as error:
         raise GeometryError(f"{name} must be an iterable of coordinate pairs") from error
 
+    seen: set[Coordinate] = set()
+    count = 0
+    x_min: int | None = None
+    y_min: int | None = None
+    x_max: int | None = None
+    y_max: int | None = None
     for index, coordinate in enumerate(iterator):
         if (
             not isinstance(coordinate, (tuple, list))
@@ -65,18 +77,29 @@ def _validated_cells(
                 f"{name}[{index}] must be a pair of integer grid coordinates"
             )
         point = (coordinate[0], coordinate[1])
-        if point in result:
+        if point in seen:
             raise GeometryError(f"{name} contains duplicate coordinate {point!r}")
-        result.add(point)
-    if not result:
+        seen.add(point)
+        x, y = point
+        if x_min is None or x < x_min:
+            x_min = x
+        if y_min is None or y < y_min:
+            y_min = y
+        if x_max is None or x > x_max:
+            x_max = x
+        if y_max is None or y > y_max:
+            y_max = y
+        count += 1
+    if count == 0:
         raise GeometryError(f"{name} must not be empty")
-    return frozenset(result)
-
-
-def _bounds(cells: frozenset[Coordinate]) -> Bounds:
-    xs = [point[0] for point in cells]
-    ys = [point[1] for point in cells]
-    return min(xs), min(ys), max(xs), max(ys)
+    assert x_min is not None
+    assert y_min is not None
+    assert x_max is not None
+    assert y_max is not None
+    return _CoordinateSummary(
+        count=count,
+        bounds=(x_min, y_min, x_max, y_max),
+    )
 
 
 def derive_geometry(
@@ -89,10 +112,10 @@ def derive_geometry(
     coverage extrema follow directly from the center-domain definition; no
     target-by-cutter traversal is needed.
     """
-    region = _validated_cells("region_cells", region_cells)
-    cutter = _validated_cells("cutter_relative_cells", cutter_relative_cells)
-    rx0, ry0, rx1, ry1 = _bounds(region)
-    cx0, cy0, cx1, cy1 = _bounds(cutter)
+    region = _summarize_cells("region_cells", region_cells)
+    cutter = _summarize_cells("cutter_relative_cells", cutter_relative_cells)
+    rx0, ry0, rx1, ry1 = region.bounds
+    cx0, cy0, cx1, cy1 = cutter.bounds
 
     qx0, qx1 = rx0 - cx1, rx1 - cx0
     qy0, qy1 = ry0 - cy1, ry1 - cy0
@@ -102,8 +125,8 @@ def derive_geometry(
     if grid_width <= 0 or grid_height <= 0 or vertices <= 0:
         raise GeometryError("derived center domain must have positive dimensions")
 
-    target_count = len(region)
-    cutter_count = len(cutter)
+    target_count = region.count
+    cutter_count = cutter.count
     return GeometrySummary(
         target_cells=target_count,
         cutter_cells=cutter_count,

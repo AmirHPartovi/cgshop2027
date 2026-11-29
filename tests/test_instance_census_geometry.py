@@ -1,6 +1,7 @@
 """Tests for pure geometry summaries and the official fixture adapter."""
 
 import unittest
+import tracemalloc
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -16,6 +17,120 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class GeometrySummaryTests(unittest.TestCase):
+    def test_single_pass_iterable_is_consumed_once(self):
+        class SinglePass:
+            def __init__(self, coordinates):
+                self.coordinates = coordinates
+                self.iterations = 0
+
+            def __iter__(self):
+                self.iterations += 1
+                if self.iterations > 1:
+                    raise AssertionError("iterable was consumed more than once")
+                return iter(self.coordinates)
+
+        region = SinglePass([(2, -3), (5, -3), (2, 1), (5, 1)])
+        cutter = SinglePass([(-2, 0), (1, 3)])
+        summary = derive_geometry(region, cutter)
+        self.assertEqual(region.iterations, 1)
+        self.assertEqual(cutter.iterations, 1)
+        self.assertEqual(summary.region_bounds, (2, -3, 5, 1))
+        self.assertEqual(summary.cutter_relative_bounds, (-2, 0, 1, 3))
+        self.assertEqual(summary.center_domain_bounds, (1, -6, 7, 1))
+        self.assertEqual(summary.target_cells, 4)
+        self.assertEqual(summary.cutter_cells, 2)
+        self.assertEqual(summary.vertices, 7 * 8)
+        self.assertEqual(
+            summary.directed_arcs_formula,
+            2 * ((7 - 1) * 8 + 7 * (8 - 1)),
+        )
+        self.assertEqual(summary.diameter_bound, 6 + 7)
+        self.assertEqual(summary.coverage_min, 2)
+        self.assertEqual(summary.coverage_max, 2)
+        self.assertEqual(summary.targets_fewest, 4)
+        self.assertEqual(summary.targets_most, 4)
+
+    def test_generator_duplicates_and_invalid_coordinate_pairs_are_rejected(self):
+        duplicate_region = ((point) for point in [(0, 0), (0, 0)])
+        with self.assertRaisesRegex(GeometryError, "duplicate coordinate"):
+            derive_geometry(duplicate_region, {(0, 0)})
+
+        for region, cutter, message in (
+            ((point for point in [(False, 0)]), {(0, 0)}, "integer grid coordinates"),
+            ((point for point in [(0.0, 0)]), {(0, 0)}, "integer grid coordinates"),
+            ((point for point in [(0,)]), {(0, 0)}, "integer grid coordinates"),
+            ((point for point in [(0, 0, 1)]), {(0, 0)}, "integer grid coordinates"),
+            ((point for point in []), {(0, 0)}, "must not be empty"),
+            ({(0, 0)}, ((point for point in [])), "must not be empty"),
+            (None, {(0, 0)}, "coordinate pairs"),
+        ):
+            with self.subTest(region=region, cutter=cutter):
+                with self.assertRaisesRegex(GeometryError, message):
+                    derive_geometry(region, cutter)
+
+    def test_larger_synthetic_geometry_matches_independent_dimensions(self):
+        region = ((x, y) for y in range(250) for x in range(400))
+        cutter = ((x, y) for y in range(100) for x in range(100))
+        summary = derive_geometry(region, cutter)
+        self.assertEqual(summary.target_cells, 100_000)
+        self.assertEqual(summary.cutter_cells, 10_000)
+        self.assertEqual(summary.region_bounds, (0, 0, 399, 249))
+        self.assertEqual(summary.cutter_relative_bounds, (0, 0, 99, 99))
+        self.assertEqual(summary.center_domain_bounds, (-99, -99, 399, 249))
+        self.assertEqual((summary.grid_width, summary.grid_height), (499, 349))
+        self.assertEqual(summary.vertices, 499 * 349)
+        self.assertEqual(
+            summary.directed_arcs_formula,
+            2 * ((499 - 1) * 349 + 499 * (349 - 1)),
+        )
+        self.assertEqual(summary.diameter_bound, 498 + 348)
+        self.assertEqual(summary.coverage_incidences_per_robot, 1_000_000_000)
+
+    def test_traced_memory_benchmark_reduces_peak_allocation(self):
+        def legacy_pattern(region_coordinates, cutter_coordinates):
+            region_set = set(region_coordinates)
+            region_frozen = frozenset(region_set)
+            region_xs = [point[0] for point in region_frozen]
+            region_ys = [point[1] for point in region_frozen]
+            cutter_set = set(cutter_coordinates)
+            cutter_frozen = frozenset(cutter_set)
+            cutter_xs = [point[0] for point in cutter_frozen]
+            cutter_ys = [point[1] for point in cutter_frozen]
+            rx0, ry0, rx1, ry1 = (
+                min(region_xs), min(region_ys),
+                max(region_xs), max(region_ys),
+            )
+            cx0, cy0, cx1, cy1 = (
+                min(cutter_xs), min(cutter_ys),
+                max(cutter_xs), max(cutter_ys),
+            )
+            return (
+                len(region_set),
+                len(cutter_set),
+                (rx0, ry0, rx1, ry1),
+                (cx0, cy0, cx1, cy1),
+            )
+
+        region_size = ((x, y) for y in range(250) for x in range(400))
+        cutter_size = ((x, y) for y in range(100) for x in range(100))
+        tracemalloc.start()
+        legacy_pattern(region_size, cutter_size)
+        _, legacy_peak = tracemalloc.get_traced_memory()
+        tracemalloc.stop()
+
+        tracemalloc.start()
+        summary = derive_geometry(
+            ((x, y) for y in range(250) for x in range(400)),
+            ((x, y) for y in range(100) for x in range(100)),
+        )
+        _, new_peak = tracemalloc.get_traced_memory()
+        tracemalloc.stop()
+
+        self.assertEqual(summary.target_cells, 100_000)
+        self.assertEqual(summary.cutter_cells, 10_000)
+        self.assertLess(new_peak, legacy_peak)
+        reduction = legacy_peak - new_peak
+        self.assertGreater(reduction, legacy_peak * 0.10)
     def test_single_cell_domain_with_negative_relative_offset(self):
         summary = derive_geometry({(5, 4)}, {(-2, 3)})
         self.assertEqual(summary.target_cells, 1)

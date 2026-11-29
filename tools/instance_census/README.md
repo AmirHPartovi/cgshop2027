@@ -37,6 +37,14 @@ candidate center per relative cutter cell, so coverage extrema are derived
 directly as `P`; the implementation does not traverse the full target/cutter
 Cartesian product or calculate the optional covered-center set.
 
+Geometry derivation consumes each coordinate iterable once and maintains only
+its duplicate-detection set, count, and running minimum/maximum bounds. It
+does not convert a set into a second frozenset or build full `x` and `y`
+lists. Region and cutter summaries are computed sequentially, so the region
+duplicate set is released before cutter validation. The official `.cells()`
+generator is consumed directly; complete coordinate collections are not
+materialized for both rasterized sets.
+
 ## A1 model-size integration
 
 The orchestrator calls `count_model_sizes(k, M, P, Nx, Ny)`. Its results are
@@ -100,12 +108,28 @@ rejected. Every selected source is hashed before processing and rechecked
 after processing and before finalization.
 
 The output directory must not exist and must be outside the selected data
-directory. A new run first writes a `RUNNING` manifest, then stages records and
-atomically finalizes `records.jsonl`; success updates the manifest to
-`COMPLETE`. A processing failure leaves a `records.jsonl.partial` file when
-available and a `FAILED` manifest with the error and hashes. An interrupted
-run remains `RUNNING`; reconciliation accepts only `COMPLETE`, so it is never
-mistaken for a finished run. Existing output paths are never overwritten.
+directory. After exclusive directory creation, the run uses a unique
+same-directory staging file to flush and fsync an initial `RUNNING` manifest,
+then installs that manifest with no-clobber semantics. Processing of the first
+instance begins only after the manifest is durably present.
+
+An initialization/write failure is a bootstrap failure, not a processing
+failure: no geometry loader or record file is started, staging files owned by
+the invocation are cleaned, and a newly created empty directory is removed.
+An unexpected or nonempty directory is preserved and reported exactly.
+
+After a valid `RUNNING` manifest exists, a processing failure leaves
+`records.jsonl.partial` when available and attempts an atomic replacement of
+the manifest with `FAILED`, including the failing context and artifact hashes.
+If that replacement fails, the last valid `RUNNING` manifest and available
+evidence remain; the result explicitly reports FAILED-manifest persistence
+failure and cannot be treated as complete.
+
+On success, staged records are atomically finalized as `records.jsonl`, then
+the manifest is atomically updated to `COMPLETE`. An interrupted run remains
+`RUNNING`; reconciliation accepts only `COMPLETE`, so it is never mistaken for
+a finished run. Existing output paths and manifest targets are never
+overwritten.
 
 ## Reconciliation and reports
 
