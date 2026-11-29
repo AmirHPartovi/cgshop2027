@@ -1,0 +1,71 @@
+{
+  "run_id": "20261129T055445Z-ab488edf",
+  "start_timestamp": "2026-11-29T02:29:49.645819+00:00",
+  "end_timestamp": "2026-11-29T02:29:52.487674+00:00",
+  "repository_branch": "main",
+  "repository_head": "2c293ce87ea9141644c4346e45ec18418fc8336f",
+  "source_aggregate_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/aggregate/records.jsonl",
+  "source_aggregate_sha256": "2a06776d2c83c6edb1073a1bde0a2c22db4a5635c37cecb60b77592e17ff90e6",
+  "source_aggregate_run_id": "8a3ee41422c5408680f907950cac5256",
+  "python_executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+  "python_version": "3.13.0",
+  "library_versions": {
+    "numpy": "2.5.3",
+    "matplotlib": "3.11.2"
+  },
+  "exact_commands": [
+    "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest discover -s build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-01-Descriptive-Profile-20261129T055445Z-ab488edf/tests -p 'test_analysis.py' -v",
+    "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-01-Descriptive-Profile-20261129T055445Z-ab488edf/analysis/analyze_census.py --run-dir /Users/amirpartovi/Desktop/Codes/cgshop2027/build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-01-Descriptive-Profile-20261129T055445Z-ab488edf"
+  ],
+  "test_results": {
+    "exit_status": 0,
+    "test_module": "tests/test_analysis.py"
+  },
+  "output_paths": [
+    "A5-01-CONSTRAINT-FAMILY-AGGREGATES.tsv",
+    "A5-01-CORRELATIONS.tsv",
+    "A5-01-DATA-DICTIONARY.tsv",
+    "A5-01-DESCRIPTIVE-STATS.tsv",
+    "A5-01-FEATURES.tsv",
+    "A5-01-FORMULATION-COMPARISON.tsv",
+    "A5-01-INTEGRITY-MANIFEST.tsv",
+    "A5-01-OUTLIERS.tsv",
+    "A5-01-PARETO-FRONTS.tsv",
+    "A5-01-PRELIMINARY-COHORTS.tsv",
+    "A5-01-REPORT.md",
+    "A5-01-RUN-MANIFEST.json",
+    "A5-01-TEST-MATRIX.tsv",
+    "analysis/analyze_census.py",
+    "figures/01_distributions_m.png",
+    "figures/02_general_vs_binary_variables.png",
+    "figures/03_general_vs_binary_nonzeros.png",
+    "figures/04_N_vs_I_total.png",
+    "figures/05_N_vs_general_variables.png",
+    "figures/06_I_total_vs_general_nonzeros.png",
+    "figures/07_I_total_vs_binary_nonzeros.png",
+    "figures/08_B_vs_variable_ratio.png",
+    "figures/09_aspect_vs_general_variables.png",
+    "figures/10_aspect_vs_binary_nonzeros.png",
+    "figures/11_pareto_N_I_total.png",
+    "figures/12_pareto_general.png",
+    "figures/13_pareto_binary.png",
+    "figures/14_expansion_ratios.png",
+    "figures/15_constraint_family_nonzero_shares.png",
+    "tests/test_analysis.py"
+  ],
+  "analysis_method_versions": {
+    "statistics": "type7-linear; sample std; Numpy moments",
+    "spearman": "average-ranks",
+    "pearson": "log10-positive",
+    "outliers": "log10-IQR-1.5",
+    "pareto": "two-objective-maximization"
+  },
+  "known_limitations": [
+    "aggregate manifest is self-excluded",
+    "Batch 81 primary attempt ledger omits attempt 001; attempt 002 accepted",
+    "pyutils distribution 0.2.0 vs module 0.1.0",
+    "No scipy/pandas; scipy unavailable",
+    "No solver, MILP, or runtime measurements"
+  ],
+  "final_status": "PASS"
+}

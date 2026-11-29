@@ -1,0 +1,43 @@
+field	type	unit_or_interpretation	exact_definition	source_fields	stored_or_derived	dependencies	zero_valid	log_valid	caveat
+instance	string	basename	Canonical official instance basename	record.file	stored	none	valid	No	Unique 250-row key
+source_sha256	string	64 hex chars	SHA-256 identity of source instance	record.source.sha256	stored	none	valid	No	Source identity, not aggregate hash
+robots	integer	count k	Number of robots	record.robots	stored	geometry/model	k>=1	No	No solver claim
+M	integer	target cells	Target-cell count	geometry.M	stored	coverage,N	M>=1	log10	No polygon occupancy interpretation
+P	integer	cutter cells	Cutter relative-domain cell count	geometry.P	stored	coverage	P>=1	log10	Coverage incidence MP
+Nx	integer	columns	Center-grid width	geometry.Nx	stored	N,A,D	>=1	log10	Rectangular grid
+Ny	integer	rows	Center-grid height	geometry.Ny	stored	N,A,D	>=1	log10	Rectangular grid
+N	integer	vertices	Nx*Ny	geometry.N	derived	Nx,Ny,A	N>=1	log10	Center-domain vertex count
+A_formula	integer	directed arcs	2*((Nx-1)*Ny+Nx*(Ny-1))	geometry.A_formula	derived	Nx,Ny	A>=0	log10	N and A coupled
+D	integer	steps	(Nx-1)+(Ny-1)	geometry.D	derived	Nx,Ny	D>=0	log10	Diameter bound
+U	integer	steps*targets	M*D	geometry.U	derived	M,D	U>=0	log10	Multiplicity upper bound
+B	integer	bits	bit_length(U)	geometry.B	derived	U	B>=0	No	Python/standard bit_length
+I_per_robot	integer	coverage incidences	M*P	geometry.I_per_robot	derived	M,P	>=1	log10	Structural incidence
+I_coverage_total	integer	coverage incidences	k*M*P	geometry.I_coverage_total	derived	k,M,P	>=1	log10	Structural incidence, not memory
+R_aspect	float	dimensionless	max(Nx,Ny)/min(Nx,Ny)	Nx,Ny	derived	Nx,Ny	>=1	optional	Grid shape, not complexity
+log10_M	float	log10(M)	Base-10 logarithm of positive M	M	derived	M	M>0	already log	No epsilon
+log10_P	float	log10(P)	Base-10 logarithm of positive P	P	derived	P	P>0	already log	No epsilon
+log10_N	float	log10(N)	Base-10 logarithm of positive N	N	derived	N	N>0	already log	No epsilon
+log10_A	float	log10(A)	Base-10 logarithm of positive A	A_formula	derived	A_formula	A>0	already log	A=0 only degenerate grid
+log10_I_total	float	log10(I_total)	Base-10 logarithm of positive I_total	I_coverage_total	derived	I_total	I_total>0	already log	No epsilon
+target_to_center_ratio	float	dimensionless	M/N	M,N	derived	M,N	M,N>0	optional	Target-cell to center-vertex ratio; not density
+coverage_share_general	float	fraction	general coverage nonzeros/general total nonzeros	general model	derived	general coverage	0 to 1	optional	Denominator total nonzeros
+coverage_share_binary	float	fraction	binary coverage nonzeros/binary total nonzeros	binary model	derived	binary coverage	0 to 1	optional	Denominator total nonzeros
+general_variables_per_vertex	float	variables/vertex	general variables/N	general variables,N	derived	N	N>0	optional	Structural ratio
+binary_variables_per_vertex	float	variables/vertex	binary variables/N	binary variables,N	derived	N	N>0	optional	Structural ratio
+general_nonzeros_per_incidence	float	nonzeros/incidence	general nonzeros/(kMP)	general nonzeros,I_total	derived	I_total	I_total>0	optional	Structural ratio
+binary_nonzeros_per_incidence	float	nonzeros/incidence	binary nonzeros/(kMP)	binary nonzeros,I_total	derived	I_total	I_total>0	optional	Structural ratio
+general_to_binary_variable_ratio	float	dimensionless	general variables/binary variables	both representations	derived	both totals	both>0	optional	General/binary ratio
+general_to_binary_row_ratio	float	dimensionless	general rows/binary rows	both representations	derived	both totals	both>0	optional	General/binary ratio
+general_to_binary_nonzero_ratio	float	dimensionless	general nonzeros/binary nonzeros	both representations	derived	both totals	both>0	optional	General/binary ratio
+general_variables	integer	count	General-integer representation total variables	model.general_integer.variables.total	stored	variables	>=0	log10	Preserve exact integer
+general_rows	integer	count	General-integer representation total rows	model.general_integer.total_rows	stored	constraint families	>=0	log10	Sum of 13 families
+general_nonzeros	integer	count	General-integer representation total nonzeros	model.general_integer.total_nonzeros	stored	constraint families	>=0	log10	Sum of 13 families
+binary_variables	integer	count	Binary-expanded representation total variables	model.binary_encoded.variables.total	stored	variables	>=0	log10	Preserve exact integer
+binary_rows	integer	count	Binary-expanded representation total rows	model.binary_encoded.total_rows	stored	constraint families	>=0	log10	Sum of 13 families
+binary_nonzeros	integer	count	Binary-expanded representation total nonzeros	model.binary_encoded.total_nonzeros	stored	constraint families	>=0	log10	Sum of 13 families
+variable_ratio_binary_over_general	float	dimensionless	binary variables/general variables	both representations	derived	both totals	both>0	optional	Binary expansion factor
+row_ratio_binary_over_general	float	dimensionless	binary rows/general rows	both representations	derived	both totals	both>0	optional	Binary expansion factor
+nonzero_ratio_binary_over_general	float	dimensionless	binary nonzeros/general nonzeros	both representations	derived	both totals	both>0	optional	Binary expansion factor
+binary_upper_bound_required	boolean	flag	Whether binary upper-bound constraint is required	model.binary_upper_bound_required	stored	B,U	true/false	No	All canonical records true
+a3_pilot_member	boolean	flag	One of four A3 pilot basenames	A3-Pilot-20261129T005650Z-8fa5cefb/selected_names.txt	derived	none	true/false	No	Not used as numeric input
+historical_status	string	status	A4 roster historical status	A4-ROSTER.tsv	derived	roster	none	No	Includes 18 unresolved labels

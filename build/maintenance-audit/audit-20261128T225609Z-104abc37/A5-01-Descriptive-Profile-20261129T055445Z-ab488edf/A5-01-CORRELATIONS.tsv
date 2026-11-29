@@ -1,0 +1,172 @@
+field_a	field_b	spearman	spearman_n	log10_pearson	log10_pearson_n	direct_formula_dependency
+M	P	0.8136450726428526	250	0.8134779173365119	250	none
+M	robots	0.797842712899314	250	0.7589771660448847	250	none
+M	N	0.9672847068988124	250	0.9763720068776713	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+M	A_formula	0.9672847068988124	250	0.9763641208017066	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+M	D	0.9673268222149142	250	0.9761143788420134	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+M	B	0.9927300780685129	250	0.9932917737112733	250	none
+M	I_per_robot	0.9539051314301726	250	0.956345812364996	250	coverage incidence: I_per_robot=M P; I_total=k M P
+M	I_coverage_total	0.9497801271340893	250	0.9491537370877335	250	coverage incidence: I_per_robot=M P; I_total=k M P
+M	general_variables	0.9691350510491176	250	0.9721870397341278	250	partly closed-form model-size equations
+M	general_rows	0.9695920194134673	250	0.9726528864124017	250	partly closed-form model-size equations
+M	general_nonzeros	0.9661382601958542	250	0.9648261631896021	250	partly closed-form model-size equations
+M	binary_variables	0.9718737891789835	250	0.9744045927542327	250	partly closed-form model-size equations
+M	binary_rows	0.9694898735437889	250	0.9725934865160284	250	partly closed-form model-size equations
+M	binary_nonzeros	0.9727316608814682	250	0.9754636831490897	250	partly closed-form model-size equations
+M	variable_ratio_binary_over_general	0.9854849183171074	250	0.9936085057382184	250	B and kA enter binary expansion; ratio also contains model-size definitions
+M	row_ratio_binary_over_general	0.5689379018400263	250	0.48355781499057093	250	partly closed-form model-size equations
+M	nonzero_ratio_binary_over_general	-0.5928504035344856	250	-0.6756341709793401	250	partly closed-form model-size equations
+M	R_aspect	-0.07654128509949794	250	-0.08424203512477556	250	none
+P	robots	0.8735146147209446	250	0.8392740557098565	250	none
+P	N	0.8050010411123125	250	0.804735911426795	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+P	A_formula	0.8050010411123125	250	0.8047439191885898	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+P	D	0.8059875587664039	250	0.8065179230419025	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+P	B	0.8134516829174783	250	0.8119083909400313	250	none
+P	I_per_robot	0.9440641821515701	250	0.9479302342666958	250	coverage incidence: I_per_robot=M P; I_total=k M P
+P	I_coverage_total	0.9474930015724401	250	0.9513710397605596	250	coverage incidence: I_per_robot=M P; I_total=k M P
+P	general_variables	0.8369529896749688	250	0.8455906051201378	250	partly closed-form model-size equations
+P	general_rows	0.8366771165383156	250	0.8454821817957348	250	partly closed-form model-size equations
+P	general_nonzeros	0.8944733071160147	250	0.911062627632178	250	partly closed-form model-size equations
+P	binary_variables	0.8365111315870143	250	0.8446506866563568	250	partly closed-form model-size equations
+P	binary_rows	0.8369080354173246	250	0.8454954672058821	250	partly closed-form model-size equations
+P	binary_nonzeros	0.8562725621780293	250	0.8695367933281002	250	partly closed-form model-size equations
+P	variable_ratio_binary_over_general	0.8131821772162987	250	0.8118185746188772	250	B and kA enter binary expansion; ratio also contains model-size definitions
+P	row_ratio_binary_over_general	0.6518882219115715	250	0.594064301790333	250	partly closed-form model-size equations
+P	nonzero_ratio_binary_over_general	-0.8773649461748474	250	-0.9045724245806146	250	partly closed-form model-size equations
+P	R_aspect	-0.014776895646102796	250	-0.024894806376737952	250	none
+robots	N	0.7880661012412644	250	0.7528517447115372	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+robots	A_formula	0.7880661012412644	250	0.7529162640160841	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+robots	D	0.788631223154873	250	0.7548728801526435	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+robots	B	0.7965857547654487	250	0.7714901388069458	250	none
+robots	I_per_robot	0.868699637473483	250	0.8373252023877494	250	coverage incidence: I_per_robot=M P; I_total=k M P
+robots	I_coverage_total	0.8920998347646115	250	0.8717969508047895	250	coverage incidence: I_per_robot=M P; I_total=k M P
+robots	general_variables	0.8504607616617416	250	0.8356367423183485	250	partly closed-form model-size equations
+robots	general_rows	0.8499817603261333	250	0.8350917605789291	250	partly closed-form model-size equations
+robots	general_nonzeros	0.8786644091800496	250	0.8484104310026321	250	partly closed-form model-size equations
+robots	binary_variables	0.8482820387500333	250	0.8329798013465366	250	partly closed-form model-size equations
+robots	binary_rows	0.8501870466128225	250	0.8351611134870521	250	partly closed-form model-size equations
+robots	binary_nonzeros	0.8571215684994997	250	0.837550262087298	250	partly closed-form model-size equations
+robots	variable_ratio_binary_over_general	0.7970007911697364	250	0.770694464540102	250	B and kA enter binary expansion; ratio also contains model-size definitions
+robots	row_ratio_binary_over_general	0.7640877784794012	250	0.7372429116308261	250	partly closed-form model-size equations
+robots	nonzero_ratio_binary_over_general	-0.7488281645021633	250	-0.6986066054589242	250	partly closed-form model-size equations
+robots	R_aspect	-0.06911064577610992	250	-0.03895811894391065	250	none
+N	A_formula	1.0	250	0.999999901262216	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	D	0.9960182204218267	250	0.9970316851899046	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	B	0.9796943594148821	250	0.9814442768215583	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	I_per_robot	0.9367813796742243	250	0.9390146381404871	250	coverage incidence: I_per_robot=M P; I_total=k M P
+N	I_coverage_total	0.9317700937206476	250	0.9328800005692731	250	coverage incidence: I_per_robot=M P; I_total=k M P
+N	general_variables	0.9908128361857199	250	0.9906428329834842	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	general_rows	0.9909380223088766	250	0.9907755350933379	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	general_nonzeros	0.9713118334487133	250	0.9662795111196731	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	binary_variables	0.9912444595060516	250	0.9912289047687669	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	binary_rows	0.9908888694752446	250	0.9907589676106435	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	binary_nonzeros	0.9871693823927437	250	0.9866016917076708	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	variable_ratio_binary_over_general	0.9923319659501607	250	0.9818988882813589	250	B and kA enter binary expansion; ratio also contains model-size definitions
+N	row_ratio_binary_over_general	0.703196566213776	250	0.610153239057149	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	nonzero_ratio_binary_over_general	-0.5307254171030839	250	-0.6266712307717117	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+N	R_aspect	-0.11843842893629856	250	-0.13540043847941186	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	D	0.9960182204218267	250	0.9970217149796965	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	B	0.9796943594148821	250	0.9814581997762792	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	I_per_robot	0.9367813796742243	250	0.9390143434774445	250	coverage incidence: I_per_robot=M P; I_total=k M P
+A_formula	I_coverage_total	0.9317700937206476	250	0.9328875771550341	250	coverage incidence: I_per_robot=M P; I_total=k M P
+A_formula	general_variables	0.9908128361857199	250	0.9906562541637959	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	general_rows	0.9909380223088766	250	0.9907886638783152	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	general_nonzeros	0.9713118334487133	250	0.966277722191106	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	binary_variables	0.9912444595060516	250	0.9912422737238272	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	binary_rows	0.9908888694752446	250	0.9907721376015052	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	binary_nonzeros	0.9871693823927437	250	0.9866087620818487	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	variable_ratio_binary_over_general	0.9923319659501607	250	0.9819110919301518	250	B and kA enter binary expansion; ratio also contains model-size definitions
+A_formula	row_ratio_binary_over_general	0.703196566213776	250	0.6102721828604621	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	nonzero_ratio_binary_over_general	-0.5307254171030839	250	-0.6266240791606311	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+A_formula	R_aspect	-0.11843842893629856	250	-0.13552203174743566	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	B	0.981317757588633	250	0.9826163625681401	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	I_per_robot	0.9366839828770748	250	0.9397689790944136	250	coverage incidence: I_per_robot=M P; I_total=k M P
+D	I_coverage_total	0.9318143766542649	250	0.9338015326531812	250	coverage incidence: I_per_robot=M P; I_total=k M P
+D	general_variables	0.9874369866973499	250	0.9885777576887232	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	general_rows	0.9875855977884617	250	0.9887206006296999	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	general_nonzeros	0.9694546606648222	250	0.9655014732978364	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	binary_variables	0.9882495475986232	250	0.9893356545118335	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	binary_rows	0.9875326046862049	250	0.98870250197877	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	binary_nonzeros	0.9845788152473606	250	0.9851518544711652	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	variable_ratio_binary_over_general	0.9906672618871001	250	0.9830131689597846	250	B and kA enter binary expansion; ratio also contains model-size definitions
+D	row_ratio_binary_over_general	0.6936063630179888	250	0.6046982217628301	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	nonzero_ratio_binary_over_general	-0.5333479256411887	250	-0.6295548278755344	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+D	R_aspect	-0.07569108997319131	250	-0.06476439273713619	250	geometric grid: N= NxNy; A=2((Nx-1)Ny+Nx(Ny-1)); D=(Nx-1)+(Ny-1)
+B	I_per_robot	0.9523691575079076	250	0.951883783708108	250	coverage incidence: I_per_robot=M P; I_total=k M P
+B	I_coverage_total	0.9477693084588809	250	0.9466762201681235	250	coverage incidence: I_per_robot=M P; I_total=k M P
+B	general_variables	0.9776050671723425	250	0.9790283207640607	250	partly closed-form model-size equations
+B	general_rows	0.9779958459539592	250	0.9793820763615572	250	partly closed-form model-size equations
+B	general_nonzeros	0.9700761140817088	250	0.9637915400023906	250	partly closed-form model-size equations
+B	binary_variables	0.9802317332375229	250	0.9812278596511936	250	partly closed-form model-size equations
+B	binary_rows	0.9778990192272209	250	0.9793374319821687	250	partly closed-form model-size equations
+B	binary_nonzeros	0.979367236446207	250	0.9790943601226301	250	partly closed-form model-size equations
+B	variable_ratio_binary_over_general	0.9954443307232606	250	0.9999863941356116	250	B and kA enter binary expansion; ratio also contains model-size definitions
+B	row_ratio_binary_over_general	0.6063100604057619	250	0.5274902728760369	250	partly closed-form model-size equations
+B	nonzero_ratio_binary_over_general	-0.5735556232986485	250	-0.6507340753284051	250	partly closed-form model-size equations
+B	R_aspect	-0.07238534944464188	250	-0.07127602160112038	250	none
+I_per_robot	I_coverage_total	0.9979486368150187	250	0.9977905855836232	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_per_robot	general_variables	0.951871503740721	250	0.9572514418837659	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_per_robot	general_rows	0.9520673470622238	250	0.9574520564593988	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_per_robot	general_nonzeros	0.9805276057482115	250	0.9861187320183531	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_per_robot	binary_variables	0.9531809659492	250	0.9579934738204957	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_per_robot	binary_rows	0.9520804032836574	250	0.9574262050521809	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_per_robot	binary_nonzeros	0.9644200685643808	250	0.9710780725403018	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_per_robot	variable_ratio_binary_over_general	0.9490509759045689	250	0.9520120936318218	250	B and kA enter binary expansion; ratio also contains model-size definitions
+I_per_robot	row_ratio_binary_over_general	0.6371808545873057	250	0.5632955849098238	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_per_robot	nonzero_ratio_binary_over_general	-0.7610002985650778	250	-0.8244979252337364	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_per_robot	R_aspect	-0.05567982440140481	250	-0.05863940606060904	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_coverage_total	general_variables	0.9530281313571254	250	0.9592811568485773	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_coverage_total	general_rows	0.953127205037415	250	0.9593946865913389	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_coverage_total	general_nonzeros	0.9824975591586215	250	0.9866995879179621	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_coverage_total	binary_variables	0.9539781634696701	250	0.9596231631963327	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_coverage_total	binary_rows	0.9531740538319706	250	0.95937995081445	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_coverage_total	binary_nonzeros	0.9654361497971184	250	0.9719028514564244	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_coverage_total	variable_ratio_binary_over_general	0.9444321455692062	250	0.9466944973059541	250	B and kA enter binary expansion; ratio also contains model-size definitions
+I_coverage_total	row_ratio_binary_over_general	0.6564003805504662	250	0.5943254144547456	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_coverage_total	nonzero_ratio_binary_over_general	-0.7667719164517173	250	-0.8236768576406597	250	coverage incidence: I_per_robot=M P; I_total=k M P
+I_coverage_total	R_aspect	-0.05643708568073866	250	-0.05727733931278649	250	coverage incidence: I_per_robot=M P; I_total=k M P
+general_variables	general_rows	0.999981567690927	250	0.9999976086588993	250	partly closed-form model-size equations
+general_variables	general_nonzeros	0.9848624661738327	250	0.9823034502690199	250	partly closed-form model-size equations
+general_variables	binary_variables	0.9998287331281971	250	0.9999384374220149	250	partly closed-form model-size equations
+general_variables	binary_rows	0.9999869437810732	250	0.9999981825698863	250	partly closed-form model-size equations
+general_variables	binary_nonzeros	0.9971790886989592	250	0.9970195867169825	250	partly closed-form model-size equations
+general_variables	variable_ratio_binary_over_general	0.9877286902346778	250	0.9792416899404682	250	B and kA enter binary expansion; ratio also contains model-size definitions
+general_variables	row_ratio_binary_over_general	0.732518778874884	250	0.6621173030785065	250	partly closed-form model-size equations
+general_variables	nonzero_ratio_binary_over_general	-0.5803377951041483	250	-0.6677851662805414	250	partly closed-form model-size equations
+general_variables	R_aspect	-0.11626646452558001	250	-0.12116190123630224	250	partly closed-form model-size equations
+general_rows	general_nonzeros	0.9849016348306129	250	0.9823579176234496	250	partly closed-form model-size equations
+general_rows	binary_variables	0.9998655977463429	250	0.9999556026821225	250	partly closed-form model-size equations
+general_rows	binary_rows	0.9999969279484877	250	0.9999999606390092	250	partly closed-form model-size equations
+general_rows	binary_nonzeros	0.9972382256905683	250	0.9970574101279849	250	partly closed-form model-size equations
+general_rows	variable_ratio_binary_over_general	0.9879882785874552	250	0.9795965954204093	250	B and kA enter binary expansion; ratio also contains model-size definitions
+general_rows	row_ratio_binary_over_general	0.7311686122352898	250	0.6604777043656216	250	partly closed-form model-size equations
+general_rows	nonzero_ratio_binary_over_general	-0.5801688322709795	250	-0.6679124507196578	250	partly closed-form model-size equations
+general_rows	R_aspect	-0.11578722421363598	250	-0.120922580348558	250	partly closed-form model-size equations
+general_nonzeros	binary_variables	0.985272585050706	250	0.9823656555062728	250	partly closed-form model-size equations
+general_nonzeros	binary_rows	0.984926979255588	250	0.9823507381680023	250	partly closed-form model-size equations
+general_nonzeros	binary_nonzeros	0.9933198239868085	250	0.9930384654162712	250	partly closed-form model-size equations
+general_nonzeros	variable_ratio_binary_over_general	0.9744336193029284	250	0.9641535156518881	250	B and kA enter binary expansion; ratio also contains model-size definitions
+general_nonzeros	row_ratio_binary_over_general	0.7039986206488709	250	0.6297160226255772	250	partly closed-form model-size equations
+general_nonzeros	nonzero_ratio_binary_over_general	-0.6739455087182902	250	-0.7932457328139575	250	partly closed-form model-size equations
+general_nonzeros	R_aspect	-0.09217964676380876	250	-0.091873063010845	250	partly closed-form model-size equations
+binary_variables	binary_rows	0.9998556135789283	250	0.9999536920705511	250	partly closed-form model-size equations
+binary_variables	binary_nonzeros	0.9974540373092976	250	0.9971253972432628	250	partly closed-form model-size equations
+binary_variables	variable_ratio_binary_over_general	0.9894774555579747	250	0.9814305226954257	250	B and kA enter binary expansion; ratio also contains model-size definitions
+binary_variables	row_ratio_binary_over_general	0.7248332740043384	250	0.6554407187489821	250	partly closed-form model-size equations
+binary_variables	nonzero_ratio_binary_over_general	-0.580850059693801	250	-0.6676068603054413	250	partly closed-form model-size equations
+binary_variables	R_aspect	-0.1117924029274549	250	-0.1186087593109436	250	partly closed-form model-size equations
+binary_rows	binary_nonzeros	0.9972366896648123	250	0.9970526792271193	250	partly closed-form model-size equations
+binary_rows	variable_ratio_binary_over_general	0.9879168533897976	250	0.9795517720910586	250	B and kA enter binary expansion; ratio also contains model-size definitions
+binary_rows	row_ratio_binary_over_general	0.7315073059145055	250	0.6606883464197274	250	partly closed-form model-size equations
+binary_rows	nonzero_ratio_binary_over_general	-0.5803792677995625	250	-0.6678943565509571	250	partly closed-form model-size equations
+binary_rows	R_aspect	-0.11568047036209715	250	-0.12095611440944423	250	partly closed-form model-size equations
+binary_nonzeros	variable_ratio_binary_over_general	0.9870781833269778	250	0.979377278499028	250	B and kA enter binary expansion; ratio also contains model-size definitions
+binary_nonzeros	row_ratio_binary_over_general	0.7172238024087186	250	0.6459788399646887	250	partly closed-form model-size equations
+binary_nonzeros	nonzero_ratio_binary_over_general	-0.6114154362140344	250	-0.7160006854190814	250	partly closed-form model-size equations
+binary_nonzeros	R_aspect	-0.10120917937202382	250	-0.10870402903327922	250	partly closed-form model-size equations
+variable_ratio_binary_over_general	row_ratio_binary_over_general	0.6530133177273115	250	0.5271530921683523	250	B and kA enter binary expansion; ratio also contains model-size definitions
+variable_ratio_binary_over_general	nonzero_ratio_binary_over_general	-0.5560363316172086	250	-0.6514168602018893	250	B and kA enter binary expansion; ratio also contains model-size definitions
+variable_ratio_binary_over_general	R_aspect	-0.09186975338901801	250	-0.07214356737222483	250	B and kA enter binary expansion; ratio also contains model-size definitions
+row_ratio_binary_over_general	nonzero_ratio_binary_over_general	-0.37709317109829293	250	-0.39278979425685095	250	partly closed-form model-size equations
+row_ratio_binary_over_general	R_aspect	-0.18447871959894332	250	-0.16961997437276288	250	partly closed-form model-size equations
+nonzero_ratio_binary_over_general	R_aspect	-0.0441669100308949	250	-0.01743362058181757	250	partly closed-form model-size equations
