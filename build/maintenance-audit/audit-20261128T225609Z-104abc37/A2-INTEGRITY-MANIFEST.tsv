@@ -1,0 +1,15 @@
+path	state_or_sha256	note
+HEAD	99b5a115d8facc3336077cefc05934fe7e24e277	Observed before edits; unchanged at blocker stop
+branch	main	Observed before edits; unchanged at blocker stop
+git status before edits	empty	No tracked or untracked changes at preflight
+git diff before edits	exit 0	Tracked worktree clean
+git diff --cached before edits	exit 0	Index clean
+tools/instance_census/model_counts.py	f408f06796951cfb59195324cdefdb65c53545ae0145f224bdfffb7cc0362da9	Preflight SHA-256 matched; unchanged
+tests/test_instance_census_model_counts.py	4604f2ccee362782b51d87218e5a097a0396360deed03bbecdac4d12c8422c93	Preflight SHA-256 matched; unchanged
+build/maintenance-audit/audit-20261128T225609Z-104abc37/BUILD-INVENTORY.tsv	present	Protected audit reference; not modified
+build/maintenance-audit/audit-20261128T225609Z-104abc37/SOURCE-PROMOTION-MAP.tsv	present	Protected audit reference; not modified
+build/maintenance-audit/audit-20261128T225609Z-104abc37/RESEARCH-ARTIFACT-MAP.tsv	present	Protected audit reference; not modified
+build/maintenance-audit/audit-20261128T225609Z-104abc37/A1-REPORT.md	present	Protected audit reference; not modified
+build/maintenance-audit/audit-20261128T225609Z-104abc37/A1-LEGACY-FORMULA-COMPARISON.md	present	Protected audit reference; not modified
+pre-existing tracked files	unchanged	No edits were made before the dependency blocker
+new A2 artifacts	created	A2-REPORT.md; A2-ARCHITECTURE-DECISIONS.md; A2-TEST-MATRIX.tsv; A2-INTEGRITY-MANIFEST.tsv

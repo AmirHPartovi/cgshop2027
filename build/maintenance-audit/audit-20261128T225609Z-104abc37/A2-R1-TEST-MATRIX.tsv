@@ -1,0 +1,8 @@
+area	test_module_or_command	coverage	result	test_count	exit_status
+A1 regression	tests/test_instance_census_model_counts.py	Independent sparse-row oracle; both encodings; family and aggregate counts; validation	PASS	10	0
+Geometry	tests/test_instance_census_geometry.py	Single-cell and non-square domains; negative coordinates; nontrivial offsets; empty/duplicate/invalid cells; bounds; official fixture; cutter translation; A1 integration	PASS	7	0
+Record schema	tests/test_instance_census_records.py	Valid JSONL round trip; schema/missing/extra fields; strict integers; hashes/paths; geometry/model mismatches; malformed/blank/duplicate JSONL	PASS	6	0
+Pipeline and safety	tests/test_instance_census_pipeline.py	Required CLI flags; missing/duplicate/blank/unknown/traversal selections; symlink escape; existing output; successful fixture run; version manifest; failure state; source mutation; missing/extra/duplicate/corrupt records; source/artifact tampering; report refusal	PASS	11	0
+Syntax	PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B with in-memory ast.parse and compile on five maintained modules and three test modules	All 8 source/test files parse and compile without writing bytecode	PASS	8 files	0
+Static analysis	Approved .venv availability probe	ruff, black, flake8, mypy, pyright, pyre, and pylint module unavailable; no package installed; external pylint executable not invoked	UNAVAILABLE	N/A	N/A
+Scope guard	Manual/repository-state verification	No contest inputs, historical 232 rows, 18 incomplete rows, solver, or KONT processed; no build/remote/commit operations	PASS	N/A	N/A

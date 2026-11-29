@@ -1,0 +1,17 @@
+area	test_or_check	result	details
+baseline	git branch and HEAD	PASS	main; 99b5a115d8facc3336077cefc05934fe7e24e277
+baseline	porcelain status	PASS	Empty at preflight
+baseline	tracked diff	PASS	git diff --exit-code returned 0
+baseline	staged diff	PASS	git diff --cached --exit-code returned 0
+baseline	A1 source and test SHA-256	PASS	Both hashes matched the requested anchors
+dependency	cgshop2027_pyutils import	BLOCKED	ModuleNotFoundError in /usr/bin/python3; stopped per A2 contract
+geometry	unit tests	NOT RUN	Geometry module was not implemented due to dependency gate
+records	unit tests	NOT RUN	Records module was not implemented due to dependency gate
+pipeline/integration	unit tests	NOT RUN	Pipeline was not implemented due to dependency gate
+reconciliation	unit tests	NOT RUN	Reconciliation module was not implemented due to dependency gate
+reporting	unit tests	NOT RUN	Report module was not implemented due to dependency gate
+A1 regression suite	NOT RUN	Stopped before implementation; no A1 source or test changes
+syntax checks	NOT RUN	No A2 Python implementation was created
+static analysis	NOT RUN	No implementation was created; tools were not probed
+official census	NOT RUN	Explicitly prohibited in A2
+solver/KONT	NOT RUN	Explicitly prohibited in A2
