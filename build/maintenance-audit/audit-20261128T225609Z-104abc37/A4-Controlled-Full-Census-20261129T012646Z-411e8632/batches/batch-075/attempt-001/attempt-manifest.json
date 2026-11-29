@@ -1,0 +1,64 @@
+{
+  "attempt": 1,
+  "batch_id": "batch-075",
+  "census_run_id": "83e93eea1cc647d3b5d7fc4a477bb94b",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-075.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-075/attempt-001/census"
+  ],
+  "elapsed_seconds": 0.273704875000476,
+  "exit_code": 0,
+  "failure": null,
+  "finished_at": "2026-11-29T01:37:29Z",
+  "names_file": "selections/batch-075.txt",
+  "names_file_sha256": "ad7b1ec68a08c912b3f38b3538c089fa269e450b30d4048e76476d2a14f7959f",
+  "peak_rss_bytes": 57606144,
+  "planned_names": [
+    "isoa4725_44k_2l4.instance.json",
+    "jupiter0010000_14k_1d5.instance.json"
+  ],
+  "reconciliation": {
+    "elapsed_seconds": 0.27661620900107664,
+    "exit_code": 0,
+    "peak_rss_bytes": 46727168,
+    "stderr_path": "batches/batch-075/attempt-001/logs/reconcile.stderr.log",
+    "stdout": "validated 2 records for run 83e93eea1cc647d3b5d7fc4a477bb94b"
+  },
+  "record_count": 2,
+  "records_sha256": "e79e7b69d30fed835ec2715b314bcf684ba9164fb896cdb658fae9abb6eeb9b2",
+  "resource_stopped": false,
+  "retry_reason": null,
+  "sampled_process_tree_peak_rss_bytes": 1736704,
+  "schema_version": 1,
+  "source_post_hashes": {
+    "isoa4725_44k_2l4.instance.json": {
+      "sha256": "9e86f9bcb647d1dae661387dbc1552f75817cecc1633c19c1822d817a96ea67b",
+      "size_bytes": 16203
+    },
+    "jupiter0010000_14k_1d5.instance.json": {
+      "sha256": "ff25f4c3d8c937aec717111441ae5ab20e7979ea6a9ea476060d2b5a4d7f140f",
+      "size_bytes": 8335
+    }
+  },
+  "source_pre_hashes": {
+    "isoa4725_44k_2l4.instance.json": {
+      "sha256": "9e86f9bcb647d1dae661387dbc1552f75817cecc1633c19c1822d817a96ea67b",
+      "size_bytes": 16203
+    },
+    "jupiter0010000_14k_1d5.instance.json": {
+      "sha256": "ff25f4c3d8c937aec717111441ae5ab20e7979ea6a9ea476060d2b5a4d7f140f",
+      "size_bytes": 8335
+    }
+  },
+  "started_at": "2026-11-29T01:37:29Z",
+  "status": "BATCH_COMPLETE",
+  "working_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027"
+}

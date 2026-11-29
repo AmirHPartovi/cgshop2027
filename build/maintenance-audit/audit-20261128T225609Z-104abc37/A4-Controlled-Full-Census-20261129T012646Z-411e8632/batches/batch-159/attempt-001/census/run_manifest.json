@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "run_id": "88114f31ff6d40558b24968686a45035",
+  "status": "COMPLETE",
+  "selected_files": [
+    "srpg2839_25k_1d7.instance.json",
+    "srpg2839_25k_1d7b.instance.json",
+    "srpg2991_27k_1l5.instance.json",
+    "srpg2991_46k_2x4.instance.json",
+    "srpg41087_15k_1d7.instance.json",
+    "srpg41087_15k_1s5.instance.json"
+  ],
+  "sources": [
+    {
+      "file": "srpg2839_25k_1d7.instance.json",
+      "relative_path": "srpg2839_25k_1d7.instance.json",
+      "sha256": "e340e47e9d4f93d47922578c2e66046e56f83f45ead06f9407a0bf99bc91448c",
+      "size_bytes": 12749
+    },
+    {
+      "file": "srpg2839_25k_1d7b.instance.json",
+      "relative_path": "srpg2839_25k_1d7b.instance.json",
+      "sha256": "1077b15c5904f864355eacfb8c14a9bce27eae40d0ec962fb8b8da6c2b882d6c",
+      "size_bytes": 12750
+    },
+    {
+      "file": "srpg2991_27k_1l5.instance.json",
+      "relative_path": "srpg2991_27k_1l5.instance.json",
+      "sha256": "657a89dae422bb6bb6f694e8184e30da7581c04b2a211688c0eef915662e43fd",
+      "size_bytes": 31978
+    },
+    {
+      "file": "srpg2991_46k_2x4.instance.json",
+      "relative_path": "srpg2991_46k_2x4.instance.json",
+      "sha256": "495db943840608865fac876d041b8365796241f522339110a5c94ee6c4cf7d82",
+      "size_bytes": 13967
+    },
+    {
+      "file": "srpg41087_15k_1d7.instance.json",
+      "relative_path": "srpg41087_15k_1d7.instance.json",
+      "sha256": "be6b3cd487b01c9899c7a24b417f0a835f4296a9b42adfb2ff33dea659891b0c",
+      "size_bytes": 62728
+    },
+    {
+      "file": "srpg41087_15k_1s5.instance.json",
+      "relative_path": "srpg41087_15k_1s5.instance.json",
+      "sha256": "ebf1d55b9cb04f533a7549013d1cdc7bfdd70785474c8cc9c2d0ad0a33a4810f",
+      "size_bytes": 62664
+    }
+  ],
+  "python": {
+    "executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]"
+  },
+  "geometry_library": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "module_version": "0.1.0",
+    "version_discrepancy": "distribution metadata 0.2.0; module __version__ 0.1.0"
+  },
+  "tool": {
+    "repository_head": "4b02590756b386afbc8ff84147355406f8ca3214"
+  },
+  "record_count": 6,
+  "artifacts": {
+    "records.jsonl": "038efc93fe0443987e09b6f6869eb12482b1c9bec8c41d963080ea397b237742"
+  },
+  "error": null
+}

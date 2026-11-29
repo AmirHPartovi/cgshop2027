@@ -1,0 +1,41 @@
+{
+  "attempt": 1,
+  "batch_id": "batch-081",
+  "census_run_id": null,
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-081.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-081/attempt-001/census"
+  ],
+  "elapsed_seconds": null,
+  "exit_code": null,
+  "failure": null,
+  "interrupted_at": "2026-11-29T01:38:42Z",
+  "names_file": "selections/batch-081.txt",
+  "names_file_sha256": "9842ea8aaf40bd04002b72623d33c27262e2ea976493b8ff3f60d1986eb7fadb",
+  "peak_rss_bytes": null,
+  "planned_names": [
+    "map_checkpoint_400k_2l6.instance.json"
+  ],
+  "reconciliation": null,
+  "record_count": 0,
+  "retry_reason": null,
+  "sampled_process_tree_peak_rss_bytes": null,
+  "schema_version": 1,
+  "source_pre_hashes": {
+    "map_checkpoint_400k_2l6.instance.json": {
+      "sha256": "bf8df46db75f14ff6569a2d8550465fdd767c6b104604eb3c02d24bf0502d35b",
+      "size_bytes": 10311
+    }
+  },
+  "started_at": "2026-11-29T01:37:35Z",
+  "status": "INTERRUPTED",
+  "working_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027"
+}

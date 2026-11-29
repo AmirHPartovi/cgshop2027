@@ -1,0 +1,56 @@
+sysctl hw.memsize bytes: 17179869184
+per-child ceiling bytes: 8589934592
+memory_pressure:
+The system has 17179869184 (1048576 pages with a page size of 16384).
+
+Stats: 
+Pages free: 4192 
+Pages purgeable: 7265 
+Pages purged: 9544158 
+
+Swap I/O:
+Swapins: 234697 
+Swapouts: 368264 
+
+Page Q counts:
+Pages active: 401088 
+Pages inactive: 400057 
+Pages speculative: 143 
+Pages throttled: 0 
+Pages wired down: 108312 
+
+Compressor Stats:
+Pages used by compressor: 95427 
+Pages decompressed: 139853558 
+Pages compressed: 160412373 
+
+File I/O:
+Pageins: 7863376 
+Pageouts: 2334 
+
+System-wide memory free percentage: 79%
+
+vm_stat:
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4091.
+Pages active:                                 401131.
+Pages inactive:                               400027.
+Pages speculative:                               146.
+Pages throttled:                                   0.
+Pages wired down:                             108397.
+Pages purgeable:                                6934.
+"Translation faults":                      885323205.
+Pages copy-on-write:                        59258158.
+Pages zero filled:                         373220605.
+Pages reactivated:                         121239007.
+Pages purged:                                9544503.
+File-backed pages:                            282637.
+Anonymous pages:                              518667.
+Pages stored in compressor:                   195050.
+Pages occupied by compressor:                  95427.
+Decompressions:                            139853558.
+Compressions:                              160412373.
+Pageins:                                     7863396.
+Pageouts:                                       2334.
+Swapins:                                      234697.
+Swapouts:                                     368264.

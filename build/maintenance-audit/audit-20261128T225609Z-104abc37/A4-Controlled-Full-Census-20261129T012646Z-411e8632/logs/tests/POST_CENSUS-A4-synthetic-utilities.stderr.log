@@ -1,0 +1,10 @@
+test_aggregate_map_rejects_missing_duplicate_and_unknown_names (__main__.A4AggregateTests.test_aggregate_map_rejects_missing_duplicate_and_unknown_names) ... ok
+test_exclusive_artifact_writer_never_overwrites (__main__.A4AggregateTests.test_exclusive_artifact_writer_never_overwrites) ... ok
+test_a1_evidence_rows_distinguish_exact_matches (__main__.A4RosterTests.test_a1_evidence_rows_distinguish_exact_matches) ... ok
+test_plan_is_canonical_and_isolates_unresolved_names (__main__.A4RosterTests.test_plan_is_canonical_and_isolates_unresolved_names) ... ok
+test_requires_exact_official_roster_size_and_membership (__main__.A4RosterTests.test_requires_exact_official_roster_size_and_membership) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK

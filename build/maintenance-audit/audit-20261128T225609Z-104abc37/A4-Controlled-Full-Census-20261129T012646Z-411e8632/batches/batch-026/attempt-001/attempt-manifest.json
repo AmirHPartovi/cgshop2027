@@ -1,0 +1,55 @@
+{
+  "attempt": 1,
+  "batch_id": "batch-026",
+  "census_run_id": "8804f1141ecf47bd9df63923d1608afd",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-026.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-026/attempt-001/census"
+  ],
+  "elapsed_seconds": 8.71618191699963,
+  "exit_code": 0,
+  "failure": null,
+  "finished_at": "2026-11-29T01:36:24Z",
+  "names_file": "selections/batch-026.txt",
+  "names_file_sha256": "3db2487888c92e920b87d47c1c1555d719f7068f3e8229f452cd9a0b09adc146",
+  "peak_rss_bytes": 2135113728,
+  "planned_names": [
+    "euronight0070000_8749k_3s12.instance.json"
+  ],
+  "reconciliation": {
+    "elapsed_seconds": 0.2731674580008985,
+    "exit_code": 0,
+    "peak_rss_bytes": 46579712,
+    "stderr_path": "batches/batch-026/attempt-001/logs/reconcile.stderr.log",
+    "stdout": "validated 1 records for run 8804f1141ecf47bd9df63923d1608afd"
+  },
+  "record_count": 1,
+  "records_sha256": "939a3c1b670193379deeb037c315a2d109940747b77ee748d59d0e2d0ff7a648",
+  "resource_stopped": false,
+  "retry_reason": null,
+  "sampled_process_tree_peak_rss_bytes": 2123792384,
+  "schema_version": 1,
+  "source_post_hashes": {
+    "euronight0070000_8749k_3s12.instance.json": {
+      "sha256": "1b434f6b0bf405bae2614b84175e225d5cd704d8cb0e9d82fd1f2e8c8b4f16f2",
+      "size_bytes": 18184
+    }
+  },
+  "source_pre_hashes": {
+    "euronight0070000_8749k_3s12.instance.json": {
+      "sha256": "1b434f6b0bf405bae2614b84175e225d5cd704d8cb0e9d82fd1f2e8c8b4f16f2",
+      "size_bytes": 18184
+    }
+  },
+  "started_at": "2026-11-29T01:36:15Z",
+  "status": "BATCH_COMPLETE",
+  "working_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027"
+}

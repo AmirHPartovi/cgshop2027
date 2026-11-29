@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "run_id": "b8a5506ad49f472cad868883cad3d594",
+  "status": "COMPLETE",
+  "selected_files": [
+    "isoa1301_26k_1l4.instance.json",
+    "isoa1301_44k_2p4.instance.json",
+    "isoa18569_45k_2d4.instance.json",
+    "isoa18569_45k_2x5.instance.json",
+    "isoa22945_110k_2x10.instance.json"
+  ],
+  "sources": [
+    {
+      "file": "isoa1301_26k_1l4.instance.json",
+      "relative_path": "isoa1301_26k_1l4.instance.json",
+      "sha256": "5f8d0a71f585a298edcfd760f6d29e458a5ceadf31aaf2c85b73e27ce1bb3b3e",
+      "size_bytes": 11654
+    },
+    {
+      "file": "isoa1301_44k_2p4.instance.json",
+      "relative_path": "isoa1301_44k_2p4.instance.json",
+      "sha256": "40c1a2dd1345f64173405c55fd8039393923f3241e4f18a1110c1c78d54f38a6",
+      "size_bytes": 9542
+    },
+    {
+      "file": "isoa18569_45k_2d4.instance.json",
+      "relative_path": "isoa18569_45k_2d4.instance.json",
+      "sha256": "eab0321eb2a8003585656e0326a624ebba7e6a158b197a12fc72bc3f155e288c",
+      "size_bytes": 29188
+    },
+    {
+      "file": "isoa18569_45k_2x5.instance.json",
+      "relative_path": "isoa18569_45k_2x5.instance.json",
+      "sha256": "0cc2cf8da8690f9068e9f6d7d1224bbf81bbb233a6b00d4efa6e0af8aa255500",
+      "size_bytes": 29228
+    },
+    {
+      "file": "isoa22945_110k_2x10.instance.json",
+      "relative_path": "isoa22945_110k_2x10.instance.json",
+      "sha256": "3fc648a00c07b5edfc76092517388b34e65b31d2c02cd5af8c81406a38e4425c",
+      "size_bytes": 79500
+    }
+  ],
+  "python": {
+    "executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]"
+  },
+  "geometry_library": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "module_version": "0.1.0",
+    "version_discrepancy": "distribution metadata 0.2.0; module __version__ 0.1.0"
+  },
+  "tool": {
+    "repository_head": "4b02590756b386afbc8ff84147355406f8ca3214"
+  },
+  "record_count": 5,
+  "artifacts": {
+    "records.jsonl": "e13acbc98aa3207fc0ea0326d8ffcd41f544a4eb445e80881d5d74e0b518835a"
+  },
+  "error": null
+}

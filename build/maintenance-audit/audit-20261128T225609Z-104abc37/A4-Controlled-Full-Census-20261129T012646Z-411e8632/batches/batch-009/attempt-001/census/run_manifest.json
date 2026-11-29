@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "run_id": "6c598efac42947798e325a43dc406cbb",
+  "status": "COMPLETE",
+  "selected_files": [
+    "bva2144_231k_2d5.instance.json",
+    "bva2144_58k_1d5.instance.json",
+    "d2103_195k_2x6.instance.json"
+  ],
+  "sources": [
+    {
+      "file": "bva2144_231k_2d5.instance.json",
+      "relative_path": "bva2144_231k_2d5.instance.json",
+      "sha256": "8cf980f736af7e318b1d84764b2ac24f15d74aa734cbeb02285af632f36fcbe6",
+      "size_bytes": 6437
+    },
+    {
+      "file": "bva2144_58k_1d5.instance.json",
+      "relative_path": "bva2144_58k_1d5.instance.json",
+      "sha256": "4fa25b5bdb9b96c96e129f565107d1334941240fd8fe9e5b8988d27f36327155",
+      "size_bytes": 6070
+    },
+    {
+      "file": "d2103_195k_2x6.instance.json",
+      "relative_path": "d2103_195k_2x6.instance.json",
+      "sha256": "1c46bf6dbfdfe1764058814f077b6cd1cd23ce7551fd7703d43f6fc4a00fbc75",
+      "size_bytes": 4377
+    }
+  ],
+  "python": {
+    "executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]"
+  },
+  "geometry_library": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "module_version": "0.1.0",
+    "version_discrepancy": "distribution metadata 0.2.0; module __version__ 0.1.0"
+  },
+  "tool": {
+    "repository_head": "4b02590756b386afbc8ff84147355406f8ca3214"
+  },
+  "record_count": 3,
+  "artifacts": {
+    "records.jsonl": "0e86a3af88dd0d3601570cac2e20d84b4a321ffcfc1bd3077143b931f59198e1"
+  },
+  "error": null
+}

@@ -1,0 +1,82 @@
+{
+  "attempt": 1,
+  "batch_id": "batch-073",
+  "census_run_id": "ed0d236b02a9450e81e1334488833b4d",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-073.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-073/attempt-001/census"
+  ],
+  "elapsed_seconds": 0.5691278750000492,
+  "exit_code": 0,
+  "failure": null,
+  "finished_at": "2026-11-29T01:37:27Z",
+  "names_file": "selections/batch-073.txt",
+  "names_file_sha256": "f7a187d1af1bdc2cb3e693708803cc3daf410a27c35e2ce80599edc5ba5c3b11",
+  "peak_rss_bytes": 58949632,
+  "planned_names": [
+    "isoa4425_26k_1l4.instance.json",
+    "isoa4425_45k_2l5.instance.json",
+    "isoa4725_11k_1l4.instance.json",
+    "isoa4725_11k_1l5.instance.json"
+  ],
+  "reconciliation": {
+    "elapsed_seconds": 0.2737255419997382,
+    "exit_code": 0,
+    "peak_rss_bytes": 46792704,
+    "stderr_path": "batches/batch-073/attempt-001/logs/reconcile.stderr.log",
+    "stdout": "validated 4 records for run ed0d236b02a9450e81e1334488833b4d"
+  },
+  "record_count": 4,
+  "records_sha256": "5c1d47da7a5e12a5ca1432baf85872fda9f3ed9350f47a66d0399f8d88b6f5de",
+  "resource_stopped": false,
+  "retry_reason": null,
+  "sampled_process_tree_peak_rss_bytes": 58933248,
+  "schema_version": 1,
+  "source_post_hashes": {
+    "isoa4425_26k_1l4.instance.json": {
+      "sha256": "b28d78c856ffba2b6c0ebf1a06d269c53d684c700d65dc3d5beefefdac8f448e",
+      "size_bytes": 27983
+    },
+    "isoa4425_45k_2l5.instance.json": {
+      "sha256": "4d9d9f75df034a57710a3c4fb183dae051a8e18a5935543f139509d1b69288a5",
+      "size_bytes": 17663
+    },
+    "isoa4725_11k_1l4.instance.json": {
+      "sha256": "370c7d7ee35d4c1c5055cc0cb1e95c9ce21d7cf507e0022dd0864f43cc9c3ace",
+      "size_bytes": 14447
+    },
+    "isoa4725_11k_1l5.instance.json": {
+      "sha256": "a3bb62912a525f80ede826dc2d5c0ab99049aa87e68fde9641045cccb8bd421a",
+      "size_bytes": 14479
+    }
+  },
+  "source_pre_hashes": {
+    "isoa4425_26k_1l4.instance.json": {
+      "sha256": "b28d78c856ffba2b6c0ebf1a06d269c53d684c700d65dc3d5beefefdac8f448e",
+      "size_bytes": 27983
+    },
+    "isoa4425_45k_2l5.instance.json": {
+      "sha256": "4d9d9f75df034a57710a3c4fb183dae051a8e18a5935543f139509d1b69288a5",
+      "size_bytes": 17663
+    },
+    "isoa4725_11k_1l4.instance.json": {
+      "sha256": "370c7d7ee35d4c1c5055cc0cb1e95c9ce21d7cf507e0022dd0864f43cc9c3ace",
+      "size_bytes": 14447
+    },
+    "isoa4725_11k_1l5.instance.json": {
+      "sha256": "a3bb62912a525f80ede826dc2d5c0ab99049aa87e68fde9641045cccb8bd421a",
+      "size_bytes": 14479
+    }
+  },
+  "started_at": "2026-11-29T01:37:27Z",
+  "status": "BATCH_COMPLETE",
+  "working_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027"
+}

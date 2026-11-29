@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 0.5433852920014033,
+  "exit_code": 0,
+  "max_sampled_process_tree_rss_bytes": 108281856,
+  "monitor_error": null,
+  "peak_rss_bytes": 163315712,
+  "resource_log": "batches/batch-133/attempt-001/logs/census.resource.log",
+  "resource_stopped": false,
+  "sample_interval_seconds": 0.25,
+  "stop_reason": null
+}

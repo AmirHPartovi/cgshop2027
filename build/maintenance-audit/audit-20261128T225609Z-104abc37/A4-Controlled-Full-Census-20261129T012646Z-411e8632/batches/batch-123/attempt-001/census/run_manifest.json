@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "run_id": "12f81c6e105a45679343b0543c39a75c",
+  "status": "COMPLETE",
+  "selected_files": [
+    "smo3467_102k_2s6.instance.json",
+    "smo3467_11k_1x5.instance.json",
+    "smo45215_43k_2p6.instance.json"
+  ],
+  "sources": [
+    {
+      "file": "smo3467_102k_2s6.instance.json",
+      "relative_path": "smo3467_102k_2s6.instance.json",
+      "sha256": "348e3f18996bcea24ee4eb7e9af3589f89c4d56c56afc274f1c8eee912319d59",
+      "size_bytes": 20914
+    },
+    {
+      "file": "smo3467_11k_1x5.instance.json",
+      "relative_path": "smo3467_11k_1x5.instance.json",
+      "sha256": "47ba4629e7cc086c7f37bf3a7d1e4f1a8d3da1d2dce92cb38238d01000ff2def",
+      "size_bytes": 12233
+    },
+    {
+      "file": "smo45215_43k_2p6.instance.json",
+      "relative_path": "smo45215_43k_2p6.instance.json",
+      "sha256": "016a494894998b90263d192de6d2e70aa41fc7ec4a68ad19d9aee2fc1952e90a",
+      "size_bytes": 33801
+    }
+  ],
+  "python": {
+    "executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]"
+  },
+  "geometry_library": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "module_version": "0.1.0",
+    "version_discrepancy": "distribution metadata 0.2.0; module __version__ 0.1.0"
+  },
+  "tool": {
+    "repository_head": "4b02590756b386afbc8ff84147355406f8ca3214"
+  },
+  "record_count": 3,
+  "artifacts": {
+    "records.jsonl": "2ac4abc23b7b3167618cad770d01a619be18f1f858b9ef8e338b0076be6cfbcc"
+  },
+  "error": null
+}

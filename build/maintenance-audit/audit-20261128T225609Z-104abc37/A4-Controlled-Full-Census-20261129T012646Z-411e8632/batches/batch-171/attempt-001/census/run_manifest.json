@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "run_id": "686a4f5ec61840f99ec399e6773795d0",
+  "status": "COMPLETE",
+  "selected_files": [
+    "vm1084_31k_2x3.instance.json",
+    "world0006000_42k_1p4.instance.json",
+    "xia16928_10k_1p4.instance.json",
+    "xib32892_14k_1s4.instance.json",
+    "xmc10150_64k_2l5.instance.json"
+  ],
+  "sources": [
+    {
+      "file": "vm1084_31k_2x3.instance.json",
+      "relative_path": "vm1084_31k_2x3.instance.json",
+      "sha256": "8f5353de09b3d2b49eb7b3b39371286a100e554973d81f5f747c9e8cab87893d",
+      "size_bytes": 9337
+    },
+    {
+      "file": "world0006000_42k_1p4.instance.json",
+      "relative_path": "world0006000_42k_1p4.instance.json",
+      "sha256": "2993e58264cd6a307736a5ce94acec065d9a484441a3cc747c0cbeec60a012d8",
+      "size_bytes": 6379
+    },
+    {
+      "file": "xia16928_10k_1p4.instance.json",
+      "relative_path": "xia16928_10k_1p4.instance.json",
+      "sha256": "b7082cc31cc709b22aa09769ce7cc203afc3cf10f1b8def2f0d1b5aa4aeda208",
+      "size_bytes": 10247
+    },
+    {
+      "file": "xib32892_14k_1s4.instance.json",
+      "relative_path": "xib32892_14k_1s4.instance.json",
+      "sha256": "8ec27645479e69930abd56a7973d23a7d97c9973ee6d34b710265dac2c4e4ef4",
+      "size_bytes": 7789
+    },
+    {
+      "file": "xmc10150_64k_2l5.instance.json",
+      "relative_path": "xmc10150_64k_2l5.instance.json",
+      "sha256": "989380fcfd40ca6479de6dc57e8de465bb8559a7a26c91b6669cdb822bd5c831",
+      "size_bytes": 2927
+    }
+  ],
+  "python": {
+    "executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]"
+  },
+  "geometry_library": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "module_version": "0.1.0",
+    "version_discrepancy": "distribution metadata 0.2.0; module __version__ 0.1.0"
+  },
+  "tool": {
+    "repository_head": "4b02590756b386afbc8ff84147355406f8ca3214"
+  },
+  "record_count": 5,
+  "artifacts": {
+    "records.jsonl": "dc02dcafdb672220fb76c52f2166abdc7892e38d0df722647b49190181f58fd2"
+  },
+  "error": null
+}

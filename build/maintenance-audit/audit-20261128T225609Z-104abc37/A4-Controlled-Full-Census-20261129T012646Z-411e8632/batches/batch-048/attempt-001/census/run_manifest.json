@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "run_id": "885918d81d964c4a95b0f124cf55ebe7",
+  "status": "COMPLETE",
+  "selected_files": [
+    "iso2071_44k_2l4.instance.json"
+  ],
+  "sources": [
+    {
+      "file": "iso2071_44k_2l4.instance.json",
+      "relative_path": "iso2071_44k_2l4.instance.json",
+      "sha256": "7b31b88b24c058de8651e8d41635f92d1661d5ea982d4d2a264fda3b4e39ed86",
+      "size_bytes": 12638
+    }
+  ],
+  "python": {
+    "executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]"
+  },
+  "geometry_library": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "module_version": "0.1.0",
+    "version_discrepancy": "distribution metadata 0.2.0; module __version__ 0.1.0"
+  },
+  "tool": {
+    "repository_head": "4b02590756b386afbc8ff84147355406f8ca3214"
+  },
+  "record_count": 1,
+  "artifacts": {
+    "records.jsonl": "96ab7d2a862d08d8081e13cb1026041e016f8a9a6341b0690952b5be080b3574"
+  },
+  "error": null
+}

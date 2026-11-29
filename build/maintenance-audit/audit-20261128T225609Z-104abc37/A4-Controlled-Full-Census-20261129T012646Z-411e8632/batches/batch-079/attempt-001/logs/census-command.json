@@ -1,0 +1,30 @@
+{
+  "argv": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-079.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-079/attempt-001/census"
+  ],
+  "cwd": "/Users/amirpartovi/Desktop/Codes/cgshop2027",
+  "env": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "retry_reason": null,
+  "source_pre_hashes": {
+    "lta3140_54k_2x5.instance.json": {
+      "sha256": "0c8f4aefb1d83a55e9023cc781937387af461130c03eb56cb5c3f5f849095a3a",
+      "size_bytes": 9402
+    },
+    "map_apt_15k_1l4.instance.json": {
+      "sha256": "4679d5accd6a86f5a28ceb38f5de68837ee797f6e6bdb8acdd1c33e8097f906a",
+      "size_bytes": 4375
+    }
+  },
+  "started_at": "2026-11-29T01:37:34Z"
+}

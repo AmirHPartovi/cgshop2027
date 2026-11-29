@@ -1,0 +1,55 @@
+{
+  "attempt": 1,
+  "batch_id": "batch-012",
+  "census_run_id": "8fb469581e2541e5b54216f56daaff31",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-012.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-012/attempt-001/census"
+  ],
+  "elapsed_seconds": 1.912865915999646,
+  "exit_code": 0,
+  "failure": null,
+  "finished_at": "2026-11-29T01:36:01Z",
+  "names_file": "selections/batch-012.txt",
+  "names_file_sha256": "1e723d4e3ab9bde055521676020dc0ee82df27e347069e6520e6968c5f2fe4f3",
+  "peak_rss_bytes": 560234496,
+  "planned_names": [
+    "dca1389_1773k_3x12.instance.json"
+  ],
+  "reconciliation": {
+    "elapsed_seconds": 0.27583700000104727,
+    "exit_code": 0,
+    "peak_rss_bytes": 46514176,
+    "stderr_path": "batches/batch-012/attempt-001/logs/reconcile.stderr.log",
+    "stdout": "validated 1 records for run 8fb469581e2541e5b54216f56daaff31"
+  },
+  "record_count": 1,
+  "records_sha256": "8269c12c7493a4af61c7f655320dbfff6ec5bb469f28cb27f6fd962890bd7f46",
+  "resource_stopped": false,
+  "retry_reason": null,
+  "sampled_process_tree_peak_rss_bytes": 548306944,
+  "schema_version": 1,
+  "source_post_hashes": {
+    "dca1389_1773k_3x12.instance.json": {
+      "sha256": "4cf233bf66d44e4fbce375807633f111ddf861cc777327b6247b0b6ccc4bbc3d",
+      "size_bytes": 9847
+    }
+  },
+  "source_pre_hashes": {
+    "dca1389_1773k_3x12.instance.json": {
+      "sha256": "4cf233bf66d44e4fbce375807633f111ddf861cc777327b6247b0b6ccc4bbc3d",
+      "size_bytes": 9847
+    }
+  },
+  "started_at": "2026-11-29T01:35:59Z",
+  "status": "BATCH_COMPLETE",
+  "working_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027"
+}

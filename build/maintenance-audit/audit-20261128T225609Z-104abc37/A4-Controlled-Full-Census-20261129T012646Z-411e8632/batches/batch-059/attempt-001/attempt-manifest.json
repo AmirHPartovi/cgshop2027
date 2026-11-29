@@ -1,0 +1,73 @@
+{
+  "attempt": 1,
+  "batch_id": "batch-059",
+  "census_run_id": "56e28dbfca4f483d9bbb4827eafd5507",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-059.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-059/attempt-001/census"
+  ],
+  "elapsed_seconds": 0.5448513749997801,
+  "exit_code": 0,
+  "failure": null,
+  "finished_at": "2026-11-29T01:37:06Z",
+  "names_file": "selections/batch-059.txt",
+  "names_file_sha256": "c5dd71d379cb26a6ccb4bb9315c9715c08c48a840e315f2a9aa644f31799fbc8",
+  "peak_rss_bytes": 87441408,
+  "planned_names": [
+    "iso3713_104k_2p5.instance.json",
+    "iso3713_144k_3l3.instance.json",
+    "iso4319_112k_2l5.instance.json"
+  ],
+  "reconciliation": {
+    "elapsed_seconds": 0.27092808300039906,
+    "exit_code": 0,
+    "peak_rss_bytes": 46759936,
+    "stderr_path": "batches/batch-059/attempt-001/logs/reconcile.stderr.log",
+    "stdout": "validated 3 records for run 56e28dbfca4f483d9bbb4827eafd5507"
+  },
+  "record_count": 3,
+  "records_sha256": "3d5712fd3aefb67be194f41f942c265db5d9369f7c10b9decb1f0dc4b4d312a8",
+  "resource_stopped": false,
+  "retry_reason": null,
+  "sampled_process_tree_peak_rss_bytes": 76120064,
+  "schema_version": 1,
+  "source_post_hashes": {
+    "iso3713_104k_2p5.instance.json": {
+      "sha256": "e682e725ca25768288d8f470168ae11986b15d87fdab7d89b66cf43c24e23fc8",
+      "size_bytes": 22889
+    },
+    "iso3713_144k_3l3.instance.json": {
+      "sha256": "bd7c7e441aee8b028badf03fac14d559124a56ecf580d09525ba0e1ac6c88113",
+      "size_bytes": 8294
+    },
+    "iso4319_112k_2l5.instance.json": {
+      "sha256": "2d2256209e1a71b370004d27438ef4ed464fb8eb243f79b313b3bcf9b9296453",
+      "size_bytes": 39557
+    }
+  },
+  "source_pre_hashes": {
+    "iso3713_104k_2p5.instance.json": {
+      "sha256": "e682e725ca25768288d8f470168ae11986b15d87fdab7d89b66cf43c24e23fc8",
+      "size_bytes": 22889
+    },
+    "iso3713_144k_3l3.instance.json": {
+      "sha256": "bd7c7e441aee8b028badf03fac14d559124a56ecf580d09525ba0e1ac6c88113",
+      "size_bytes": 8294
+    },
+    "iso4319_112k_2l5.instance.json": {
+      "sha256": "2d2256209e1a71b370004d27438ef4ed464fb8eb243f79b313b3bcf9b9296453",
+      "size_bytes": 39557
+    }
+  },
+  "started_at": "2026-11-29T01:37:05Z",
+  "status": "BATCH_COMPLETE",
+  "working_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027"
+}

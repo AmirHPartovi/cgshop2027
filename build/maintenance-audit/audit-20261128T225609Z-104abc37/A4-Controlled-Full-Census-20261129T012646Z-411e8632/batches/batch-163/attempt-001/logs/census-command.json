@@ -1,0 +1,38 @@
+{
+  "argv": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-163.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-163/attempt-001/census"
+  ],
+  "cwd": "/Users/amirpartovi/Desktop/Codes/cgshop2027",
+  "env": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "retry_reason": "Attempt 001 for batch-081 completed its census CLI but was not accepted because the RSS sampler raced process exit and the durable attempt checkpoint was incomplete; preserve attempt 001 and rerun in a fresh attempt with corrected process-exit handling.",
+  "source_pre_hashes": {
+    "srpg5461_82k_1s11.instance.json": {
+      "sha256": "57a5458321236814f675b3c8a68db3447cb2dade56a75a3a6136ea1931dcb490",
+      "size_bytes": 67553
+    },
+    "srpg5461_89k_2l3.instance.json": {
+      "sha256": "1851eb1fc094d65f90d974268b424888ea272af2087b09f06f9d5ad115f1bf35",
+      "size_bytes": 37296
+    },
+    "srpg8529_26k_1d4.instance.json": {
+      "sha256": "5225c2a8c63fdd9d54a6ec9b55c92ce55f31d598123baa59a6435c4cfd2195df",
+      "size_bytes": 40344
+    },
+    "srpg8529_28k_2s2.instance.json": {
+      "sha256": "66cffb81f4237b18c4b108b214a0301305648637ea63105bd2b491505e2aa0e1",
+      "size_bytes": 11741
+    }
+  },
+  "started_at": "2026-11-29T01:40:55Z"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "run_id": "390de53b6660449bbac1aef961e7206b",
+  "status": "COMPLETE",
+  "selected_files": [
+    "map_fl4_20250813_1725_181k_2l6.instance.json",
+    "map_fl4_20250813_1725_79k_2p6.instance.json"
+  ],
+  "sources": [
+    {
+      "file": "map_fl4_20250813_1725_181k_2l6.instance.json",
+      "relative_path": "map_fl4_20250813_1725_181k_2l6.instance.json",
+      "sha256": "7c80ccf099ba1746d43dcc2a406dfee724504a73ed1ffb14842f3323f90861c0",
+      "size_bytes": 17131
+    },
+    {
+      "file": "map_fl4_20250813_1725_79k_2p6.instance.json",
+      "relative_path": "map_fl4_20250813_1725_79k_2p6.instance.json",
+      "sha256": "51a07fa7feebc8d1f9dd4f5484f6c410f6d084152e0cdfdbdaed4f5eca4c8304",
+      "size_bytes": 11916
+    }
+  ],
+  "python": {
+    "executable": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]"
+  },
+  "geometry_library": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "module_version": "0.1.0",
+    "version_discrepancy": "distribution metadata 0.2.0; module __version__ 0.1.0"
+  },
+  "tool": {
+    "repository_head": "4b02590756b386afbc8ff84147355406f8ca3214"
+  },
+  "record_count": 2,
+  "artifacts": {
+    "records.jsonl": "bdcd1096ec8544e34107dad370fc38d00e92cd2f6ee938e52ab75462081b9da0"
+  },
+  "error": null
+}

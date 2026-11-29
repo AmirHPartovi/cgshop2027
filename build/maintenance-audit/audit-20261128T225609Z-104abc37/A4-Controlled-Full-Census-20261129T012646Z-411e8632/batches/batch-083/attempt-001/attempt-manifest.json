@@ -1,0 +1,55 @@
+{
+  "attempt": 1,
+  "batch_id": "batch-083",
+  "census_run_id": "1952b9cd23b7416f8ec37689a13050a4",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-083.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-083/attempt-001/census"
+  ],
+  "elapsed_seconds": 1.0892087079992052,
+  "exit_code": 0,
+  "failure": null,
+  "finished_at": "2026-11-29T01:38:45Z",
+  "names_file": "selections/batch-083.txt",
+  "names_file_sha256": "7e884fa18ce8ddc08c035e8f49c9c59631ee9ba879fdd6097e49feeae19cf065",
+  "peak_rss_bytes": 312573952,
+  "planned_names": [
+    "map_fl4_v2_901k_3x8.instance.json"
+  ],
+  "reconciliation": {
+    "elapsed_seconds": 0.2739602500005276,
+    "exit_code": 0,
+    "peak_rss_bytes": 46317568,
+    "stderr_path": "batches/batch-083/attempt-001/logs/reconcile.stderr.log",
+    "stdout": "validated 1 records for run 1952b9cd23b7416f8ec37689a13050a4"
+  },
+  "record_count": 1,
+  "records_sha256": "2dbe545e6fb811151738924bf09d3f6e4619da7e37f1fde5613507ee000f612f",
+  "resource_stopped": false,
+  "retry_reason": "Attempt 001 for batch-081 completed its census CLI but was not accepted because the RSS sampler raced process exit and the durable attempt checkpoint was incomplete; preserve attempt 001 and rerun in a fresh attempt with corrected process-exit handling.",
+  "sampled_process_tree_peak_rss_bytes": 293683200,
+  "schema_version": 1,
+  "source_post_hashes": {
+    "map_fl4_v2_901k_3x8.instance.json": {
+      "sha256": "c312f1b3d6ae69ddae5494bb2e70b1e86f7e1fa916a2c6568cc08e0d5dad57ef",
+      "size_bytes": 18102
+    }
+  },
+  "source_pre_hashes": {
+    "map_fl4_v2_901k_3x8.instance.json": {
+      "sha256": "c312f1b3d6ae69ddae5494bb2e70b1e86f7e1fa916a2c6568cc08e0d5dad57ef",
+      "size_bytes": 18102
+    }
+  },
+  "started_at": "2026-11-29T01:38:44Z",
+  "status": "BATCH_COMPLETE",
+  "working_directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027"
+}

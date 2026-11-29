@@ -1,0 +1,34 @@
+{
+  "argv": [
+    ".venv/bin/python",
+    "-B",
+    "-m",
+    "tools.instance_census.census",
+    "--data-dir",
+    "data/instances",
+    "--names-file",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/selections/batch-009.txt",
+    "--output-dir",
+    "build/maintenance-audit/audit-20261128T225609Z-104abc37/A4-Controlled-Full-Census-20261129T012646Z-411e8632/batches/batch-009/attempt-001/census"
+  ],
+  "cwd": "/Users/amirpartovi/Desktop/Codes/cgshop2027",
+  "env": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "retry_reason": null,
+  "source_pre_hashes": {
+    "bva2144_231k_2d5.instance.json": {
+      "sha256": "8cf980f736af7e318b1d84764b2ac24f15d74aa734cbeb02285af632f36fcbe6",
+      "size_bytes": 6437
+    },
+    "bva2144_58k_1d5.instance.json": {
+      "sha256": "4fa25b5bdb9b96c96e129f565107d1334941240fd8fe9e5b8988d27f36327155",
+      "size_bytes": 6070
+    },
+    "d2103_195k_2x6.instance.json": {
+      "sha256": "1c46bf6dbfdfe1764058814f077b6cd1cd23ce7551fd7703d43f6fc4a00fbc75",
+      "size_bytes": 4377
+    }
+  },
+  "started_at": "2026-11-29T01:35:57Z"
+}
