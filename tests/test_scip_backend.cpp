@@ -72,6 +72,32 @@ int require(bool condition, const std::string& message)
 
 int main()
 {
+    if(auto failure = require(
+            cgshop::solvers::scip::sha256_hex("") ==
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "SHA-256 empty-input vector"))
+        return failure;
+    if(auto failure = require(
+            cgshop::solvers::scip::sha256_hex("abc") ==
+                "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            "SHA-256 short-input vector"))
+        return failure;
+    if(auto failure = require(
+            cgshop::solvers::scip::sha256_hex(std::string(55, 'a')) ==
+                "9f4390f8d30c2dd92ec9f095b65e2b9ae9b0a925a5258e241c9f1e910f734318",
+            "SHA-256 one-block padding boundary"))
+        return failure;
+    if(auto failure = require(
+            cgshop::solvers::scip::sha256_hex(std::string(56, 'a')) ==
+                "b35439a4ac6f0948b6d6f9e3c6af0f5f590ce20f1bde7090ef7970686ec6738a",
+            "SHA-256 two-block padding boundary"))
+        return failure;
+    if(auto failure = require(
+            cgshop::solvers::scip::sha256_hex(std::string(65, 'a')) ==
+                "635361c48bb9eab14198e76ea8ab7f1a41685d6ad62aa9146d301d4f17eb0ae0",
+            "SHA-256 multi-block input vector"))
+        return failure;
+
     bool invalid_p1b_rejected = false;
     try
     {
@@ -146,6 +172,10 @@ int main()
     if(auto failure = require(mip_audit.passed, "MIP audit"))
         return failure;
     auto mip_result = mip_backend.solve(mip);
+    if(auto failure = require(
+            mip_result.fingerprint == mip_audit.fingerprint,
+            "solve must reuse the audited model fingerprint"))
+        return failure;
     if(auto failure = require(mip_result.termination == ScipTermination::Optimal,
                                "MIP status; status=" + mip_result.status_name))
         return failure;
@@ -156,6 +186,21 @@ int main()
     if(auto failure = require(mip_result.primal_objective &&
                               nearly_equal(*mip_result.primal_objective, 8.0),
                               "MIP objective"))
+        return failure;
+
+    ScipSolveConfig build_only_config = config;
+    build_only_config.build_only_profile = true;
+    ScipBackend build_only_backend(build_only_config);
+    auto build_only_result = build_only_backend.solve(mip);
+    if(auto failure = require(
+            build_only_result.status_name == "build_only_profile_complete",
+            "build-only profile status"))
+        return failure;
+    if(auto failure = require(!build_only_result.optimization_started &&
+                              !build_only_result.solve_seconds &&
+                              !build_only_result.incumbent_exists &&
+                              build_only_result.raw_values.empty(),
+                              "build-only profile must stop before optimization"))
         return failure;
 
     LinearModel infeasible = make_mip_model();

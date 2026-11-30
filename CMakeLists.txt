@@ -104,6 +104,7 @@ if(CGSHOP_ENABLE_ROOTED_FLOW_SCIP)
     add_library(rooted_flow_scip
         src/solvers/scip/Json.cpp
         src/solvers/scip/LinearModel.cpp
+        src/solvers/scip/NativeMemoryTrace.cpp
         src/solvers/scip/RootedFlowBuilder.cpp
         src/solvers/scip/RootedFlowDecoder.cpp
         src/solvers/scip/OfficialSolutionSerializer.cpp

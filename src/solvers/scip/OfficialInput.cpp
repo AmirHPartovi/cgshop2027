@@ -2,6 +2,7 @@
 
 #include "Json.h"
 #include "LinearModel.h"
+#include "NativeMemoryTrace.h"
 #include "io/Json.h"
 
 #include <algorithm>
@@ -855,6 +856,8 @@ OfficialInput parse_official_input(const std::string& original_bytes,
         });
     }
     validate_native_graph_domain(input.p1b_instance, source_name);
+    NativeMemoryTrace::instance().record(
+        "after_native_official_input_parsing");
     return input;
 }
 

@@ -2,6 +2,7 @@
 """Controlled tests for bounded process execution and resource accounting."""
 
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -22,6 +23,40 @@ from runtime_config import load_runtime_config  # noqa: E402
 
 
 class BenchmarkResourceTests(unittest.TestCase):
+    def test_bounded_process_writes_incremental_member_rss_samples(self):
+        with tempfile.TemporaryDirectory() as directory:
+            sample_log = Path(directory) / "process-tree.jsonl"
+            environment = os.environ.copy()
+            environment["CGSHOP_TEST_MONITOR_ENV"] = "passed-through"
+            code, stdout, stderr, limit_error, metrics = run_bounded_process_with_metrics(
+                [
+                    sys.executable,
+                    "-c",
+                    "import os,time; print(os.environ['CGSHOP_TEST_MONITOR_ENV'], flush=True); time.sleep(0.25)",
+                ],
+                3,
+                1024,
+                process_sample_log_path=sample_log,
+                environment=environment,
+            )
+            self.assertEqual(code, 0, stderr)
+            self.assertIsNone(limit_error)
+            self.assertEqual(stdout.strip(), "passed-through")
+            self.assertGreater(metrics["process_tree_rss_sample_count"], 0)
+            records = [
+                json.loads(line)
+                for line in sample_log.read_text(encoding="utf-8").splitlines()
+            ]
+            self.assertTrue(records)
+            self.assertIn("aggregate_rss_kib", records[0])
+            self.assertIn("aggregate_cpu_seconds", records[0])
+            self.assertTrue(records[0]["processes"])
+            self.assertIn("pid", records[0]["processes"][0])
+            self.assertIn("ppid", records[0]["processes"][0])
+            self.assertIn("rss_kib", records[0]["processes"][0])
+            self.assertIn("cpu_seconds", records[0]["processes"][0])
+            self.assertIn("command", records[0]["processes"][0])
+
     def test_timeout_terminates_the_process_group_and_reports_resources(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

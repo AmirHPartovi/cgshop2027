@@ -1,0 +1,5 @@
+{
+  "classification": "BLOCKED",
+  "launched": false,
+  "reason": "frozen_repository_or_branch_and_native_solver_preflight_failed"
+}

@@ -1,4 +1,5 @@
 #include "LinearModel.h"
+#include "NativeMemoryTrace.h"
 
 #include <charconv>
 #include <array>
@@ -269,20 +270,14 @@ std::string sha256_impl(const std::string& input)
         0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19
     };
 
-    std::vector<unsigned char> bytes(input.begin(), input.end());
-    std::uint64_t bit_length = static_cast<std::uint64_t>(bytes.size()) * 8;
-    bytes.push_back(0x80);
-    while((bytes.size() % 64) != 56)
-        bytes.push_back(0);
-    for(int i = 7; i >= 0; --i)
-        bytes.push_back(static_cast<unsigned char>((bit_length >> (i * 8)) & 0xff));
-
-    for(std::size_t chunk = 0; chunk < bytes.size(); chunk += 64)
-    {
+    NativeMemoryTrace& memory_trace = NativeMemoryTrace::instance();
+    memory_trace.record("before_sha256_streaming_blocks", std::nullopt,
+                        std::nullopt, input.size());
+    const auto process_block = [&hash](const unsigned char* bytes) {
         std::array<std::uint32_t, 64> words{};
         for(int i = 0; i < 16; ++i)
         {
-            std::size_t offset = chunk + static_cast<std::size_t>(i) * 4;
+            const std::size_t offset = static_cast<std::size_t>(i) * 4;
             words[i] = (static_cast<std::uint32_t>(bytes[offset]) << 24)
                      | (static_cast<std::uint32_t>(bytes[offset + 1]) << 16)
                      | (static_cast<std::uint32_t>(bytes[offset + 2]) << 8)
@@ -332,7 +327,36 @@ std::string sha256_impl(const std::string& input)
         hash[5] += f;
         hash[6] += g;
         hash[7] += h;
+    };
+
+    const auto* input_bytes =
+        reinterpret_cast<const unsigned char*>(input.data());
+    std::size_t offset = 0;
+    while(input.size() - offset >= 64U)
+    {
+        process_block(input_bytes + offset);
+        offset += 64U;
     }
+
+    std::array<unsigned char, 64> final_block{};
+    const std::size_t remaining = input.size() - offset;
+    for(std::size_t index = 0; index < remaining; ++index)
+        final_block[index] = input_bytes[offset + index];
+    final_block[remaining] = 0x80;
+    if(remaining >= 56U)
+    {
+        process_block(final_block.data());
+        final_block.fill(0);
+    }
+
+    const std::uint64_t bit_length =
+        static_cast<std::uint64_t>(input.size()) * 8U;
+    for(std::size_t index = 0; index < 8U; ++index)
+        final_block[56U + index] = static_cast<unsigned char>(
+            (bit_length >> ((7U - index) * 8U)) & 0xffU);
+    process_block(final_block.data());
+    memory_trace.record("after_sha256_streaming_blocks", std::nullopt,
+                        std::nullopt, input.size());
 
     std::ostringstream output;
     output << std::hex << std::setfill('0');
@@ -437,7 +461,17 @@ std::string canonical_model_json(const LinearModel& model)
 
 std::string canonical_model_fingerprint(const LinearModel& model)
 {
-    return sha256_hex(canonical_model_json(model));
+    NativeMemoryTrace& trace = NativeMemoryTrace::instance();
+    trace.record("before_canonical_model_json");
+    const std::string canonical_json = canonical_model_json(model);
+    trace.record("after_canonical_model_json", std::nullopt, std::nullopt,
+                 canonical_json.size());
+    trace.record("before_canonical_model_fingerprint_hash", std::nullopt,
+                 std::nullopt, canonical_json.size());
+    const std::string fingerprint = sha256_hex(canonical_json);
+    trace.record("after_canonical_model_fingerprint_hash", std::nullopt,
+                 std::nullopt, canonical_json.size());
+    return fingerprint;
 }
 
 } // namespace cgshop::solvers::scip

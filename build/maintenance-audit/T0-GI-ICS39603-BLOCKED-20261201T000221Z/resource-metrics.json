@@ -1,0 +1,8 @@
+{
+  "physical_memory_bytes": 17179869184,
+  "physical_memory_gib": 16,
+  "macos_version": "27.2.1",
+  "cpu_architecture": "arm64",
+  "monitor_used": false,
+  "reason": "blocked before pipeline launch"
+}

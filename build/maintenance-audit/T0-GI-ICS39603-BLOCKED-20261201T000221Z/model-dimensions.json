@@ -1,0 +1,8 @@
+{
+  "classification": "not_run",
+  "reason": "preflight_blocked",
+  "formulation": "general_integer",
+  "specification": "A5-03-P1B-v1",
+  "solver": "SCIP 10.1.0",
+  "threads": 1
+}

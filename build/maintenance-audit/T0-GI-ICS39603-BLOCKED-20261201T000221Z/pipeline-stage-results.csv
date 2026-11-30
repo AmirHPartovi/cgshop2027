@@ -1,0 +1,7 @@
+stage,status,detail
+repository_preflight,BLOCKED,frozen repository path missing
+branch_preflight,BLOCKED,checkout is main rather than work/p2-r2-scaling
+input_identity,PASS,exact SHA-256 matches
+native_solver_preflight,BLOCKED,scip_p1b_solver executable not found
+resource_monitor_preflight,NOT_RUN,solver launch did not occur
+bounded_pipeline,NOT_RUN,stopped before launch

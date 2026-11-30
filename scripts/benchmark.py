@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import copy
 import csv
+from contextlib import nullcontext
 import hashlib
 import json
 import os
@@ -64,21 +65,23 @@ def process_tree_snapshot(root_pid: int) -> dict[str, Any]:
     if os.name != "posix":
         raise RuntimeError("process-tree monitoring requires POSIX ps")
     output = subprocess.check_output(
-        ["ps", "-axo", "pid=,ppid=,rss=,time="],
+        ["ps", "-axo", "pid=,ppid=,rss=,time=,comm="],
         text=True,
         stderr=subprocess.DEVNULL,
     )
     parent: dict[int, int] = {}
     rss: dict[int, int] = {}
     cpu: dict[int, float] = {}
+    command: dict[int, str] = {}
     for line in output.splitlines():
-        fields = line.split(None, 3)
-        if len(fields) != 4:
+        fields = line.split(None, 4)
+        if len(fields) != 5:
             continue
         pid, ppid, memory = map(int, fields[:3])
         parent[pid] = ppid
         rss[pid] = memory
         cpu[pid] = _parse_ps_time(fields[3])
+        command[pid] = fields[4]
     descendants = {root_pid}
     changed = True
     while changed:
@@ -87,10 +90,22 @@ def process_tree_snapshot(root_pid: int) -> dict[str, Any]:
             if ppid in descendants and pid not in descendants:
                 descendants.add(pid)
                 changed = True
+    members = [
+        {
+            "pid": pid,
+            "ppid": parent[pid],
+            "rss_kib": rss.get(pid, 0),
+            "cpu_seconds": cpu.get(pid, 0.0),
+            "command": command.get(pid, ""),
+        }
+        for pid in sorted(descendants)
+        if pid in parent
+    ]
     return {
         "rss_kib": sum(rss.get(pid, 0) for pid in descendants),
         "cpu_seconds": sum(cpu.get(pid, 0.0) for pid in descendants),
         "process_count": len(descendants),
+        "processes": members,
     }
 
 
@@ -274,17 +289,27 @@ def run_bounded_process(
 
 
 def run_bounded_process_with_metrics(
-    command: list[str], timeout: float, memory_limit_mib: int
+    command: list[str],
+    timeout: float,
+    memory_limit_mib: int,
+    process_sample_log_path: Path | None = None,
+    environment: dict[str, str] | None = None,
 ) -> tuple[int | None, str, str, str | None, dict[str, Any]]:
-    with tempfile.TemporaryFile(mode="w+t") as stdout_file, tempfile.TemporaryFile(
+    sample_log_context = (
+        process_sample_log_path.open("w", encoding="utf-8")
+        if process_sample_log_path is not None
+        else nullcontext()
+    )
+    with sample_log_context as sample_log, tempfile.TemporaryFile(
         mode="w+t"
-    ) as stderr_file:
+    ) as stdout_file, tempfile.TemporaryFile(mode="w+t") as stderr_file:
         process = subprocess.Popen(
             command,
             stdout=stdout_file,
             stderr=stderr_file,
             text=True,
             start_new_session=(os.name == "posix"),
+            env=environment,
         )
         limit_error = ""
         started = time.monotonic()
@@ -304,6 +329,29 @@ def run_bounded_process_with_metrics(
                 limit_error = f"memory probe failed; run stopped: {error}"
                 termination_reason = "resource_probe_error"
                 break
+            if sample_log is not None:
+                try:
+                    sample_log.write(
+                        json.dumps(
+                            {
+                                "timestamp_unix": time.time(),
+                                "elapsed_seconds": time.monotonic() - started,
+                                "aggregate_rss_kib": snapshot["rss_kib"],
+                                "aggregate_cpu_seconds": snapshot["cpu_seconds"],
+                                "process_count": snapshot["process_count"],
+                                "processes": snapshot["processes"],
+                            },
+                            separators=(",", ":"),
+                        )
+                        + "\n"
+                    )
+                    sample_log.flush()
+                except OSError as error:
+                    limit_error = (
+                        f"per-process memory log failed; run stopped: {error}"
+                    )
+                    termination_reason = "resource_probe_error"
+                    break
             memory_kib = int(snapshot["rss_kib"])
             if memory_kib > 0:
                 peak_rss_kib = max(peak_rss_kib or 0, memory_kib)
@@ -336,6 +384,8 @@ def run_bounded_process_with_metrics(
             "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
             "cpu_measurement": "sampled cumulative process-tree CPU from ps",
         }
+        if process_sample_log_path is not None:
+            metrics["process_sample_log_path"] = str(process_sample_log_path)
         if limit_error is None and process.returncode != 0:
             termination_reason = f"process_exit_{process.returncode}"
             metrics["termination_reason"] = termination_reason

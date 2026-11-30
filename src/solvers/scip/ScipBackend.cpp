@@ -1,4 +1,5 @@
 #include "ScipBackend.h"
+#include "NativeMemoryTrace.h"
 
 #include <scip/cons_linear.h>
 #include <scip/scip.h>
@@ -61,6 +62,28 @@ std::string scip_library_path()
     return "unresolved";
 }
 
+const char* scip_stage_name(SCIP_STAGE stage)
+{
+    switch(stage)
+    {
+        case SCIP_STAGE_INIT: return "SCIP_STAGE_INIT";
+        case SCIP_STAGE_PROBLEM: return "SCIP_STAGE_PROBLEM";
+        case SCIP_STAGE_TRANSFORMING: return "SCIP_STAGE_TRANSFORMING";
+        case SCIP_STAGE_TRANSFORMED: return "SCIP_STAGE_TRANSFORMED";
+        case SCIP_STAGE_INITPRESOLVE: return "SCIP_STAGE_INITPRESOLVE";
+        case SCIP_STAGE_PRESOLVING: return "SCIP_STAGE_PRESOLVING";
+        case SCIP_STAGE_EXITPRESOLVE: return "SCIP_STAGE_EXITPRESOLVE";
+        case SCIP_STAGE_PRESOLVED: return "SCIP_STAGE_PRESOLVED";
+        case SCIP_STAGE_INITSOLVE: return "SCIP_STAGE_INITSOLVE";
+        case SCIP_STAGE_SOLVING: return "SCIP_STAGE_SOLVING";
+        case SCIP_STAGE_SOLVED: return "SCIP_STAGE_SOLVED";
+        case SCIP_STAGE_EXITSOLVE: return "SCIP_STAGE_EXITSOLVE";
+        case SCIP_STAGE_FREETRANS: return "SCIP_STAGE_FREETRANS";
+        case SCIP_STAGE_FREE: return "SCIP_STAGE_FREE";
+    }
+    return "SCIP_STAGE_UNKNOWN";
+}
+
 } // namespace
 
 ScipBackend::ScipBackend(ScipSolveConfig config) : config_(config)
@@ -72,7 +95,10 @@ ScipBackend::ScipBackend(ScipSolveConfig config) : config_(config)
 ScipAuditResult ScipBackend::audit(const LinearModel& model) const
 {
     ScipAuditResult audit;
+    const auto fingerprint_start = std::chrono::steady_clock::now();
     audit.fingerprint = canonical_model_fingerprint(model);
+    audit.fingerprint_seconds = std::chrono::duration<double>(
+        std::chrono::steady_clock::now() - fingerprint_start).count();
 
     // Audit is a structural reference implementation and is kept independent
     // of the solve lifecycle. It validates the parsed IR before SCIP objects
@@ -104,11 +130,31 @@ ScipAuditResult ScipBackend::audit(const LinearModel& model) const
 
 ScipSolveResult ScipBackend::solve(const LinearModel& model)
 {
+    return execute(model, false);
+}
+
+ScipSolveResult ScipBackend::presolve_only(const LinearModel& model)
+{
+    return execute(model, true);
+}
+
+ScipSolveResult ScipBackend::execute(const LinearModel& model,
+                                     bool presolve_only)
+{
     ScipSolveResult result;
-    result.fingerprint = canonical_model_fingerprint(model);
+    result.presolve_only_profile = presolve_only;
+    NativeMemoryTrace& memory_trace = NativeMemoryTrace::instance();
+    memory_trace.set_model_dimensions(model);
     result.library_path = scip_library_path();
 
+    memory_trace.record("before_solve_initial_model_audit");
+    const auto initial_audit_start = std::chrono::steady_clock::now();
     ScipAuditResult initial_audit = audit(model);
+    result.initial_audit_seconds = std::chrono::duration<double>(
+        std::chrono::steady_clock::now() - initial_audit_start).count();
+    result.fingerprint = initial_audit.fingerprint;
+    result.fingerprint_seconds = initial_audit.fingerprint_seconds;
+    memory_trace.record("after_solve_initial_model_audit");
     if(!initial_audit.passed)
     {
         result.errors = initial_audit.diagnostics;
@@ -120,7 +166,13 @@ ScipSolveResult ScipBackend::solve(const LinearModel& model)
     try
     {
         const auto model_construction_start = std::chrono::steady_clock::now();
+        const auto environment_start = std::chrono::steady_clock::now();
+        memory_trace.record("before_scip_environment_and_plugins");
         ScipEnvironment environment;
+        result.environment_initialization_seconds =
+            std::chrono::duration<double>(
+                std::chrono::steady_clock::now() - environment_start).count();
+        memory_trace.record("after_scip_environment_and_plugins");
         SCIP* scip = environment.scip;
         SCIPsetMessagehdlrQuiet(scip, TRUE);
 
@@ -156,6 +208,7 @@ ScipSolveResult ScipBackend::solve(const LinearModel& model)
                              &result.primal_feasibility_tolerance),
             "get numerics/feastol");
 
+        const auto variable_construction_start = std::chrono::steady_clock::now();
         std::map<std::string, SCIP_VAR*> variables;
         for(const auto& item : model.variables)
         {
@@ -188,7 +241,15 @@ ScipSolveResult ScipBackend::solve(const LinearModel& model)
                 SCIPreleaseVar(scip, &scip_variable),
                 ("release variable " + variable.id).c_str());
         }
+        result.variable_construction_seconds =
+            std::chrono::duration<double>(
+                std::chrono::steady_clock::now() -
+                variable_construction_start).count();
+        result.scip_variable_count = SCIPgetNVars(scip);
+        memory_trace.record("after_all_scip_variables",
+                            result.scip_variable_count);
 
+        const auto constraint_construction_start = std::chrono::steady_clock::now();
         std::vector<SCIP_CONS*> constraints;
         constraints.reserve(model.constraints.size());
         for(const auto& item : model.constraints)
@@ -239,8 +300,20 @@ ScipSolveResult ScipBackend::solve(const LinearModel& model)
             ScipEnvironment::require(
                 SCIPaddOrigObjoffset(scip, exact_double(model.objective.constant)),
                 "SCIPaddOrigObjoffset");
+        result.constraint_construction_seconds =
+            std::chrono::duration<double>(
+                std::chrono::steady_clock::now() -
+                constraint_construction_start).count();
+        result.scip_constraint_count = SCIPgetNConss(scip);
+        memory_trace.record("after_all_scip_constraints",
+                            result.scip_variable_count,
+                            result.scip_constraint_count);
 
         // Audit the original problem before transformation/presolve.
+        memory_trace.record("before_scip_original_problem_audit",
+                            result.scip_variable_count,
+                            result.scip_constraint_count);
+        const auto original_audit_start = std::chrono::steady_clock::now();
         int actual_variable_count = SCIPgetNVars(scip);
         if(actual_variable_count != static_cast<int>(model.variables.size()))
             result.errors.emplace_back("SCIP variable count differs from LinearModel");
@@ -382,6 +455,12 @@ ScipSolveResult ScipBackend::solve(const LinearModel& model)
         if(!nearly_equal(SCIPgetOrigObjoffset(scip),
                          exact_double(model.objective.constant)))
             result.errors.emplace_back("SCIP objective constant mismatch");
+        result.original_problem_audit_seconds =
+            std::chrono::duration<double>(
+                std::chrono::steady_clock::now() - original_audit_start).count();
+        memory_trace.record("after_scip_original_problem_audit",
+                            result.scip_variable_count,
+                            result.scip_constraint_count);
 
         if(!result.errors.empty())
         {
@@ -396,9 +475,115 @@ ScipSolveResult ScipBackend::solve(const LinearModel& model)
         result.model_construction_seconds =
             std::chrono::duration<double>(
                 std::chrono::steady_clock::now() - model_construction_start).count();
+        if(config_.build_only_profile && !presolve_only)
+        {
+            for(SCIP_CONS* constraint : constraints)
+                ScipEnvironment::require(
+                    SCIPreleaseCons(scip, &constraint),
+                    "release constraint after build-only profile");
+            result.status_name = "build_only_profile_complete";
+            result.termination = ScipTermination::Unknown;
+            result.optimization_started = false;
+            return result;
+        }
+
+        if(presolve_only)
+        {
+            for(SCIP_CONS* constraint : constraints)
+                ScipEnvironment::require(
+                    SCIPreleaseCons(scip, &constraint),
+                    "release constraint before presolve-only profile");
+
+            const SCIP_STAGE stage_before = SCIPgetStage(scip);
+            result.presolve_stage_before = scip_stage_name(stage_before);
+            if(stage_before != SCIP_STAGE_PROBLEM)
+            {
+                result.status_name = "presolve stage precondition failed";
+                result.termination = ScipTermination::SolverError;
+                result.errors.emplace_back(
+                    "SCIPpresolve requires the original problem stage");
+                return result;
+            }
+
+            result.presolve_api_call_count = 1;
+            memory_trace.record("immediately_before_SCIPpresolve",
+                                result.scip_variable_count,
+                                result.scip_constraint_count);
+            const auto presolve_start = std::chrono::steady_clock::now();
+            const SCIP_RETCODE presolve_code = SCIPpresolve(scip);
+            const auto presolve_stop = std::chrono::steady_clock::now();
+            result.presolve_seconds = std::chrono::duration<double>(
+                presolve_stop - presolve_start).count();
+            result.presolve_return_code =
+                static_cast<int>(presolve_code);
+
+            const SCIP_STAGE stage_after = SCIPgetStage(scip);
+            result.presolve_stage_after = scip_stage_name(stage_after);
+            memory_trace.record(
+                std::string("immediately_after_SCIPpresolve_") +
+                    scip_stage_name(stage_after),
+                result.scip_variable_count,
+                result.scip_constraint_count);
+            if(stage_after == SCIP_STAGE_SOLVING)
+            {
+                result.presolve_boundary_violation = true;
+                result.status_name = "presolve boundary violation";
+                result.termination = ScipTermination::SolverError;
+                result.errors.emplace_back(
+                    "SCIP entered SCIP_STAGE_SOLVING during presolve-only profile");
+            }
+            if(stage_after >= SCIP_STAGE_INITPRESOLVE)
+            {
+                result.presolve_status_after =
+                    SCIPstatusName(SCIPgetStatus(scip));
+                result.post_presolve_variable_count = SCIPgetNVars(scip);
+                result.post_presolve_constraint_count = SCIPgetNConss(scip);
+                result.post_presolve_fixed_variable_count =
+                    SCIPgetNFixedVars(scip);
+            }
+            if(presolve_code != SCIP_OKAY)
+            {
+                result.errors.emplace_back(
+                    "SCIPpresolve returned code " +
+                    std::to_string(static_cast<int>(presolve_code)));
+                if(!result.presolve_boundary_violation)
+                {
+                    result.status_name = "SCIPpresolve error";
+                    result.termination = ScipTermination::SolverError;
+                }
+            }
+            else if(!result.presolve_boundary_violation)
+            {
+                result.status_name = "presolve_only_profile_complete";
+                result.termination = ScipTermination::Unknown;
+            }
+            result.optimization_started = false;
+            result.cleanup_return_code =
+                static_cast<int>(SCIPfree(&environment.scip));
+            memory_trace.record("after_scip_cleanup",
+                                result.scip_variable_count,
+                                result.scip_constraint_count);
+            if(*result.cleanup_return_code != SCIP_OKAY)
+            {
+                result.errors.emplace_back(
+                    "SCIPfree returned code " +
+                    std::to_string(*result.cleanup_return_code));
+                result.status_name = "SCIP cleanup error";
+                result.termination = ScipTermination::SolverError;
+            }
+            return result;
+        }
+
         const auto solve_start = std::chrono::steady_clock::now();
+        result.optimization_started = true;
+        memory_trace.record("immediately_before_SCIPsolve",
+                            result.scip_variable_count,
+                            result.scip_constraint_count);
         ScipEnvironment::require(SCIPsolve(scip), "SCIPsolve");
         const auto solve_stop = std::chrono::steady_clock::now();
+        memory_trace.record("immediately_after_SCIPsolve",
+                            result.scip_variable_count,
+                            result.scip_constraint_count);
         result.solve_seconds =
             std::chrono::duration<double>(solve_stop - solve_start).count();
         SCIP_STATUS status = SCIPgetStatus(scip);
@@ -465,6 +650,9 @@ ScipSolveResult ScipBackend::solve(const LinearModel& model)
             if(std::isfinite(recomputed_objective))
                 result.recomputed_objective = recomputed_objective;
         }
+        memory_trace.record("after_solution_extraction",
+                            result.scip_variable_count,
+                            result.scip_constraint_count);
         result.extraction_seconds =
             std::chrono::duration<double>(
                 std::chrono::steady_clock::now() - extraction_start).count();

@@ -27,7 +27,6 @@ sys.path.insert(0, str(ROOT))
 from tools.rooted_flow import (  # noqa: E402
     NormalizationPolicy,
     RootedFlowInstance,
-    UnitGraph,
     accepted_assignment_document,
     build_general_integer,
     normalize_assignment,
@@ -43,6 +42,7 @@ EXIT_STAGE = {
     "serialization": 14,
     "official_verifier": 15,
     "publication": 16,
+    "reference_model": 17,
 }
 
 
@@ -96,10 +96,11 @@ def require_output_file(path: Path, stage: str) -> None:
         raise PipelineError(stage, f"required output file was not created: {path}")
 
 
-def parse_json_object(text: str, stage: str, source: str) -> dict:
+def parse_json_object_file(path: Path, stage: str, source: str) -> dict:
     try:
-        value = json.loads(text)
-    except json.JSONDecodeError as error:
+        with path.open(encoding="utf-8") as source_file:
+            value = json.load(source_file)
+    except (OSError, json.JSONDecodeError) as error:
         raise PipelineError(
             stage,
             f"{source} did not contain valid JSON: {error}",
@@ -111,7 +112,7 @@ def parse_json_object(text: str, stage: str, source: str) -> dict:
 
 def build_python_instance_context(
     instance_path: Path,
-) -> tuple[object, RootedFlowInstance, UnitGraph]:
+) -> tuple[object, RootedFlowInstance]:
     raw = instance_path.read_bytes()
     try:
         official = read_instance(io.BytesIO(raw))
@@ -131,7 +132,7 @@ def build_python_instance_context(
         target_cells=targets,
         cutter_offsets=offsets,
     )
-    return official, instance, UnitGraph.from_instance(instance)
+    return official, instance
 
 
 def native_solver_default() -> Path:
@@ -296,8 +297,7 @@ def main(argv: Iterable[str] | None = None) -> int:
 
         start = time.monotonic_ns()
         try:
-            official, rooted_instance, graph = build_python_instance_context(instance_path)
-            model = build_general_integer(rooted_instance)
+            official, rooted_instance = build_python_instance_context(instance_path)
         except PipelineError:
             raise
         except Exception as error:
@@ -337,18 +337,37 @@ def main(argv: Iterable[str] | None = None) -> int:
         solve_stdout_path = run_dir / "native-solver.stdout.txt"
         solve_stdout_path.write_text(solve_result.stdout, encoding="utf-8")
         solve_stderr_path.write_text(solve_result.stderr, encoding="utf-8")
-        if solve_result.returncode != 0:
+        solve_exit_status = solve_result.returncode
+        solve_error = solve_result.stderr.strip()
+        solve_result.stdout = ""
+        solve_result.stderr = ""
+        if solve_exit_status != 0:
             append_stage(stage_rows, run_id, "native_solve", str(instance_path),
                          str(solve_json_path), "FAIL", start,
-                         solve_result.returncode, run_document["raw_input_digest"],
+                         solve_exit_status, run_document["raw_input_digest"],
                          "", "N/A", instance_identity,
-                         solve_result.stderr.strip() or "native solver failed")
-            raise PipelineError("solve", "native SCIP solver failed", solve_result.returncode)
-        solve = parse_json_object(solve_result.stdout, "solve", "native solver stdout")
-        solve_json_path.write_text(
-            json.dumps(solve, sort_keys=True, separators=(",", ":"), allow_nan=False) + "\n",
-            encoding="utf-8",
-        )
+                         solve_error or "native solver failed")
+            raise PipelineError("solve", "native SCIP solver failed", solve_exit_status)
+        del solve_error
+        try:
+            with solve_stdout_path.open(encoding="utf-8") as solve_stdout_file:
+                solve = json.load(solve_stdout_file)
+        except (OSError, json.JSONDecodeError) as error:
+            raise PipelineError(
+                "solve",
+                f"native solver stdout did not contain valid JSON: {error}",
+            ) from error
+        if not isinstance(solve, dict):
+            raise PipelineError("solve", "native solver stdout is not a JSON object")
+        with solve_json_path.open("w", encoding="utf-8") as solve_json_file:
+            json.dump(
+                solve,
+                solve_json_file,
+                sort_keys=True,
+                separators=(",", ":"),
+                allow_nan=False,
+            )
+            solve_json_file.write("\n")
         model_fingerprint = str(solve.get("model_fingerprint", "N/A"))
         run_document["model_fingerprint"] = model_fingerprint
         run_document["variable_count"] = solve.get("variable_count", "N/A")
@@ -362,7 +381,7 @@ def main(argv: Iterable[str] | None = None) -> int:
         run_document["scip_version"] = "10.1.0"
         run_document["scip_library_path"] = solve.get("library_path", "N/A")
         append_stage(stage_rows, run_id, "native_solve", str(instance_path),
-                     str(solve_json_path), "PASS", start, solve_result.returncode,
+                     str(solve_json_path), "PASS", start, solve_exit_status,
                      run_document["raw_input_digest"], sha256_file(solve_json_path),
                      model_fingerprint, instance_identity,
                      f"termination={solve.get('termination')}; status={solve.get('status')}")
@@ -375,14 +394,60 @@ def main(argv: Iterable[str] | None = None) -> int:
         if not isinstance(raw_values, dict):
             raise PipelineError("solve", "native SCIP result lacks a complete raw_values mapping")
 
+        solver_objective = solve.get("primal_objective")
+        solver_feasibility_tolerance = float(
+            solve["primal_feasibility_tolerance"]
+        )
+        del solve_result, solve
+
+        model_start = time.monotonic_ns()
+        try:
+            model = build_general_integer(rooted_instance)
+        except Exception as error:
+            append_stage(
+                stage_rows,
+                run_id,
+                "python_reference_model",
+                str(instance_path),
+                "in-memory-reference-model",
+                "FAIL",
+                model_start,
+                0,
+                run_document["raw_input_digest"],
+                "",
+                model_fingerprint,
+                instance_identity,
+                str(error),
+            )
+            raise PipelineError(
+                "reference_model",
+                f"Python General-Integer reference model construction failed: {error}",
+            ) from error
+        append_stage(
+            stage_rows,
+            run_id,
+            "python_reference_model",
+            str(instance_path),
+            "in-memory-reference-model",
+            "PASS",
+            model_start,
+            0,
+            run_document["raw_input_digest"],
+            "",
+            model_fingerprint,
+            instance_identity,
+            "reference model built after successful native solve",
+        )
+        del official, rooted_instance
+
         start = time.monotonic_ns()
         policy = NormalizationPolicy(
-            solver_feasibility_tolerance=float(solve["primal_feasibility_tolerance"]),
+            solver_feasibility_tolerance=solver_feasibility_tolerance,
         )
         normalized = normalize_assignment(
             model,
             raw_values,
-            solver_objective=solve.get("primal_objective"),
+            solver_objective=solver_objective,
             policy=policy,
         )
         normalization_path = run_dir / "normalization-result.json"
@@ -434,16 +499,25 @@ def main(argv: Iterable[str] | None = None) -> int:
         except Exception as error:
             raise PipelineError("handoff", f"accepted handoff creation failed: {error}") from error
         handoff_path = run_dir / "accepted-assignment.json"
-        handoff_path.write_text(
-            json.dumps(handoff, sort_keys=True, separators=(",", ":"), allow_nan=False) + "\n",
-            encoding="utf-8",
-        )
+        with handoff_path.open("w", encoding="utf-8") as handoff_file:
+            json.dump(
+                handoff,
+                handoff_file,
+                sort_keys=True,
+                separators=(",", ":"),
+                allow_nan=False,
+            )
+            handoff_file.write("\n")
         run_document["accepted_assignment_handoff_status"] = "PASS"
+        normalization_status = normalized.status
+        handoff_digest = sha256_file(handoff_path)
         append_stage(stage_rows, run_id, "accepted_handoff",
                      str(normalization_path), str(handoff_path),
                      "PASS", start, 0, sha256_file(normalization_path),
-                     sha256_file(handoff_path), model_fingerprint,
+                     handoff_digest, model_fingerprint,
                      instance_identity, "provenance-bearing handoff created")
+
+        del model, normalized, raw_values, handoff, policy
 
         staged_path = run_dir / "staged-native-solution.json"
         start = time.monotonic_ns()
@@ -465,27 +539,37 @@ def main(argv: Iterable[str] | None = None) -> int:
         decode_stderr_path = run_dir / "native-decoder.stderr.txt"
         decode_stdout_path.write_text(decode_result.stdout, encoding="utf-8")
         decode_stderr_path.write_text(decode_result.stderr, encoding="utf-8")
-        if decode_result.returncode != 0:
+        decode_exit_status = decode_result.returncode
+        decode_error = decode_result.stderr.strip()
+        decode_result.stdout = ""
+        decode_result.stderr = ""
+        if decode_exit_status != 0:
             append_stage(stage_rows, run_id, "native_decode_and_serialize",
                          str(handoff_path), str(staged_path), "FAIL",
-                         start, decode_result.returncode,
+                         start, decode_exit_status,
                          sha256_file(handoff_path), "", model_fingerprint,
                          instance_identity,
-                         decode_result.stderr.strip() or "native decoding/serialization failed")
+                         decode_error or "native decoding/serialization failed")
             raise PipelineError(
                 "decoding",
                 "native handoff validation, decoding, or serialization failed",
-                decode_result.returncode,
+                decode_exit_status,
             )
+        del decode_error
         require_output_file(staged_path, "serialization")
-        decoder = parse_json_object(decode_result.stdout, "decoding", "native decoder stdout")
+        decoder = parse_json_object_file(
+            decode_stdout_path,
+            "decoding",
+            "native decoder stdout",
+        )
         run_document["decoder_status"] = decoder.get("status", "N/A")
         run_document["serializer_status"] = "PASS"
         append_stage(stage_rows, run_id, "native_decode_and_serialize",
                      str(handoff_path), str(staged_path), "PASS",
-                     start, decode_result.returncode, sha256_file(handoff_path),
+                     start, decode_exit_status, sha256_file(handoff_path),
                      sha256_file(staged_path), model_fingerprint,
                      instance_identity, "native decoder and serializer completed")
+        del decoder, decode_result
 
         if args.verify:
             verifier_argv = [
@@ -527,6 +611,7 @@ def main(argv: Iterable[str] | None = None) -> int:
                          sha256_file(staged_path), sha256_file(verifier_log),
                          model_fingerprint, instance_identity,
                          "official verifier accepted staged solution")
+            del verifier
         else:
             run_document["official_verifier_status"] = "NOT_REQUESTED"
 
@@ -559,19 +644,25 @@ def main(argv: Iterable[str] | None = None) -> int:
         publish_stderr = run_dir / "native-final-publication.stderr.txt"
         publish_stdout.write_text(publish_result.stdout, encoding="utf-8")
         publish_stderr.write_text(publish_result.stderr, encoding="utf-8")
-        if publish_result.returncode != 0:
+        publish_exit_status = publish_result.returncode
+        publish_error = publish_result.stderr.strip()
+        publish_result.stdout = ""
+        publish_result.stderr = ""
+        if publish_exit_status != 0:
             append_stage(stage_rows, run_id, "final_publication",
                          str(staged_path), str(output_path),
-                         "FAIL", start, publish_result.returncode,
+                         "FAIL", start, publish_exit_status,
                          sha256_file(staged_path), "", model_fingerprint,
                          instance_identity,
-                         publish_result.stderr.strip() or "native no-overwrite publication failed")
+                         publish_error or "native no-overwrite publication failed")
             raise PipelineError(
                 "publication",
                 "native no-overwrite final publication failed",
-                publish_result.returncode,
+                publish_exit_status,
             )
         require_output_file(output_path, "publication")
+        del publish_result
+        del publish_error
         if sha256_file(output_path) != sha256_file(staged_path):
             append_stage(stage_rows, run_id, "final_publication",
                          str(staged_path), str(output_path),
@@ -587,7 +678,7 @@ def main(argv: Iterable[str] | None = None) -> int:
         run_document["final_publication_status"] = "PASS"
         append_stage(stage_rows, run_id, "final_publication",
                      str(staged_path), str(output_path),
-                     "PASS", start, publish_result.returncode,
+                     "PASS", start, publish_exit_status,
                      sha256_file(staged_path), sha256_file(output_path),
                      model_fingerprint, instance_identity,
                      "native no-overwrite publication preserved staged and final bytes")
@@ -623,6 +714,7 @@ def main(argv: Iterable[str] | None = None) -> int:
                          sha256_file(output_path), sha256_file(final_verifier_log),
                          model_fingerprint, instance_identity,
                          "official verifier accepted final solution")
+            del final_verifier
 
         run_document["final_status"] = "PASS"
         (run_dir / "pipeline_stage_results.csv").write_text(
@@ -653,7 +745,7 @@ def main(argv: Iterable[str] | None = None) -> int:
             "official_output": str(output_path),
             "model_fingerprint": model_fingerprint,
             "instance_identity": instance_identity,
-            "normalization_status": normalized.status,
+            "normalization_status": normalization_status,
             "official_verifier_status": run_document["official_verifier_status"],
             "final_solution_sha256": run_document["final_solution_digest"],
         }, sort_keys=True))
