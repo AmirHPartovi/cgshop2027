@@ -1,0 +1,3 @@
+Darwin Amirs-MacBook-Pro.local 27.2.0 Darwin Kernel Version 27.2.0: Thu Oct 15 00:02:46 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T6000 arm64
+cmake version 4.5.1
+Apple clang version 17.0.0 (clang-1700.6.3.2)

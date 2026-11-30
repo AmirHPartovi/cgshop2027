@@ -1,0 +1,11 @@
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.089s
+
+OK
+{"constraints": 10, "fixture": "tiny-one", "native_sha256": "6f48335babd07285fb5c855340ccfdb1ffa0b057661354da8bd8df35ce40361f", "nonzeros": 18, "python_sha256": "6f48335babd07285fb5c855340ccfdb1ffa0b057661354da8bd8df35ce40361f", "status": "PASS", "variables": 5}
+{"constraints": 47, "fixture": "tiny-line-three", "native_sha256": "c774dea88c27097de0005ba9fa92615616d3ca683f0ab92ad45ceb8ffef6d4d5", "nonzeros": 118, "python_sha256": "c774dea88c27097de0005ba9fa92615616d3ca683f0ab92ad45ceb8ffef6d4d5", "status": "PASS", "variables": 23}
+{"constraints": 75, "fixture": "tiny-square-two", "native_sha256": "51e6dcf6a9d59ce469cf0d98b59bd9c3ee0b7f7bbcf7ceb082bc406bf6fbacba", "nonzeros": 202, "python_sha256": "51e6dcf6a9d59ce469cf0d98b59bd9c3ee0b7f7bbcf7ceb082bc406bf6fbacba", "status": "PASS", "variables": 38}
+{"constraints": 190, "fixture": "tiny-square-cross-cutter", "native_sha256": "aa6fc0750f9e085c0c8ec261a3aaacc1bde0d86b4d5b14df6b55ed2b4697c315", "nonzeros": 557, "python_sha256": "aa6fc0750f9e085c0c8ec261a3aaacc1bde0d86b4d5b14df6b55ed2b4697c315", "status": "PASS", "variables": 101}
+{"constraints": 146, "fixture": "tiny-square-two-robots", "native_sha256": "8996a33b9ddbd7ee325f6a1005ded07bc4c16816940b56b86861085a387fc7f5", "nonzeros": 404, "python_sha256": "8996a33b9ddbd7ee325f6a1005ded07bc4c16816940b56b86861085a387fc7f5", "status": "PASS", "variables": 75}
+exit_code=0

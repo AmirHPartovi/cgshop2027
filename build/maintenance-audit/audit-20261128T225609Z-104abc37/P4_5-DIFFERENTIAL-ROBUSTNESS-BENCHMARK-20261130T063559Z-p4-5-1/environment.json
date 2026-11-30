@@ -1,0 +1,20 @@
+{
+  "build_type": "CMake default",
+  "cmake": "cmake version 4.5.1",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.3.2)",
+  "cpp_standard": "17",
+  "cpu_architecture": "arm64",
+  "cpu_model": "Apple M1 Pro",
+  "lp_iterations": "UNAVAILABLE",
+  "memory_bytes": 17179869184,
+  "os": "macOS 27.2.1",
+  "python": "3.13.0",
+  "scip_version": "10.1.0",
+  "sdk_identity": "P4.5 isolated native build",
+  "solver_parameter_snapshot": {
+    "node_limit": null,
+    "random_seed": 20261130,
+    "threads": 1,
+    "time_limit": null
+  }
+}

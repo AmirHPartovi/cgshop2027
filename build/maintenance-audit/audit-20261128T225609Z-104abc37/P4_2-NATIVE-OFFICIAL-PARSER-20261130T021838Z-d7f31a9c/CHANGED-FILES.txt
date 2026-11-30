@@ -1,0 +1,35 @@
+P4.2 implementation and test files touched:
+
+CMakeLists.txt
+tests/CMakeLists.txt
+tests/test_official_input_native.py
+tools/rooted_flow/builder.py
+tools/rooted_flow/graph.py
+tools/rooted_flow/ir.py
+src/solvers/scip/OfficialInput.h
+src/solvers/scip/OfficialInput.cpp
+src/solvers/scip/Json.h
+src/solvers/scip/Json.cpp
+src/solvers/scip/LinearModel.h
+src/solvers/scip/LinearModel.cpp
+src/solvers/scip/RootedFlowBuilder.h
+src/solvers/scip/RootedFlowBuilder.cpp
+src/solvers/scip/ScipBackend.cpp
+src/solvers/scip/scip_p1b_solver.cpp
+
+P4.2 evidence files:
+
+P4_2_NATIVE_INPUT_PARSER_REPORT.md
+CHANGED-FILES.txt
+commands_and_results.txt
+logs/environment.txt
+logs/focused-ctest-coercion-failure.txt
+logs/focused-ctest.txt
+logs/native-build.txt
+logs/ordinary-build.txt
+logs/p4-1-integrity.txt
+logs/pydantic-coercion-probe.txt
+logs/repository-state.txt
+logs/final-state.txt
+SHA256SUMS.txt
+SHA256SUMS.txt.sha256

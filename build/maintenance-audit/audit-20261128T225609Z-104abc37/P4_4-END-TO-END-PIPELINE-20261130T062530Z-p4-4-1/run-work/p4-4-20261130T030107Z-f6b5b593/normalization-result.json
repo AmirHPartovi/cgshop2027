@@ -1,0 +1,1 @@
+{"errors":[],"objective_value":4.0,"policy":{"bound_tolerance":1e-08,"integrality_tolerance":1e-06,"objective_tolerance":1e-07,"solver_feasibility_tolerance":1e-06},"status":"ACCEPTED"}

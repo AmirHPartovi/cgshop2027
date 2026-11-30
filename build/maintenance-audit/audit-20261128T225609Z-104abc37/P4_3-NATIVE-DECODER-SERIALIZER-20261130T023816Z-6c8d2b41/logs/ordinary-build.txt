@@ -1,0 +1,4 @@
+[ 94%] Built target cgshop_core
+[100%] Built target solver
+
+exit_status=0

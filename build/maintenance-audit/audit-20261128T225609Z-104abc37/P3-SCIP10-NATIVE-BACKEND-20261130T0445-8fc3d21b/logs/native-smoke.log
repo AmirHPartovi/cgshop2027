@@ -1,0 +1,7 @@
+$ /tmp/cgshop2027-scip10-build-20261130/bin/test_scip_backend
+LP optimum=8.0 status=optimal solution found
+MIP optimum=8.0 status=optimal solution found
+SCIP primal feasibility tolerance=1e-06
+SCIP fingerprint=7a5a68c07b5a8c65
+PASS
+exit_code=$?

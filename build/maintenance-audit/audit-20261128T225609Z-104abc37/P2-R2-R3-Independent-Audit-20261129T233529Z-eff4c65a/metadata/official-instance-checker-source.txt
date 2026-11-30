@@ -1,0 +1,254 @@
+
+### cgshop2027_pyutils.schemas.instance CGSHOP2027Instance
+signature (*, content_type: Literal['CGSHOP2027_Instance'] = 'CGSHOP2027_Instance', instance_uid: str, region_to_cover: cgshop2027_pyutils.schemas.instance.PolyominoWithHoles, cutter: cgshop2027_pyutils.schemas.instance.PointSequence, cutter_center: tuple[int, int], number_of_cutters: Annotated[int, Gt(gt=0)]) -> None
+class CGSHOP2027Instance(BaseModel):
+    """
+    This schema represents an instance for the CG:SHOP 2027 challenge.
+    It contains a region to cover, a cutter shape, the center of the cutter,
+    and the number of cutters.
+    """
+
+    content_type: Literal["CGSHOP2027_Instance"] = "CGSHOP2027_Instance"
+
+    instance_uid: str = Field(..., description="Unique identifier of the instance.")
+
+    region_to_cover: PolyominoWithHoles = Field(
+        ...,
+        description="The region that needs to be covered, represented as a polyomino with holes.",
+    )
+
+    cutter: PointSequence = Field(
+        ...,
+        description="The cutter shape that will be used to cover the region, "
+        "represented as a sequence of points.",
+    )
+
+    cutter_center: tuple[Coordinate, Coordinate] = Field(
+        ...,
+        description="The center of the cutter shape, represented as a tuple of (x, y) coordinates.",
+    )
+
+    number_of_cutters: PositiveInt = Field(
+        ...,
+        description="The number of cutter shapes for covering the region.",
+    )
+
+    @model_validator(mode="after")
+    def _check_cutter_orientation(self) -> Self:
+        """
+        Validates the orientation of the cutter shape.
+        """
+        if not self.cutter.is_ccw():
+            msg = "The cutter shape must be oriented counter-clockwise (CCW)."
+            raise ValueError(msg)
+        return self
+
+    @model_validator(mode="after")
+    def _check_cutter_center_within_cutter(self) -> Self:
+        """
+        Validates that the cutter center lies on or inside the cutter shape.
+
+        The cutter is treated as closed, so a center on an edge or a corner is
+        legal -- a 1x1 cutter has no interior lattice point at all.
+        """
+        cutter_polygon = Polygon(zip(self.cutter.x, self.cutter.y, strict=True))
+        if not cutter_polygon.covers(_ShapelyPoint(self.cutter_center)):
+            msg = "The cutter center must be within the cutter shape."
+            raise ValueError(msg)
+        return self
+
+
+### cgshop2027_pyutils.verify SolutionValidator
+signature (instance: cgshop2027_pyutils.schemas.instance.CGSHOP2027Instance) -> None
+class SolutionValidator:
+    """
+    Checks solutions against a fixed instance.
+
+    The instance-derived data -- the rasterized region and the cutter relative
+    to its center -- is computed once here, so verifying a batch of solutions
+    for the same instance pays for it only once.
+    """
+
+    def __init__(self, instance: CGSHOP2027Instance) -> None:
+        self.instance = instance
+        self.region = rasterize(instance.region_to_cover)
+        center_x, center_y = instance.cutter_center
+        self.cutter = rasterize_ring(instance.cutter).translated(-center_x, -center_y)
+
+    def check_for_errors(self, solution: CGSHOP2027Solution) -> list[str]:
+        """
+        Returns a list of error messages; an empty list means the solution is
+        feasible for this instance.
+        """
+        if solution.instance_uid != self.instance.instance_uid:
+            return [
+                f"The solution is for instance {solution.instance_uid!r}, "
+                f"but was checked against {self.instance.instance_uid!r}."
+            ]
+        errors = []
+        given = len(solution.tours)
+        if given != self.instance.number_of_cutters:
+            errors.append(
+                f"The solution has {given} tour{'' if given == 1 else 's'}, but "
+                f"the instance calls for exactly "
+                f"{self.instance.number_of_cutters}."
+            )
+        errors.extend(self._check_coverage(solution))
+        return errors
+
+    # -- coverage ----------------------------------------------------------
+
+    def swept_cells(self, solution: CGSHOP2027Solution) -> CellSet:
+        """
+        The cells the cutters sweep over, clipped to the region's surroundings.
+        """
+        return dilate(self.reachable_anchors(solution), self.cutter)
+
+    def uncovered_cells(self, solution: CGSHOP2027Solution) -> CellSet:
+        """
+        The cells of the region that no cutter ever sweeps over.
+
+        Each edge moves its cutter's anchor along a segment, so the swept cells
+        are the cutter dilated by those segments; `dilate_segments` computes
+        that over the region's box without listing the anchors one by one.
+
+        Neither the schema nor JSON limits the size of an integer, so a
+        coordinate may be too large for that 64-bit computation. Such inputs
+        take the slower route through `swept_cells` instead, which works with
+        Python integers throughout.
+        """
+        try:
+            swept = dilate_segments(
+                *self._edge_segments(solution), self.cutter, self.region.bounds
+            )
+        except OverflowError:
+            swept = self.swept_cells(solution)
+        return self.region.difference(swept)
+
+    def _edge_segments(
+        self, solution: CGSHOP2027Solution
+    ) -> tuple[np.ndarray, np.ndarray]:
+        """
+        The segments the anchors move along, as `(starts, ends)` arrays of shape
+        `(2, n)`: one per edge, the closing edge included, and one of length zero
+        for a tour of a single point. Raises `OverflowError` for a coordinate
+        that does not fit into 64 bits.
+        """
+        starts = [np.array([tour.x, tour.y], dtype=np.int64) for tour in solution.tours]
+        ends = [np.roll(points, -1, axis=1) for points in starts]
+        none = np.empty((2, 0), dtype=np.int64)
+        return np.hstack([none, *starts]), np.hstack([none, *ends])
+
+    def reachable_anchors(self, solution: CGSHOP2027Solution) -> CellSet:
+        """
+        Every anchor position visited by any cutter, clipped to the positions
+        from which the cutter can touch the region at all.
+
+        The clipped box is what bounds the swept area, so anything drawing
+        coverage has to agree with it cell for cell or the picture and the
+        verdict part ways.
+
+        Each edge contributes a single slice write, so this costs one operation
+        per edge rather than one per unit of travel.
+        """
+        region_x0, region_y0, region_x1, region_y1 = self.region.bounds
+        cutter_x0, cutter_y0, cutter_x1, cutter_y1 = self.cutter.bounds
+        origin = (region_x0 - cutter_x1, region_y0 - cutter_y1)
+        mask = np.zeros(
+            (
+                (region_y1 - cutter_y0) - origin[1] + 1,
+                (region_x1 - cutter_x0) - origin[0] + 1,
+            ),
+            dtype=bool,
+        )
+        for tour in solution.tours:
+            # A tour of a single point has no edges to walk, but its cutter
+            # still sweeps where it stands.
+            _mark_segment(mask, origin, tour.start, tour.start)
+            for edge_start, edge_end in tour.edges():
+                _mark_segment(mask, origin, edge_start, edge_end)
+        return CellSet(mask, origin)
+
+    def _check_coverage(self, solution: CGSHOP2027Solution) -> list[str]:
+        uncovered = self.uncovered_cells(solution)
+        missing = len(uncovered)
+        if not missing:
+            return []
+        row, col = divmod(int(np.argmax(uncovered.mask)), uncovered.width)
+        witness = (uncovered.origin[0] + col, uncovered.origin[1] + row)
+        return [
+            f"The region is not covered: {missing} cells are never swept, "
+            f"for example the cell at {witness}."
+        ]
+
+
+### cgshop2027_pyutils.verify check_for_errors
+signature (self, solution: cgshop2027_pyutils.schemas.solution.CGSHOP2027Solution) -> list[str]
+    def check_for_errors(self, solution: CGSHOP2027Solution) -> list[str]:
+        """
+        Returns a list of error messages; an empty list means the solution is
+        feasible for this instance.
+        """
+        if solution.instance_uid != self.instance.instance_uid:
+            return [
+                f"The solution is for instance {solution.instance_uid!r}, "
+                f"but was checked against {self.instance.instance_uid!r}."
+            ]
+        errors = []
+        given = len(solution.tours)
+        if given != self.instance.number_of_cutters:
+            errors.append(
+                f"The solution has {given} tour{'' if given == 1 else 's'}, but "
+                f"the instance calls for exactly "
+                f"{self.instance.number_of_cutters}."
+            )
+        errors.extend(self._check_coverage(solution))
+        return errors
+
+
+### cgshop2027_pyutils.verify __init__
+signature (self, instance: cgshop2027_pyutils.schemas.instance.CGSHOP2027Instance) -> None
+    def __init__(self, instance: CGSHOP2027Instance) -> None:
+        self.instance = instance
+        self.region = rasterize(instance.region_to_cover)
+        center_x, center_y = instance.cutter_center
+        self.cutter = rasterize_ring(instance.cutter).translated(-center_x, -center_y)
+
+
+### cgshop2027_pyutils.grid rasterize
+signature (polyomino: cgshop2027_pyutils.schemas.instance.PolyominoWithHoles) -> cgshop2027_pyutils.grid.CellSet
+def rasterize(polyomino: PolyominoWithHoles) -> CellSet:
+    """
+    The unit cells of a polyomino, holes excluded.
+    """
+    return _rasterize([polyomino.outer_boundary, *polyomino.inner_boundaries])
+
+
+### cgshop2027_pyutils.grid rasterize_ring
+signature (ring: cgshop2027_pyutils.schemas.instance.PointSequence) -> cgshop2027_pyutils.grid.CellSet
+def rasterize_ring(ring: PointSequence) -> CellSet:
+    """
+    The unit cells enclosed by a single closed boundary.
+    """
+    return _rasterize([ring])
+
+
+### cgshop2027_pyutils.io open_file
+signature (func: collections.abc.Callable[..., ~R]) -> collections.abc.Callable[..., ~R]
+def open_file(func: Callable[..., R]) -> Callable[..., R]:
+    """
+    Decorator to open a file before calling the function and close it afterwards,
+    if passed as string or pathlib.Path.
+    """
+
+    @functools.wraps(func)
+    def wrapper(file: FileLike, *args: Any, **kwargs: Any) -> R:
+        if isinstance(file, str):
+            file = Path(file)
+        if isinstance(file, Path):
+            with file.open() as f:
+                return func(f, *args, **kwargs)
+        return func(file, *args, **kwargs)
+
+    return wrapper
+

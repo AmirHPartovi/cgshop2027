@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import math
+from collections import deque
 from dataclasses import dataclass
+from numbers import Real
 from typing import Mapping
 
 from .graph import MovementArc, RootedFlowInstance, UnitGraph
@@ -43,14 +46,54 @@ def _integer(value: object, identifier: str, lower: int, upper: int) -> int:
     return value
 
 
+def _continuous(
+    value: object,
+    identifier: str,
+    lower: int,
+    upper: int,
+) -> int | float:
+    if isinstance(value, bool) or not isinstance(value, Real):
+        raise AssignmentError(f"{identifier} must be a finite real value")
+    try:
+        numeric = float(value)
+    except (OverflowError, TypeError, ValueError):
+        raise AssignmentError(f"{identifier} must be a finite real value") from None
+    if not math.isfinite(numeric):
+        raise AssignmentError(f"{identifier} must be a finite real value")
+    if numeric < lower or numeric > upper:
+        raise AssignmentError(
+            f"{identifier}={numeric!r} is outside [{lower},{upper}]"
+        )
+    return value if type(value) is int else numeric
+
+
+def _linear_value(
+    coefficients: Mapping[str, int],
+    assignment: Mapping[str, int | float],
+) -> int | float:
+    terms = [
+        coefficient * assignment[variable_id]
+        for variable_id, coefficient in sorted(coefficients.items())
+    ]
+    if all(type(term) is int for term in terms):
+        return sum(terms)
+    try:
+        return math.fsum(float(term) for term in terms)
+    except (OverflowError, ValueError):
+        return math.inf
+
+
 def _hierholzer(root: tuple[int, int], adjacency: dict[tuple[int, int], list[tuple[int, int]]]) -> list[tuple[int, int]]:
-    remaining = {vertex: sorted(edges, key=lambda p: (p[1], p[0])) for vertex, edges in adjacency.items()}
+    remaining = {
+        vertex: deque(sorted(edges, key=lambda p: (p[1], p[0])))
+        for vertex, edges in adjacency.items()
+    }
     stack = [root]
     circuit: list[tuple[int, int]] = []
     while stack:
         vertex = stack[-1]
         if remaining.get(vertex):
-            head = remaining[vertex].pop(0)
+            head = remaining[vertex].popleft()
             stack.append(head)
         else:
             circuit.append(stack.pop())
@@ -64,7 +107,22 @@ def decode_assignment(
     model: LinearModel,
     assignment: Mapping[str, int | float],
     instance: RootedFlowInstance,
+    *,
+    feasibility_tolerance: float = 0.0,
+    objective_tolerance: float = 0.0,
 ) -> DecodedResult:
+    for name, tolerance in (
+        ("feasibility_tolerance", feasibility_tolerance),
+        ("objective_tolerance", objective_tolerance),
+    ):
+        if isinstance(tolerance, bool) or not isinstance(tolerance, Real):
+            raise ValueError(f"{name} must be a finite nonnegative number")
+        try:
+            numeric_tolerance = float(tolerance)
+        except (OverflowError, TypeError, ValueError):
+            raise ValueError(f"{name} must be a finite nonnegative number") from None
+        if not math.isfinite(numeric_tolerance) or numeric_tolerance < 0:
+            raise ValueError(f"{name} must be a finite nonnegative number")
     graph = UnitGraph.from_instance(instance)
     k = instance.robots
     N = graph.vertex_count
@@ -89,22 +147,27 @@ def decode_assignment(
                 raise AssignmentError(f"general-integer variable {variable_id} lacks an upper bound")
             _integer(value, variable_id, variable.lower_bound, upper)
         else:
-            if type(value) is not int:
-                raise AssignmentError(f"continuous variable {variable_id} must be supplied as an exact integer")
             upper = variable.upper_bound
             if upper is None:
                 raise AssignmentError(f"continuous variable {variable_id} lacks an upper bound")
-            _integer(value, variable_id, variable.lower_bound, upper)
+            _continuous(value, variable_id, variable.lower_bound, upper)
 
     # Independently validate the explicit assignment against every frozen IR row.
     for constraint_id, constraint in sorted(model.constraints.items()):
-        left = sum(coefficient * assignment[variable_id] for variable_id, coefficient in constraint.coefficients.items())
-        if constraint.sense == "=" and left != constraint.rhs:
-            raise AssignmentError(f"constraint {constraint_id} equality fails: left={left}, rhs={constraint.rhs}")
-        if constraint.sense == "<=" and left > constraint.rhs:
-            raise AssignmentError(f"constraint {constraint_id} inequality fails: left={left}, rhs={constraint.rhs}")
-        if constraint.sense == ">=" and left < constraint.rhs:
-            raise AssignmentError(f"constraint {constraint_id} inequality fails: left={left}, rhs={constraint.rhs}")
+        left = _linear_value(constraint.coefficients, assignment)
+        if not math.isfinite(float(left)):
+            raise AssignmentError(f"constraint {constraint_id} has a non-finite row value")
+        if constraint.sense == "=":
+            violation = abs(left - constraint.rhs)
+        elif constraint.sense == "<=":
+            violation = max(0, left - constraint.rhs)
+        else:
+            violation = max(0, constraint.rhs - left)
+        if violation > feasibility_tolerance:
+            raise AssignmentError(
+                f"constraint {constraint_id} violation {violation!r} exceeds "
+                f"feasibility tolerance {feasibility_tolerance!r}"
+            )
 
     for i in range(k):
         roots = [v for v in graph.vertices if _binary(assignment[_vid_r(i, v)], _vid_r(i, v)) == 1]
@@ -191,11 +254,21 @@ def decode_assignment(
 
     objective = max((tour.length for tour in tours), default=0)
     if _vid_L() in assignment:
-        L = assignment[_vid_L()]
-        if type(L) is not int:
-            raise AssignmentError("L must be an exact integer")
-        if L != objective:
-            raise AssignmentError(f"L={L} does not equal decoded objective {objective}")
+        L_variable = model.variables[_vid_L()]
+        upper = L_variable.upper_bound
+        if upper is None:
+            raise AssignmentError("L lacks an upper bound")
+        L = _continuous(
+            assignment[_vid_L()],
+            _vid_L(),
+            L_variable.lower_bound,
+            upper,
+        )
+        if abs(float(L) - objective) > objective_tolerance:
+            raise AssignmentError(
+                f"L={L} differs from decoded objective {objective} by more than "
+                f"{objective_tolerance!r}"
+            )
     return DecodedResult(
         instance_identity=model.instance_identity,
         source_sha256=model.source_sha256,

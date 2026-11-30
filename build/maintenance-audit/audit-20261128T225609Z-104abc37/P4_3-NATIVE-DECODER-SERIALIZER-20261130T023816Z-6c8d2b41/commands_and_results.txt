@@ -1,0 +1,76 @@
+P4.3 command and result record
+==============================
+
+Workspace:
+  /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling
+Branch:
+  work/p2-r2-scaling
+HEAD:
+  5385d94e285148b9dd28543946703342f5c55fda
+P4.1 audit manifest:
+  a8e2c95de5acdaf86be8f92012586340103a47a803b7f2696713763c47c765b8
+  Verified all listed P4.1 artifact digests.
+P4.2 parser manifest:
+  2c68e7e9273a08faa43205e92a0f0cad5e658c05f9ef87f11e04999e6017cffe
+  Verified all listed P4.2 artifact digests and SHA256SUMS.txt.sha256.
+
+Native build:
+  cmake --build /tmp/cgshop2027-p4-3-native-decoder-build-20261201-worktree --target scip_p1b_solver test_rooted_flow_serializer -j2
+  Exit status: 0
+  Final output: logs/native-build-final.txt (only macOS 26.2/27.0 dylib
+  target warnings).
+
+Focused registered tests:
+  ctest --test-dir /tmp/cgshop2027-p4-3-native-decoder-build-20261201-worktree \
+    -R '^(geometry|execution_control|rooted_flow|rooted_flow_official_verifier|official_pyutils_compat|rooted_flow_native_serializer|rooted_flow_native_p1b_parity|rooted_flow_native_official_input|rooted_flow_native_decode)$' \
+    --output-on-failure
+  Exit status: 0
+  Result: 9/9 passed; logs/focused-ctest-final.txt.
+
+Unfiltered CTest diagnostic:
+  ctest --test-dir /tmp/cgshop2027-p4-3-native-decoder-build-20261201-worktree --output-on-failure
+  Exit status: 8.
+  Result: 18 tests passed; nine unrelated tests were Not Run because their
+  executables were not built in this focused build directory:
+  algorithms, io, decomposition, benchmark_cli, visualization,
+  decomposition_official, auto_solve_cli, runtime_config_cli,
+  scip_backend_smoke. No failure was observed in a test that executed.
+
+Optional direct pytest probe:
+  /private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python -m pytest -q tests/test_native_decode.py
+  Exit status: 1 because pytest is not installed in that environment.
+  The registered unittest-based rooted_flow_native_decode test passed in the
+  focused CTest selection.
+
+Tiny-square differential handoff:
+  Python normalization status: ACCEPTED.
+  Native command:
+    /tmp/cgshop2027-p4-3-native-decoder-build-20261201-worktree/bin/scip_p1b_solver \
+      --official-input /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/tests/fixtures/instances/tiny-square.instance.json \
+      --accepted-assignment /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_3-NATIVE-DECODER-SERIALIZER-20261130T023816Z-6c8d2b41/accepted-assignment.json \
+      --output /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_3-NATIVE-DECODER-SERIALIZER-20261130T023816Z-6c8d2b41/native-solution.json
+  Native finalizer exit status: 0 (logs/native-finalizer-exit-status.txt).
+  Native diagnostic: logs/native-diagnostic.json.
+  Python/native parsed official JSON comparison: PASS.
+
+Official verifier:
+  /private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python \
+    /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/scripts/validate.py \
+    /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/tests/fixtures/instances/tiny-square.instance.json \
+    /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_3-NATIVE-DECODER-SERIALIZER-20261130T023816Z-6c8d2b41/native-solution.json
+  Exit status: 0 (logs/official-verifier-exit-status.txt).
+  Python reference solution command:
+    /private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python \
+      /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/scripts/validate.py \
+      /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/tests/fixtures/instances/tiny-square.instance.json \
+      /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_3-NATIVE-DECODER-SERIALIZER-20261130T023816Z-6c8d2b41/python-solution.json
+  Exit status: 0 (logs/official-verifier-python-exit-status.txt).
+
+Repository checks:
+  git diff --check
+  Exit status: 0.
+  No commit or push was created.
+
+Scope restrictions:
+  No SCIP solve, KONT, Gurobi, official Tier 0/1/2 model, full census,
+  default-path change, or solver-setting change was run or made.

@@ -1,0 +1,25 @@
+Test project /tmp/cgshop2027-p4-3-native-decoder-build-20261201-worktree
+    Start  1: geometry
+1/9 Test  #1: geometry ............................   Passed    0.00 sec
+    Start  4: execution_control
+2/9 Test  #4: execution_control ...................   Passed    0.02 sec
+    Start  6: rooted_flow
+3/9 Test  #6: rooted_flow .........................   Passed    0.24 sec
+    Start  7: rooted_flow_official_verifier
+4/9 Test  #7: rooted_flow_official_verifier .......   Passed    0.25 sec
+    Start 18: official_pyutils_compat
+5/9 Test #18: official_pyutils_compat .............   Passed    0.78 sec
+    Start 24: rooted_flow_native_serializer
+6/9 Test #24: rooted_flow_native_serializer .......   Passed    0.89 sec
+    Start 25: rooted_flow_native_p1b_parity
+7/9 Test #25: rooted_flow_native_p1b_parity .......   Passed    0.49 sec
+    Start 26: rooted_flow_native_official_input
+8/9 Test #26: rooted_flow_native_official_input ...   Passed    1.33 sec
+    Start 27: rooted_flow_native_decode
+9/9 Test #27: rooted_flow_native_decode ...........   Passed    1.08 sec
+
+100% tests passed out of 9
+
+Total Test time (real) =   5.10 sec
+
+exit_status=0

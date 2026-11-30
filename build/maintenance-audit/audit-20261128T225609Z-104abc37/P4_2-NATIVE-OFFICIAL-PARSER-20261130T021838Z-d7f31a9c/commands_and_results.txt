@@ -1,0 +1,53 @@
+P4.2 bounded verification record
+Date: 2026-11-30
+Repository: /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling
+Branch: work/p2-r2-scaling
+HEAD: 5385d94e285148b9dd28543946703342f5c55fda
+
+1. Native parser/P1B executable build
+Command:
+  cmake --build /tmp/cgshop2027-p4-2-native-parser-build-20261130 --target scip_p1b_solver --parallel 2
+Result: exit 0; rooted_flow_scip and scip_p1b_solver built.
+Full output: logs/native-build.txt
+
+2. Focused safe CTest regressions
+Command:
+  ctest --test-dir /tmp/cgshop2027-p4-2-native-parser-build-20261130 --output-on-failure -R '^(geometry|execution_control|official_pyutils_compat|rooted_flow|rooted_flow_official_verifier|rooted_flow_native_p1b_parity|rooted_flow_native_official_input)$'
+Result: 7/7 passed, exit 0.
+Targets: geometry, execution_control, official_pyutils_compat, rooted_flow,
+rooted_flow_official_verifier, rooted_flow_native_p1b_parity, and
+rooted_flow_native_official_input.
+Full output: logs/focused-ctest.txt
+
+The first rerun after adding the Pydantic integer-string edge case exposed
+an indentation error in the test itself (exit 8); that test syntax was fixed
+and the complete seven-target CTest command then passed. The failed output is
+preserved in logs/focused-ctest-coercion-failure.txt.
+
+3. Ordinary non-SCIP build
+Command:
+  cmake --build /tmp/cgshop2027-p4-2-ordinary-build-20261130 --parallel 2
+Result: exit 0; ordinary application and test targets built.
+Full output: logs/ordinary-build.txt
+
+4. P4.1 evidence integrity
+Command:
+  cd /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_1-OFFICIAL-IO-AUDIT-20261130T015558Z-b4c8721d
+  shasum -a 256 -c SHA256SUMS.txt
+Result: all seven manifested audit artifacts reported OK; exit 0.
+Full output: logs/p4-1-integrity.txt
+
+5. Pinned Pydantic integer-string compatibility probe
+Command used the existing test interpreter:
+  /private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python
+The probe passed official JSON bytes to cgshop2027_pyutils.io.read_instance.
+Result: "1_0", "1_0.0", and "1.0" are accepted; "1.0_0", "1e0", and
+"1." are rejected. Native tests cover matching accepted and rejected cases.
+Full output: logs/pydantic-coercion-probe.txt
+
+Safety exclusions:
+- Did not run scip_backend_smoke or any SCIP solve.
+- Did not run KONT, Gurobi, another solver, official Tier 0/1/2 models,
+  census, full benchmark, or performance experiment.
+- The native parity and parser tests use --export-only and structural audit
+  paths; they do not call the optimizer.

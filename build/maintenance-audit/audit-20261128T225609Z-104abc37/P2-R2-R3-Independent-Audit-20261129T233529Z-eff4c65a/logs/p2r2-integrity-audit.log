@@ -1,0 +1,12 @@
+Independent verification of historical P2-R2 evidence (read-only).
+PASS tools/rooted_flow/graph.py e689ece6d6530aacf7f699e842714d53a4b6e3b1eace113dce76be790129f93c [current file]
+PASS tools/rooted_flow/decoder.py 0478c95816b30715f2a9e619cc15fcfeb03c1be9839ba6e42228adb8536612a4 [current file]
+PASS tests/test_rooted_flow.py b3646559405c3a20a9fea41f003d4e97a265171de92c4fab9f4c09d0dd614b97 [current file]
+PASS tests/CMakeLists.txt b267d792be66000bff4164212df394949a19fd0c784591825d8f0fdcd7f5e99e [P2 CMake content reconstructed by removing only the separately reviewed P2-R3 CTest block]
+PASS build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P2-R2-Graph-Scaling-20261129T231500Z-5842bb38/analysis/measure_synthetic.py b4d823dbdf5fd96d7eb42b72761bc80540ef76da55bee04edf244c3d099e8470 [current file]
+PASS build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P2-R2-Graph-Scaling-20261129T231500Z-5842bb38/results/synthetic-matrix.jsonl 0e118cbfdcf75dd4990414cf91653e9aa7f3a7232e53d14393aca83297e69994 [current file]
+PASS build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P2-R2-Graph-Scaling-20261129T231500Z-5842bb38/P2-R2-MEASUREMENT-ENVIRONMENT.json 18991dc14629571c1e57d7fcb7223059c57fb22a16f536203f22c2db6ddbaeea [current file]
+PASS build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P2-R2-Graph-Scaling-20261129T231500Z-5842bb38/P2-R2-REPORT.md 1129f6c949a19b22b238e414cbf84c44cb88f2ae9eb63dda739ccd69b953d174 [current file]
+PASS manifest_sha256 e742d98ec2c446e269bfd9054e0452ea78b1e10e1ba6b20aa1bc28be6072ea35
+PASS evidence_directory_entries 6 expected, no extras
+PASS synthetic_records=21 successful=21 peak_rss_bytes=1343799296

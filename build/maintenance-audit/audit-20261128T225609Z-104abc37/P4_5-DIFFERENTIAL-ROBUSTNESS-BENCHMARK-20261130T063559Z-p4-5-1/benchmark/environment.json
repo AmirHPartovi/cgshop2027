@@ -1,0 +1,20 @@
+{
+  "build_type": "UNAVAILABLE",
+  "cmake": "UNAVAILABLE",
+  "compiler": "AppleClang (CMake build)",
+  "cpp_standard": "17",
+  "cpu_architecture": "arm64",
+  "cpu_model": "UNAVAILABLE",
+  "lp_iterations": "UNAVAILABLE",
+  "memory_bytes": "UNAVAILABLE",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.0",
+  "scip_version": "10.1.0",
+  "sdk_identity": "P4.5 isolated native build",
+  "solver_parameter_snapshot": {
+    "node_limit": null,
+    "random_seed": 20261130,
+    "threads": 1,
+    "time_limit": null
+  }
+}

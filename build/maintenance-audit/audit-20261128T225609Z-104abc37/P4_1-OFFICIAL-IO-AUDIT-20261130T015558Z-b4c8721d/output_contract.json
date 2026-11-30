@@ -1,0 +1,84 @@
+{
+  "contract": "CGSHOP2027 official solution output",
+  "authority": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "upstream_commit": "80ce533adc3a09cd90e3bf74666f26a85a8bc367",
+    "schema_source": "build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P1A-Official-Semantics-20261129T062700Z-a34492dd/official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/schemas/solution.py",
+    "reader_api": "cgshop2027_pyutils.io.read_solution(file)",
+    "official_feasibility_api": "cgshop2027_pyutils.verify.check_for_errors(instance, solution)"
+  },
+  "top_level": {
+    "type": "object",
+    "fields": [
+      {
+        "name": "content_type",
+        "type": "string",
+        "required": false,
+        "default": "CGSHOP2027_Solution",
+        "allowed_value": "CGSHOP2027_Solution"
+      },
+      {
+        "name": "instance_uid",
+        "type": "string",
+        "required": true,
+        "semantics": "Must equal the instance UID; checker rejects mismatch."
+      },
+      {
+        "name": "tours",
+        "type": "array<CutterTour>",
+        "required": true,
+        "semantics": "Exactly one tour per cutter, ordered by array position; tour objects have no robot-ID field."
+      },
+      {
+        "name": "meta",
+        "type": "object<any>",
+        "required": false,
+        "default": {},
+        "semantics": "Optional arbitrary JSON metadata; not part of feasibility."
+      }
+    ],
+    "unknown_fields": "Pinned Pydantic default extra handling ignores unknown fields."
+  },
+  "tour": {
+    "fields": [
+      {"name": "x", "type": "array<integer>", "required": true},
+      {"name": "y", "type": "array<integer>", "required": true}
+    ],
+    "validation": [
+      "x and y lengths must match",
+      "each tour has at least one point",
+      "tour is implicitly closed from last point to first",
+      "all consecutive and closing edges are orthogonal and nonzero",
+      "single-point tour is stationary and has length zero",
+      "integer coordinates represent cutter-center positions"
+    ],
+    "array_order": "The supplied point order is the route order and affects the path; each array index pairs x[i] with y[i]."
+  },
+  "objective": {
+    "serialized_field": false,
+    "derived_property": "max_tour_length",
+    "definition": "Maximum length among tours, including each implicit closing edge.",
+    "other_derived_properties": ["objective", "total_tour_length"],
+    "robot_ids": "not present"
+  },
+  "rooted_flow_conversion": {
+    "decoded_points": "Current Python decoder returns explicitly closed points (root appears first and last).",
+    "official_points": "Implicitly closed; for a multi-point decoded tour, omit the repeated final root exactly once before creating CutterTour. Keep a one-point stationary route unchanged.",
+    "existing_bridge": "tools/rooted_flow/pyutils_adapter.py:165-190",
+    "existing_test": "tests/test_rooted_flow_official.py:94-122"
+  },
+  "official_checker": {
+    "function": "check_for_errors(instance, solution)",
+    "return_type": "list<string>",
+    "success": "empty list",
+    "checks": ["instance UID equality", "number of tours equals number_of_cutters", "region coverage"],
+    "schema_checks": ["tour coordinate shape", "nonempty tours", "orthogonality", "no immediate repeated point including implicit closure"],
+    "serialized_claimed_objective": false
+  },
+  "repository_writer": {
+    "path": "src/io/SolutionWriter.cpp",
+    "symbol": "SolutionWriter::write",
+    "status": "general C++ application writer; not connected to P3 native P1B assignments or decoder"
+  }
+}

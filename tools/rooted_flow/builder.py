@@ -306,6 +306,7 @@ def build_general_integer(instance: RootedFlowInstance) -> LinearModel:
         constraints=constraints,
         objective=Objective("minimize", objective_coefficients, 0, {"identifier": "official_maximum_tour_length"}),
         metadata={"N": N, "A": graph.arc_count, "U": U, "k": k, "specification": "RF-C1..RF-C11"},
+        allow_empty_instance_identity=instance.allow_empty_identity,
     )
     model.validate()
     return model
@@ -469,6 +470,7 @@ def build_binary_expanded(instance: RootedFlowInstance) -> LinearModel:
         constraints=constraints,
         objective=Objective("minimize", {_vid_L(): 1}, 0, {"identifier": "official_maximum_tour_length"}),
         metadata={"N": N, "A": graph.arc_count, "U": U, "B": B, "k": k, "specification": "RF-C1..RF-C11 binary"},
+        allow_empty_instance_identity=instance.allow_empty_identity,
     )
     model.validate()
     return model

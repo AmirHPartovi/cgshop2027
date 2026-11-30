@@ -1,0 +1,70 @@
+P4.4 commands and results
+=========================
+
+Baseline:
+  git status --short --branch
+  git rev-parse HEAD
+  git log -5 --oneline --decorate
+  git diff --stat
+  git diff
+  HEAD: 5385d94e285148b9dd28543946703342f5c55fda
+  Branch: work/p2-r2-scaling
+
+P4.1 evidence:
+  shasum -a 256 -c P4_1/SHA256SUMS.txt
+  Result: all listed files OK.
+
+P4.2 evidence:
+  shasum -a 256 -c P4_2/SHA256SUMS.txt
+  Result: all listed files OK.
+
+P4.3 evidence:
+  shasum -a 256 -c P4_3/SHA256SUMS.txt
+  Result: all listed files OK.
+
+P3 P1B evidence:
+  shasum -a 256 -c P3-P1B/SHA256SUMS.txt
+  Result: all listed files OK.
+
+P3 SCIP evidence:
+  shasum -a 256 -c P3-SCIP/SHA256SUMS.txt
+  Result: all listed files OK.
+
+Pipeline direct run:
+  /private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python \
+    scripts/native_rooted_flow_pipeline.py \
+    --instance tests/fixtures/instances/tiny-square.instance.json \
+    --output NATIVE_FINAL.json \
+    --work-dir RUN \
+    --native-solver /tmp/cgshop2027-p4-4-native-pipeline-build-20261130/bin/scip_p1b_solver \
+    --threads 1 --verify
+  Exit status: 0.
+  Normalization: ACCEPTED.
+  Staged verifier: 0.
+  Final publication: PASS.
+  Final verifier: 0.
+
+P4.4 unittest:
+  /private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python \
+    tests/test_native_pipeline.py \
+    /tmp/cgshop2027-p4-4-native-pipeline-build-20261130/bin/scip_p1b_solver
+  Exit status: 0.
+
+Complete CTest:
+  cmake -S . -B /tmp/cgshop2027-p4-4-native-pipeline-build-20261130 \
+    -DPython3_EXECUTABLE=/private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python \
+    -DCGSHOP_ENABLE_ROOTED_FLOW_SCIP=ON \
+    -DSCIP_ROOT=/tmp/cgshop2027-p4-2-native-parser-sdk-20261130
+  cmake --build /tmp/cgshop2027-p4-4-native-pipeline-build-20261130 -j2
+  ctest --test-dir /tmp/cgshop2027-p4-4-native-pipeline-build-20261130 --output-on-failure
+  Exit status: 0.
+  Passed: 28; failed: 0; not run: 0.
+
+Ordinary build:
+  cmake -S . -B /tmp/cgshop2027-p4-4-ordinary-build-20261130 \
+    -DPython3_EXECUTABLE=/private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python
+  cmake --build /tmp/cgshop2027-p4-4-ordinary-build-20261130 -j2
+  Exit status: 0.
+
+Scope:
+  No KONT, Gurobi, Tier0, census, competition instance, commit or push.

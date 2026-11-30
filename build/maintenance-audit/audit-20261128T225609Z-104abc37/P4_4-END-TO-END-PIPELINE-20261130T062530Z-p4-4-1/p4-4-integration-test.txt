@@ -1,0 +1,9 @@
+Test project /tmp/cgshop2027-p4-4-native-pipeline-build-20261130
+    Start 28: rooted_flow_native_p4_4_pipeline
+1/1 Test #28: rooted_flow_native_p4_4_pipeline ...   Passed    1.06 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =   1.07 sec
+
+exit_status=0

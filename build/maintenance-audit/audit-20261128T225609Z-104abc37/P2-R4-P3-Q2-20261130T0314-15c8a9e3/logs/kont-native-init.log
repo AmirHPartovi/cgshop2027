@@ -1,0 +1,13 @@
+KONT native init probe; no license payload read or emitted.
+KONT_HOME=/Applications/kont72
+KONT_LICENSE_DIR=/Users/amirpartovi/kont
+PATH_prefix=/Applications/kont72/bin
+DYLD_LIBRARY_PATH=/Applications/kont72/lib (plus any inherited value)
+working_directory=/tmp/kont-native-init-p2r4-15c8a9e3
+RSS_cap_bytes=536870912
+wall_timeout_seconds=15
+$ clang -arch arm64 -I/Applications/kont72/include native-probe/kont_native_init_probe.c -L/Applications/kont72/lib -Wl,-rpath,/Applications/kont72/lib -lkont -o native-probe/kont_native_init_probe
+compile_exit_code=0
+$ python3 (run_isolated native probe; 15s timeout; 512 MiB RSS cap)
+{"exit_status": 0, "memory_terminated": false, "peak_rss_bytes": 606208, "pid": 3493, "stdout": "header_version=7.2.4\nlicense_directory_argument=/Users/amirpartovi/kont\nbanner_return_code=0\nbanner=KONT v7.2.4. Build date Mar 14 2025\napi_symbol_library=/Applications/kont72/lib/libkont.dylib\ncreate_env_return_code=4\ncreate_env_diagnostic=API call failed: invalid license\nenvironment_handle_created=yes\nclose_env_return_code=0\ndelete_env_return_code=0\nprobe_completed=yes\n", "terminated_by_watchdog": false, "wall_seconds": 1.709407083}
+supervisor_exit_code=0

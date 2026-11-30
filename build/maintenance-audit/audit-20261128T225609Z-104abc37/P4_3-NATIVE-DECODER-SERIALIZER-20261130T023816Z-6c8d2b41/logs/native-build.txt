@@ -1,0 +1,18 @@
+[ 94%] Built target cgshop_core
+[100%] Built target test_geometry
+[ 94%] Built target cgshop_core
+[100%] Built target test_execution_control
+[ 10%] Building CXX object CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/RootedFlowDecoder.cpp.o
+[ 20%] Linking CXX static library librooted_flow_scip.a
+[ 80%] Built target rooted_flow_scip
+[ 90%] Linking CXX executable bin/scip_p1b_solver
+ld: warning: building for macOS-26.2, but linking with dylib '/opt/homebrew/opt/scip/lib/libscip.10.1.dylib' which was built for newer version 27.0
+ld: warning: building for macOS-26.2, but linking with dylib '/opt/homebrew/opt/tbb/lib/libtbb.12.dylib' which was built for newer version 27.0
+[100%] Built target scip_p1b_solver
+[ 80%] Built target rooted_flow_scip
+[ 90%] Linking CXX executable ../bin/test_rooted_flow_serializer
+ld: warning: building for macOS-26.2, but linking with dylib '/opt/homebrew/opt/scip/lib/libscip.10.1.dylib' which was built for newer version 27.0
+ld: warning: building for macOS-26.2, but linking with dylib '/opt/homebrew/opt/tbb/lib/libtbb.12.dylib' which was built for newer version 27.0
+[100%] Built target test_rooted_flow_serializer
+
+exit_status=0

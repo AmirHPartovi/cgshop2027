@@ -1,0 +1,4 @@
+command=["/private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python", "/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/scripts/validate.py", "/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/tests/fixtures/instances/tiny-square.instance.json", "/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_4-END-TO-END-PIPELINE-20261130T062530Z-p4-4-1/run-work/p4-4-20261130T030016Z-b797c2c5/staged-native-solution.json"]
+stdout:
+
+stderr:

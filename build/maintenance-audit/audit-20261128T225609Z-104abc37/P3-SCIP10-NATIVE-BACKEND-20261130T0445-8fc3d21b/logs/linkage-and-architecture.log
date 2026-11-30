@@ -1,0 +1,16 @@
+$ otool -L scip_ir_solver
+/tmp/cgshop2027-scip10-build-20261130/bin/scip_ir_solver:
+	@rpath/libscip.10.1.0.dylib (compatibility version 10.1.0, current version 10.1.0)
+	@rpath/libgmp.10.dylib (compatibility version 16.0.0, current version 16.0.0)
+	@rpath/libgmpxx.4.dylib (compatibility version 12.0.0, current version 12.0.0)
+	@rpath/libmpfr.6.dylib (compatibility version 9.0.0, current version 9.2.0)
+	@rpath/libtbb.12.19.dylib (compatibility version 12.0.0, current version 12.19.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2000.67.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+$ otool -l scip_ir_solver (RPATH)
+          cmd LC_RPATH
+      cmdsize 88
+         path /Users/amirpartovi/opt/scip-10.1.0/scipoptsuite-10.1.0-macos13-arm64/lib (offset 12)
+Load command 21
+$ file scip_ir_solver
+/tmp/cgshop2027-scip10-build-20261130/bin/scip_ir_solver: Mach-O 64-bit executable arm64

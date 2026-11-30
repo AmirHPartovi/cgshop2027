@@ -1,0 +1,21 @@
+Test project /tmp/cgshop2027-p4-2-native-parser-build-20261130
+    Start  1: geometry
+1/7 Test  #1: geometry ............................   Passed    0.00 sec
+    Start  4: execution_control
+2/7 Test  #4: execution_control ...................   Passed    0.02 sec
+    Start  6: rooted_flow
+3/7 Test  #6: rooted_flow .........................   Passed    0.20 sec
+    Start  7: rooted_flow_official_verifier
+4/7 Test  #7: rooted_flow_official_verifier .......   Passed    0.19 sec
+    Start 18: official_pyutils_compat
+5/7 Test #18: official_pyutils_compat .............   Passed    0.69 sec
+    Start 24: rooted_flow_native_p1b_parity
+6/7 Test #24: rooted_flow_native_p1b_parity .......   Passed    0.51 sec
+    Start 25: rooted_flow_native_official_input
+7/7 Test #25: rooted_flow_native_official_input ...   Passed    1.36 sec
+
+100% tests passed out of 7
+
+Total Test time (real) =   2.98 sec
+
+exit_status=0

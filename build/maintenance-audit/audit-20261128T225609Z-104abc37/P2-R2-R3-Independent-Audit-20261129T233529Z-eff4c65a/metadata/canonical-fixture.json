@@ -1,0 +1,41 @@
+{
+  "canonical_source_path": "tests/fixtures/instances/tiny-square.instance.json",
+  "content_type": "CGSHOP2027_Instance",
+  "cutter_center": [
+    0,
+    0
+  ],
+  "cutter_offsets_relative_to_center": [
+    [
+      0,
+      0
+    ]
+  ],
+  "instance_uid": "tiny-square",
+  "number_of_cutters": 1,
+  "official_object_type": "cgshop2027_pyutils.schemas.instance.CGSHOP2027Instance",
+  "pyutils_distribution_version": "0.2.0",
+  "pyutils_module_version": "0.1.0",
+  "rasterized_region_cells": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "rooted_flow_instance_uid": "tiny-square",
+  "rooted_flow_source_sha256": "f929eeea170d6b7200d6d71c389e4681d951611c2734348893197033beb03163",
+  "source_role": "existing original serialized test fixture; not reconstructed from RootedFlowInstance or graph",
+  "source_sha256": "f929eeea170d6b7200d6d71c389e4681d951611c2734348893197033beb03163"
+}

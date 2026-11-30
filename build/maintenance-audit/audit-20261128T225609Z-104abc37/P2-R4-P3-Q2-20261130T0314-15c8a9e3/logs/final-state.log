@@ -1,0 +1,29 @@
+repo_root=/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling
+branch=work/p2-r2-scaling
+HEAD=5385d94e285148b9dd28543946703342f5c55fda
+
+status:
+ M tests/CMakeLists.txt
+ M tests/test_rooted_flow.py
+ M tools/rooted_flow/__init__.py
+ M tools/rooted_flow/decoder.py
+ M tools/rooted_flow/graph.py
+ M tools/rooted_flow/pyutils_adapter.py
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P2-R2-Graph-Scaling-20261129T231500Z-5842bb38/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R4-P3-Q2-20261130T0314-15c8a9e3/
+?? tests/test_rooted_flow_official.py
+?? tools/rooted_flow/NUMERICAL_NORMALIZATION.md
+?? tools/rooted_flow/normalization.py
+
+tracked diff check:
+git_diff_check_exit_code=0
+
+staged diff check:
+git_diff_cached_quiet_exit_code=0
+
+frozen formulation files changed (expected empty):
+
+temporary paths:
+removed=/tmp/kont-native-init-p2r4-15c8a9e3
+removed=/tmp/cgshop2027-p2r4-ctest-20261130-0314-15c8a9e3

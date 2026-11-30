@@ -1,0 +1,63 @@
+Test project /tmp/cgshop2027-p4-4-native-pipeline-build-20261130
+      Start  1: geometry
+ 1/28 Test  #1: geometry ............................   Passed    0.00 sec
+      Start  2: algorithms
+ 2/28 Test  #2: algorithms ..........................   Passed    0.15 sec
+      Start  3: io
+ 3/28 Test  #3: io ..................................   Passed    0.04 sec
+      Start  4: execution_control
+ 4/28 Test  #4: execution_control ...................   Passed    0.02 sec
+      Start  5: decomposition
+ 5/28 Test  #5: decomposition .......................   Passed    0.02 sec
+      Start  6: rooted_flow
+ 6/28 Test  #6: rooted_flow .........................   Passed    0.18 sec
+      Start  7: rooted_flow_official_verifier
+ 7/28 Test  #7: rooted_flow_official_verifier .......   Passed    0.20 sec
+      Start  8: solution_metrics
+ 8/28 Test  #8: solution_metrics ....................   Passed    0.05 sec
+      Start  9: runtime_config
+ 9/28 Test  #9: runtime_config ......................   Passed    0.06 sec
+      Start 10: solver_result
+10/28 Test #10: solver_result .......................   Passed    0.05 sec
+      Start 11: instance_profiler
+11/28 Test #11: instance_profiler ...................   Passed    0.08 sec
+      Start 12: solver_policy
+12/28 Test #12: solver_policy .......................   Passed    0.08 sec
+      Start 13: reference_comparison
+13/28 Test #13: reference_comparison ................   Passed    0.05 sec
+      Start 14: benchmark_resources
+14/28 Test #14: benchmark_resources .................   Passed    1.76 sec
+      Start 15: benchmark_cli
+15/28 Test #15: benchmark_cli .......................   Passed    0.92 sec
+      Start 16: benchmark_reports
+16/28 Test #16: benchmark_reports ...................   Passed    0.35 sec
+      Start 17: visualization
+17/28 Test #17: visualization .......................   Passed    0.19 sec
+      Start 18: official_pyutils_compat
+18/28 Test #18: official_pyutils_compat .............   Passed    0.79 sec
+      Start 19: decomposition_official
+19/28 Test #19: decomposition_official ..............   Passed    0.23 sec
+      Start 20: contest_instance_classification
+20/28 Test #20: contest_instance_classification .....   Passed    0.17 sec
+      Start 21: auto_solve_cli
+21/28 Test #21: auto_solve_cli ......................   Passed    2.33 sec
+      Start 22: runtime_config_cli
+22/28 Test #22: runtime_config_cli ..................   Passed    0.13 sec
+      Start 23: scip_backend_smoke
+23/28 Test #23: scip_backend_smoke ..................   Passed    0.03 sec
+      Start 24: rooted_flow_native_serializer
+24/28 Test #24: rooted_flow_native_serializer .......   Passed    0.02 sec
+      Start 25: rooted_flow_native_p1b_parity
+25/28 Test #25: rooted_flow_native_p1b_parity .......   Passed    0.20 sec
+      Start 26: rooted_flow_native_official_input
+26/28 Test #26: rooted_flow_native_official_input ...   Passed    1.31 sec
+      Start 27: rooted_flow_native_decode
+27/28 Test #27: rooted_flow_native_decode ...........   Passed    1.65 sec
+      Start 28: rooted_flow_native_p4_4_pipeline
+28/28 Test #28: rooted_flow_native_p4_4_pipeline ....   Passed    1.06 sec
+
+100% tests passed out of 28
+
+Total Test time (real) =  12.15 sec
+
+exit_status=0

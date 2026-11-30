@@ -1,0 +1,123 @@
+{
+  "contract": "CGSHOP2027 official instance input",
+  "authority": {
+    "distribution": "cgshop2027-pyutils",
+    "distribution_version": "0.2.0",
+    "upstream_commit": "80ce533adc3a09cd90e3bf74666f26a85a8bc367",
+    "schema_source": "build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P1A-Official-Semantics-20261129T062700Z-a34492dd/official-snapshots/pyutils27/80ce533adc3a09cd90e3bf74666f26a85a8bc367/src/cgshop2027_pyutils/schemas/instance.py",
+    "reader_api": "cgshop2027_pyutils.io.read_instance(file)",
+    "repository_pin": "requirements-cgshop.txt"
+  },
+  "top_level": {
+    "type": "object",
+    "additional_properties": "The pinned Pydantic models use default extra handling; a tiny fixture probe showed unknown fields are ignored.",
+    "fields": [
+      {
+        "name": "content_type",
+        "type": "string",
+        "required": false,
+        "default": "CGSHOP2027_Instance",
+        "allowed_value": "CGSHOP2027_Instance",
+        "semantics": "Instance schema discriminator.",
+        "runtime_observation": "Omission accepted and default populated. Native C++ InstanceReader requires an explicit field."
+      },
+      {
+        "name": "instance_uid",
+        "type": "string",
+        "required": true,
+        "semantics": "Described as the unique identifier for this instance.",
+        "runtime_observation": "Official schema accepts the empty string; rooted-flow construction rejects it. No global registry or UID format rule is specified here."
+      },
+      {
+        "name": "region_to_cover",
+        "type": "object",
+        "required": true,
+        "fields": [
+          {
+            "name": "outer_boundary",
+            "type": "PointSequence",
+            "required": true,
+            "semantics": "Outer boundary of the polyomino, counter-clockwise."
+          },
+          {
+            "name": "inner_boundaries",
+            "type": "array<PointSequence>",
+            "required": true,
+            "semantics": "Zero or more holes, each clockwise; empty array is valid."
+          }
+        ],
+        "point_sequence": {
+          "fields": {
+            "x": {"type": "array<integer>", "required": true},
+            "y": {"type": "array<integer>", "required": true}
+          },
+          "validation": [
+            "x and y arrays have equal lengths",
+            "at least four vertices",
+            "no duplicate vertices within a ring",
+            "all edges including implicit closing edge are orthogonal",
+            "ring must be simple and non-self-intersecting",
+            "outer ring is CCW and hole rings are CW",
+            "polygon formed by outer and inner rings must be valid"
+          ]
+        }
+      },
+      {
+        "name": "cutter",
+        "type": "PointSequence",
+        "required": true,
+        "semantics": "Cutter polygon boundary.",
+        "validation": [
+          "PointSequence rules apply",
+          "cutter must be CCW"
+        ]
+      },
+      {
+        "name": "cutter_center",
+        "type": "array<integer>",
+        "required": true,
+        "length": 2,
+        "semantics": "The cutter anchor/center in cutter-coordinate space.",
+        "validation": "Must lie on or inside the closed cutter polygon; boundary/corner is permitted.",
+        "runtime_observation": "Integral JSON float 0.0 was accepted and normalized to integer 0."
+      },
+      {
+        "name": "number_of_cutters",
+        "type": "integer",
+        "required": true,
+        "minimum": 1,
+        "semantics": "Number of cutter tours/robots expected in a solution."
+      }
+    ]
+  },
+  "numeric_constraints": {
+    "official_coordinate_magnitude_limit": null,
+    "meaning": "Python schema coordinates are integers without a schema-level magnitude bound. Native C++ int/int64_t conversions must be range-checked.",
+    "unresolved": false
+  },
+  "canonical_rooted_flow_interpretation": {
+    "target_cells": "cgshop2027_pyutils.grid.rasterize(region_to_cover).cells()",
+    "cutter_offsets": "cgshop2027_pyutils.grid.rasterize_ring(cutter).translated(-cutter_center.x, -cutter_center.y).cells()",
+    "robots": "number_of_cutters",
+    "identity": "instance_uid",
+    "source_sha256": "SHA-256 of exact original input bytes, not a JSON reserialization",
+    "ordering": "Rasterized geometry is stored as sets/frozensets; graph/model layers impose their own deterministic order.",
+    "data_discarded": [
+      "Original source bytes and path are not stored in RootedFlowInstance.",
+      "Original polygon rings and their vertex order are not stored after rasterization.",
+      "Extra JSON fields are not carried into the rooted-flow model."
+    ],
+    "evidence": [
+      "tests/test_rooted_flow_official.py:36-53",
+      "tools/rooted_flow/graph.py:14-47",
+      "tools/rooted_flow/pyutils_adapter.py:61-157",
+      "tools/instance_census/geometry.py:150-177"
+    ]
+  },
+  "known_native_mismatches": [
+    "src/io/InstanceReader.cpp requires explicit content_type while official Pydantic schema defaults it.",
+    "Official Python integers are unbounded; core Point is int and P1bPoint is int64_t.",
+    "C++ geometry validation/rasterization is independent and has not been differentially proven equivalent for all official inputs.",
+    "The P3 scip_p1b_solver does not read this schema; it consumes pre-rasterized coordinate sets."
+  ]
+}

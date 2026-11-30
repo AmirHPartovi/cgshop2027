@@ -1,0 +1,4 @@
+$ cmake -S <repo> -B /tmp/cgshop2027-scip10-build-20261130 -DCGSHOP_ENABLE_ROOTED_FLOW_SCIP=ON -DSCIP_ROOT=<official-sdk> -DPython3_EXECUTABLE=/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python
+exit_code=0
+$ cmake --build /tmp/cgshop2027-scip10-build-20261130 --parallel 2
+exit_code=0

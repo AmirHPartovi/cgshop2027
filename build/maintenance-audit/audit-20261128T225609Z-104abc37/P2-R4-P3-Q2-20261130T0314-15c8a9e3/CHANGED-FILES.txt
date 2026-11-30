@@ -1,0 +1,47 @@
+Current uncommitted source/test files in the worktree (includes the preserved
+P2-R2/P2-R3 work already present at the start of this combined milestone):
+
+  tests/CMakeLists.txt
+  tests/test_rooted_flow.py
+  tests/test_rooted_flow_official.py
+  tools/rooted_flow/NUMERICAL_NORMALIZATION.md
+  tools/rooted_flow/__init__.py
+  tools/rooted_flow/decoder.py
+  tools/rooted_flow/graph.py
+  tools/rooted_flow/normalization.py
+  tools/rooted_flow/pyutils_adapter.py
+
+P2-R4 adds the numerical contract and normalizer, public exports, decoder
+support for separately configured row/objective tolerances, and focused
+normalization plus local/official-verifier bridge tests. P2-R2/R3 graph
+scaling, decoder, official bridge, and test registration changes were
+preserved. The frozen IR, model builder, A1 code, and P1B specification were
+not changed by P2-R4.
+
+New evidence in this run directory:
+
+  ENVIRONMENT-AND-VERSIONS.md
+  P2-R4-NUMERICAL-NORMALIZATION-REPORT.md
+  P3-Q2-KONT-QUALIFICATION-REPORT.md
+  CHANGED-FILES.txt
+  logs/environment-and-safety.log
+  logs/repository-baseline-and-final-status.log
+  logs/kont-native-init.log
+  logs/p2r4-predecoder-contract-tests.log
+  logs/p2r4-rooted-flow.log
+  logs/p2r4-rooted-flow-final.log
+  logs/p2r4-official-verifier.log
+  logs/p2r4-official-verifier-retry.log
+  logs/p2r4-official-verifier-final.log
+  logs/p2r4-ctest-configure.log
+  logs/p2r4-ctest-focused.log
+  logs/final-state.log
+  VALIDATION-COMMANDS.md
+  SHA256SUMS.txt
+  SHA256SUMS.txt.sha256
+  native-probe/kont_native_init_probe.c
+  native-probe/kont_native_init_probe
+
+The earlier P2-R2/P2-R3 evidence directories remain present and untouched.
+No exact-adapter report was created because the native initialization gate
+blocked that work.

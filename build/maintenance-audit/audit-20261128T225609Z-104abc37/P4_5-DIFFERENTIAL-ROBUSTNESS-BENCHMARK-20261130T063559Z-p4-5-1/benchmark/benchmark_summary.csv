@@ -1,0 +1,16 @@
+fixture_id,stage,reference_median_ms,native_median_ms,reference_mad_ms,native_mad_ms,reference_min_ms,native_min_ms,reference_max_ms,native_max_ms,speedup,sample_count,interpretation
+tiny-hole-multicutter,native_parse_canonical_build,,31.57025,,0.42320899999999995,,31.056833,,32.213,,5,native-only or reference-only stage
+tiny-hole-multicutter,python_parse_canonical_build,3.996542,,0.12412499999999982,,3.872417,,5.341667,,,5,native-only or reference-only stage
+tiny-single,native_parse_canonical_build,,22.053458,,0.15858300000000014,,21.894875,,22.856375,,5,native-only or reference-only stage
+tiny-single,python_parse_canonical_build,0.884458,,0.02358300000000002,,0.675667,,0.908041,,,5,native-only or reference-only stage
+tiny-square,accepted_handoff,,0.0,,0.0,,0.0,,0.0,,3,native-only or reference-only stage
+tiny-square,end_to_end_pipeline,,652.991208,,22.541248999999993,,630.449959,,682.657584,,3,native-only or reference-only stage
+tiny-square,final_publication,,29.0,,0.0,,29.0,,34.0,,3,native-only or reference-only stage
+tiny-square,input_acquisition,,1.0,,0.0,,1.0,,1.0,,3,native-only or reference-only stage
+tiny-square,native_decode_and_serialize,,27.0,,0.0,,27.0,,29.0,,3,native-only or reference-only stage
+tiny-square,native_parse_canonical_build,,23.6095,,0.17520899999999884,,23.272959,,24.607666,,5,native-only or reference-only stage
+tiny-square,native_solve,,52.0,,1.0,,51.0,,55.0,,3,native-only or reference-only stage
+tiny-square,official_verifier,,171.0,,4.0,,167.0,,185.0,,3,native-only or reference-only stage
+tiny-square,official_verifier_final,,179.0,,5.0,,166.0,,184.0,,3,native-only or reference-only stage
+tiny-square,python_normalization,,0.0,,0.0,,0.0,,0.0,,3,native-only or reference-only stage
+tiny-square,python_parse_canonical_build,1.27425,,0.03445799999999988,,1.230917,,1.606042,,,5,native-only or reference-only stage

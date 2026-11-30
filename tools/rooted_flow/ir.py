@@ -103,11 +103,12 @@ class LinearModel:
     constraints: dict[str, Constraint]
     objective: Objective
     metadata: Mapping[str, Any] = field(default_factory=dict)
+    allow_empty_instance_identity: bool = False
 
     def __post_init__(self) -> None:
         if self.formulation not in {"general_integer", "binary_expanded"}:
             raise ValueError(f"invalid formulation: {self.formulation}")
-        if not self.instance_identity:
+        if not self.instance_identity and not self.allow_empty_instance_identity:
             raise ValueError("instance identity is required")
         if len(self.source_sha256) != 64:
             raise ValueError("source SHA-256 must contain 64 hexadecimal characters")

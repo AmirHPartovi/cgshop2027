@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
-from typing import Iterable, Iterator
+from dataclasses import dataclass, field
+from types import MappingProxyType
+from typing import Iterable, Iterator, Mapping
 
 
 Point = tuple[int, int]
@@ -19,10 +20,12 @@ class RootedFlowInstance:
     region_bounds: tuple[int, int, int, int] | None = None
     cutter_relative_bounds: tuple[int, int, int, int] | None = None
     center_domain_bounds: tuple[int, int, int, int] | None = None
+    allow_empty_identity: bool = False
 
     def __post_init__(self) -> None:
-        if not isinstance(self.instance_identity, str) or not self.instance_identity:
-            raise ValueError("instance identity must be nonempty")
+        if (not isinstance(self.instance_identity, str) or
+                (not self.instance_identity and not self.allow_empty_identity)):
+            raise ValueError("instance identity must be a nonempty string")
         if not isinstance(self.source_sha256, str) or len(self.source_sha256) != 64:
             raise ValueError("source SHA-256 must contain 64 hexadecimal characters")
         int(self.source_sha256, 16)
@@ -66,6 +69,29 @@ class UnitGraph:
     upper_bound: int
     target_cells: tuple[Point, ...]
     cutter_offsets: tuple[Point, ...]
+    _outgoing_index: Mapping[Point, tuple[MovementArc, ...]] = field(
+        init=False, repr=False, compare=False, hash=False
+    )
+    _incoming_index: Mapping[Point, tuple[MovementArc, ...]] = field(
+        init=False, repr=False, compare=False, hash=False
+    )
+
+    def __post_init__(self) -> None:
+        outgoing: dict[Point, list[MovementArc]] = {vertex: [] for vertex in self.vertices}
+        incoming: dict[Point, list[MovementArc]] = {vertex: [] for vertex in self.vertices}
+        for arc in self.arcs:
+            outgoing.setdefault(arc.tail, []).append(arc)
+            incoming.setdefault(arc.head, []).append(arc)
+        object.__setattr__(
+            self,
+            "_outgoing_index",
+            MappingProxyType({vertex: tuple(arcs) for vertex, arcs in outgoing.items()}),
+        )
+        object.__setattr__(
+            self,
+            "_incoming_index",
+            MappingProxyType({vertex: tuple(arcs) for vertex, arcs in incoming.items()}),
+        )
 
     @classmethod
     def from_instance(cls, instance: RootedFlowInstance) -> "UnitGraph":
@@ -101,11 +127,7 @@ class UnitGraph:
         for p in sorted(target):
             incidents = tuple(
                 sorted(
-                    {
-                        v
-                        for v in vertices
-                        if (p[0] - v[0], p[1] - v[1]) in cutter
-                    },
+                    {(p[0] - cx, p[1] - cy) for cx, cy in cutter},
                     key=lambda q: (q[1], q[0]),
                 )
             )
@@ -135,10 +157,10 @@ class UnitGraph:
         return len(self.arcs)
 
     def outgoing(self, vertex: Point) -> tuple[MovementArc, ...]:
-        return tuple(arc for arc in self.arcs if arc.tail == vertex)
+        return self._outgoing_index.get(vertex, ())
 
     def incoming(self, vertex: Point) -> tuple[MovementArc, ...]:
-        return tuple(arc for arc in self.arcs if arc.head == vertex)
+        return self._incoming_index.get(vertex, ())
 
     def edge_sweep_coverage(self, arc: MovementArc) -> frozenset[tuple[int, int]]:
         """Exact endpoint union coverage: O(C0 union) per synthetic edge."""

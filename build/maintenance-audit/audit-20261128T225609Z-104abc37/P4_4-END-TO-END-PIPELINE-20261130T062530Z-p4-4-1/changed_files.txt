@@ -1,0 +1,21 @@
+P4.4 changed files
+==================
+
+scripts/native_rooted_flow_pipeline.py
+  New thin opt-in coordinator. Runs native official-input solve, mandatory
+  Python normalization, accepted-handoff production, native decode/serialize,
+  staged/final official verification and no-overwrite final publication.
+
+tests/test_native_pipeline.py
+  New tiny-square end-to-end integration test and existing-output collision test.
+
+tests/CMakeLists.txt
+  Registers the new optional-SCIP CTest test
+  rooted_flow_native_p4_4_pipeline.
+
+P4.4 evidence directory
+  Contains report, stage CSV, run JSON, provenance, test CSV, commands,
+  repository state, final solution and preserved per-run artifacts.
+
+Modified P3/P4.2/P4.3 source
+  None.

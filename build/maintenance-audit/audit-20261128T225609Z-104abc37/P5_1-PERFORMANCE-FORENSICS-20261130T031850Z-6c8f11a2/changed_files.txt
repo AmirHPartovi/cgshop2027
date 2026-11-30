@@ -1,0 +1,13 @@
+P5.1 evidence files (only new paths):
+  P5_1_PERFORMANCE_FORENSICS_REPORT.md
+  recomputed_benchmark_statistics.csv
+  timing_boundary_matrix.csv
+  bottleneck_ranking.csv
+  optimization_candidates.json
+  environment.json
+  commands_and_results.txt
+  changed_files.txt
+  SHA256SUMS.txt
+  SHA256SUMS.txt.sha256
+
+No production source, test, or configuration file was modified by P5.1. All pre-existing P2/P3/P4 dirty changes were preserved. P4.5 and earlier historical evidence directories were not modified. No commit or push occurred.

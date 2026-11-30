@@ -1,0 +1,8 @@
+requirement,evidence,test_or_artifact,result,severity,remaining_risk,required_action
+Broad parser differential,P4.5 three official fixtures plus P4.2/P4.1 evidence,test_p4_5_differential and official fixture matrix,PASS,HIGH,Only tiny official fixtures; no competition instances,Separate activation review may decide broader qualification
+P1B structural parity,"Three official, five P3, and 50 deterministic synthetic models","fixture_matrix.csv, differential_results.json",PASS,CRITICAL,Generated matrix is small and synthetic,Broader P4.5-scale qualification may precede activation
+Decoder and serializer parity,Existing P4.3/P4.4 differential tests and 3 official E2E cases,"rooted_flow_native_decode, test_p4_5_differential",PASS,CRITICAL,No broad randomized decoded assignments,Additional randomized decode tests in future phase
+Official verifier,"Tiny-square, tiny-single, tiny-hole-multicutter staged solutions",P4.5 E2E differential test,PASS,CRITICAL,Official verifier only on tiny fixtures,None for P4.5 scope
+Robustness and no-overwrite,"Missing input, collision, timeouts, reused run ID, corrupt handoff",robustness_results.csv,PASS,HIGH,"Verifier-failure injection is process timeout, not malformed verifier output",Future phase may add structured verifier-failure injection
+Fresh regression,29/29 CTest and 42 direct Python tests,test_results.csv,PASS,HIGH,No large or competition suite,No P4.5 blocker
+Performance advantage,Native process startup parsing ~22-32 ms versus Python in-process ~1-4 ms; native end-to-end ~653 ms; solver ~52 ms,benchmark_summary.csv,NO_DEMONSTRATED_ADVANTAGE,MEDIUM,Tiny fixtures and process startup dominate; no broad memory advantage measured,No default activation recommendation from P4.5

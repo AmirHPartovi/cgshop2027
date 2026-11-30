@@ -1,0 +1,16 @@
+$ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repo> /tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python tests/test_rooted_flow_official.py -v
+test_missing_canonical_source_is_indeterminate (__main__.OfficialVerifierBridgeTests.test_missing_canonical_source_is_indeterminate) ... ok
+test_normalized_assignment_passes_local_and_official_verifiers (__main__.OfficialVerifierBridgeTests.test_normalized_assignment_passes_local_and_official_verifiers) ... ok
+test_official_and_independent_objectives_must_match (__main__.OfficialVerifierBridgeTests.test_official_and_independent_objectives_must_match) ... ok
+test_official_checker_rejects_uncovered_targets (__main__.OfficialVerifierBridgeTests.test_official_checker_rejects_uncovered_targets) ... ok
+test_official_schema_rejects_non_orthogonal_route (__main__.OfficialVerifierBridgeTests.test_official_schema_rejects_non_orthogonal_route) ... ok
+test_rejected_normalization_cannot_reach_official_verification (__main__.OfficialVerifierBridgeTests.test_rejected_normalization_cannot_reach_official_verification) ... ok
+test_uid_and_source_provenance_mismatches_are_indeterminate (__main__.OfficialVerifierBridgeTests.test_uid_and_source_provenance_mismatches_are_indeterminate) ... ok
+test_unavailable_file_and_ir_geometry_mismatch_are_indeterminate (__main__.OfficialVerifierBridgeTests.test_unavailable_file_and_ir_geometry_mismatch_are_indeterminate) ... ok
+test_valid_decoded_result_is_accepted_and_round_trips_with_official_reader (__main__.OfficialVerifierBridgeTests.test_valid_decoded_result_is_accepted_and_round_trips_with_official_reader) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.013s
+
+OK
+exit_code=0

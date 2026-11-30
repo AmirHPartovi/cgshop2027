@@ -1,0 +1,94 @@
+[
+  {
+    "benchmark_acceptance_threshold": "At least 20 paired tiny-square E2E repetitions with same input/build/SCIP settings; compare full outer E2E and publication-stage distributions. Require median E2E improvement >=15ms or >=3% with no correctness/provenance regression; p95 only if sample plan supports it.",
+    "cold_vs_warm": "Could remove one native process launch on cold and warm runs; benefit may differ due dylib/page cache.",
+    "correctness_invariants": [
+      "Staged file must already pass the official verifier.",
+      "Published bytes must equal staged bytes byte-for-byte.",
+      "Final publication must remain atomic and refuse overwrite/races.",
+      "Do not alter P1B formulation or decoder semantics.",
+      "Preserve final official verifier invocation."
+    ],
+    "current_implementation": [
+      "scripts/native_rooted_flow_pipeline.py final_publication",
+      "src/solvers/scip/scip_p1b_solver.cpp accepted-assignment mode",
+      "src/solvers/scip/OfficialSolutionSerializer.cpp"
+    ],
+    "evidence": {
+      "boundary": "fresh native process includes startup, parser, graph/P1B reconstruction, handoff validation, decode, serialize, publication, and digest comparison",
+      "limitation": "Only tiny-square measured; removable fraction is unknown and cannot exceed the full stage.",
+      "median_ms": 29,
+      "p4_5_raw_stage": "final_publication",
+      "paired_end_to_end_share_median_percent": 4.44,
+      "range_ms": [
+        29,
+        34
+      ],
+      "sample_count": 3
+    },
+    "expected_benefit": "Potentially reduce up to the 29ms median publication-stage wall time on tiny-square; actual savings require a matched A/B because native process startup and work costs are not separated. No extrapolation to competition workloads.",
+    "larger_inputs": "Likely avoids a second full instance parse/model build/decode and route serialization, but route-size scalability is unmeasured.",
+    "provenance_constraints": [
+      "Keep original raw-input SHA-256, canonical instance UID, P1B fingerprint, ACCEPTED normalization envelope, and staged solution digest checks.",
+      "No rejected/indeterminate assignment reaches decoder.",
+      "Never publish a different file than the verified staged artifact."
+    ],
+    "recommendation": "MEDIUM_PRIORITY_CONDITIONAL: only production optimization candidate, pending paired measurement and design preserving exclusive atomic publication.",
+    "regression_requirements": [
+      "Existing pipeline and no-overwrite tests.",
+      "Atomic publication race/collision tests.",
+      "Corrupt or missing staged file rejection.",
+      "Byte-identical staged/final digest check.",
+      "Official verifier accepts staged and published files.",
+      "End-to-end provenance chain remains complete."
+    ],
+    "rollback_criteria": "Rollback if overwrite race protection weakens, final bytes differ, provenance checks are lost, either official verification result changes, or paired E2E improvement is below threshold/noise.",
+    "target": "Reuse the already verified staged solution bytes for final no-overwrite publication instead of running native handoff validation, decoding, and serialization a second time."
+  },
+  {
+    "benchmark_acceptance_threshold": "No implementation threshold until equivalent timing boundaries and component timings are available.",
+    "cold_vs_warm": "Not measured separately; native process and dynamic library are relaunched every repetition.",
+    "correctness_invariants": [
+      "Exact original-byte SHA-256 and official parser acceptance semantics.",
+      "Keep mandatory Python normalization and exact ACCEPTED/REJECTED/INDETERMINATE gate."
+    ],
+    "current_implementation": [
+      "scripts/p4_5_benchmark.py::python_prepare",
+      "scripts/p4_5_benchmark.py::native_prepare",
+      "src/solvers/scip/OfficialInput.cpp::read_official_input",
+      "tools/rooted_flow/normalization.py::normalize_assignment"
+    ],
+    "evidence": {
+      "limitation": "Native prep is a subprocess and Python prep is an in-process call; normalization values are rounded to integer milliseconds.",
+      "native_prep_ms_medians": {
+        "tiny-hole-multicutter": 31.57025,
+        "tiny-single": 22.053458,
+        "tiny-square": 23.6095
+      },
+      "normalization_rows_ms": [
+        0,
+        0,
+        0
+      ],
+      "python_prep_ms_medians": {
+        "tiny-hole-multicutter": 3.996542,
+        "tiny-single": 0.884458,
+        "tiny-square": 1.27425
+      }
+    },
+    "expected_benefit": "Unknown; P4.5 cannot identify parser cost versus process/dylib startup or normalization cost below 0.5ms.",
+    "larger_inputs": "No timing data; 50 structural synthetic models (up to 5,530 variables) were parity-only, not timed.",
+    "provenance_constraints": [
+      "Do not canonicalize and re-hash reconstructed input in place of original bytes.",
+      "Preserve accepted handoff and source/model identity checks."
+    ],
+    "recommendation": "NOT_JUSTIFIED: measurement-only follow-up if parser or normalization remains a target.",
+    "regression_requirements": [
+      "Matched process-boundary benchmark with identical original bytes.",
+      "Separate native process startup, parser/hash, rasterization, graph/P1B, serialization and Python output parsing.",
+      "Keep parser differential and normalizer edge-case suites unchanged."
+    ],
+    "rollback_criteria": "Do not start implementation without evidence isolating an avoidable cost and a credible matched benchmark.",
+    "target": "Do not optimize native parser or Python normalization based on P4.5 timing."
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "accepted_handoff": {
+    "artifact": "build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_4-END-TO-END-PIPELINE-20261130T062530Z-p4-4-1/run-work/p4-4-20261130T030107Z-f6b5b593/accepted-assignment.json",
+    "normalization_status": "ACCEPTED",
+    "sha256": "ff4d8ed73599931608ca64d5feb0160cc01515e6dd52eb254904de690274f16c",
+    "status": "PASS"
+  },
+  "canonical_instance": {
+    "identity": "tiny-square",
+    "source_sha256": "f929eeea170d6b7200d6d71c389e4681d951611c2734348893197033beb03163"
+  },
+  "decoded_result": {
+    "diagnostic_artifact": "build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_4-END-TO-END-PIPELINE-20261130T062530Z-p4-4-1/run-work/p4-4-20261130T030107Z-f6b5b593/native-decoder.stdout.txt",
+    "status": "DECODED"
+  },
+  "linear_model": {
+    "constraint_count": 75,
+    "formulation": "general_integer",
+    "model_fingerprint": "707f1c1f1c35dc9dc412dd62825ff9035fa8c2313224e929b59e5eeff53ba216",
+    "nonzero_count": 202,
+    "variable_count": 38
+  },
+  "official_solution": {
+    "final_sha256": "b32c4eadb34a71f68b3e1d21d9a3685065f9c0bb71cea38cc8206c429226100d",
+    "final_status": "PASS",
+    "staged_sha256": "b32c4eadb34a71f68b3e1d21d9a3685065f9c0bb71cea38cc8206c429226100d"
+  },
+  "official_verification": {
+    "status": "VALID",
+    "verifier": "scripts/validate.py"
+  },
+  "original_input": {
+    "path": "build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_4-END-TO-END-PIPELINE-20261130T062530Z-p4-4-1/run-work/p4-4-20261130T030107Z-f6b5b593/original-official-input.json",
+    "sha256": "f929eeea170d6b7200d6d71c389e4681d951611c2734348893197033beb03163"
+  },
+  "scip_assignment": {
+    "artifact": "build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_4-END-TO-END-PIPELINE-20261130T062530Z-p4-4-1/run-work/p4-4-20261130T030107Z-f6b5b593/raw-solver-result.json",
+    "incumbent_objective": 4.0,
+    "sha256": "219c90a1e3a27632fb2caac53bd807b711843e6efcff68deaa069ff77e41da53",
+    "status": "optimal"
+  }
+}

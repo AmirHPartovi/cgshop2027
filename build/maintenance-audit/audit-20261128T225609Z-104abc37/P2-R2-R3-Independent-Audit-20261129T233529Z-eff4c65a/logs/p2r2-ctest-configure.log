@@ -1,0 +1,4 @@
+$ cmake -S /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling -B /tmp/cgshop2027-p2-r2-audit-zv3ZSK -DPython3_EXECUTABLE=/usr/bin/python3
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/cgshop2027-p2-r2-audit-zv3ZSK

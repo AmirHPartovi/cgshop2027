@@ -1,0 +1,42 @@
+P4.4 initial/final repository state
+Initial status:
+## work/p2-r2-scaling (pre-existing dirty P2/P3/P4.3 state)
+Initial HEAD: 5385d94e285148b9dd28543946703342f5c55fda
+HEAD:
+5385d94e285148b9dd28543946703342f5c55fda
+Final status:
+## work/p2-r2-scaling
+ M CMakeLists.txt
+ M tests/CMakeLists.txt
+ M tests/test_rooted_flow.py
+ M tools/rooted_flow/__init__.py
+ M tools/rooted_flow/builder.py
+ M tools/rooted_flow/decoder.py
+ M tools/rooted_flow/graph.py
+ M tools/rooted_flow/ir.py
+ M tools/rooted_flow/pyutils_adapter.py
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P2-R2-Graph-Scaling-20261129T231500Z-5842bb38/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R4-P3-Q2-20261130T0314-15c8a9e3/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P3-P1B-NATIVE-BUILDER-20261130T0501-b31acb94/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P3-SCIP10-NATIVE-BACKEND-20261130T0445-8fc3d21b/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_1-OFFICIAL-IO-AUDIT-20261130T015558Z-b4c8721d/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_2-NATIVE-OFFICIAL-PARSER-20261130T021838Z-d7f31a9c/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_3-NATIVE-DECODER-SERIALIZER-20261130T023816Z-6c8d2b41/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_4-END-TO-END-PIPELINE-20261130T062530Z-p4-4-1/
+?? scripts/native_rooted_flow_pipeline.py
+?? src/solvers/
+?? tests/test_native_decode.py
+?? tests/test_native_pipeline.py
+?? tests/test_official_input_native.py
+?? tests/test_p1b_native_parity.py
+?? tests/test_rooted_flow_official.py
+?? tests/test_rooted_flow_serializer.cpp
+?? tests/test_scip_backend.cpp
+?? tools/rooted_flow/NATIVE_DECODING.md
+?? tools/rooted_flow/NUMERICAL_NORMALIZATION.md
+?? tools/rooted_flow/accepted_assignment.py
+?? tools/rooted_flow/export_ir_json.py
+?? tools/rooted_flow/normalization.py
+?? tools/rooted_flow/validate_scip_result.py
+diff check:

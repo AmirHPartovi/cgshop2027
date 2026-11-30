@@ -1,0 +1,13 @@
+$ ctest --test-dir /tmp/cgshop2027-p2-r2-audit-zv3ZSK -N -R ^rooted_flow$
+Test project /tmp/cgshop2027-p2-r2-audit-zv3ZSK
+  Test #6: rooted_flow
+
+Total Tests: 1
+$ ctest --test-dir /tmp/cgshop2027-p2-r2-audit-zv3ZSK -R ^rooted_flow$ --output-on-failure
+Test project /tmp/cgshop2027-p2-r2-audit-zv3ZSK
+    Start 6: rooted_flow
+1/1 Test #6: rooted_flow ......................   Passed    0.20 sec
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.21 sec

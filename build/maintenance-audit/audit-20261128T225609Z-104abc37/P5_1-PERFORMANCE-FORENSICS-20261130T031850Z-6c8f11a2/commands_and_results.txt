@@ -1,0 +1,81 @@
+P5.1 commands and results
+=========================
+
+Repository and safety baseline
+------------------------------
+Working directory: /Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling
+Branch: work/p2-r2-scaling
+HEAD: 5385d94e285148b9dd28543946703342f5c55fda
+Exit status: 0 for each command.
+
+  git status --short --branch
+  git rev-parse HEAD
+  git log -5 --oneline --decorate
+  git diff --stat
+  git diff
+  git diff --name-only
+  git status --short --untracked-files=all
+
+Observed preexisting dirty checkout: nine tracked modified files; P3/P4 source, tests, and audit evidence untracked. No preexisting changes were reverted or altered. P5.1 created only the new evidence directory named in changed_files.txt.
+
+Evidence integrity
+------------------
+Working directory: build/maintenance-audit/audit-20261128T225609Z-104abc37/P4_5-DIFFERENTIAL-ROBUSTNESS-BENCHMARK-20261130T063559Z-p4-5-1
+Exit status: 0.
+
+  shasum -a 256 -c SHA256SUMS.txt
+  shasum -a 256 -c SHA256SUMS.txt.sha256
+
+All listed artifacts and the manifest digest sidecar returned OK. P4.5 benchmark_raw.csv SHA-256: d7958628519612ce51d33f3efd73a5295ba9f2661107f07108e09fb57765f6f1.
+
+Raw data recomputation
+----------------------
+A read-only Python CSV script grouped benchmark_raw.csv by (fixture_id, path, stage) and independently calculated count, median, minimum, maximum, MAD, p95 policy, warmup count, and failure count. Exit status: 0. Full results: recomputed_benchmark_statistics.csv. p95 is UNAVAILABLE for every group (n=3 or 5); no rows were silently removed.
+
+Paired E2E script grouped tiny-square native rows by repetition and calculated (official_verifier + official_verifier_final) / end_to_end_pipeline. Exit status: 0. Results: 53.45%, 52.99%, 54.05%; median 53.45%.
+
+An initial artifact-generation attempt exited 1 because the paired-stage aggregation included two preparation-only repetitions; it did not alter P4.5 or source files. Aggregation was restricted to the three E2E repetitions and all final statistics/tables were regenerated successfully.
+
+Fixture identity and structure
+------------------------------
+Read-only checks confirmed current fixture SHA-256 values equal P4.5 fixture_matrix.csv. P4.5 test_p4_5_differential.py::compare_models compares formulation, identity, raw SHA, specification version, objective, every variable, every constraint/coefficient, and model fingerprint. P4.5 differential_results.json was separately inspected; official fingerprint/field-count entries are N/A despite PASS, and are reported as such.
+
+Implementation trace
+--------------------
+Read-only source files inspected:
+  scripts/p4_5_benchmark.py
+  scripts/native_rooted_flow_pipeline.py
+  src/solvers/scip/OfficialInput.cpp
+  src/solvers/scip/scip_p1b_solver.cpp
+  src/solvers/scip/ScipBackend.cpp
+  tools/rooted_flow/normalization.py
+  tools/rooted_flow/accepted_assignment.py
+  scripts/validate.py
+  tests/test_p4_5_differential.py
+Historical architecture reports inspected:
+  P4_1_OFFICIAL_IO_AUDIT.md
+  P4_2_NATIVE_INPUT_PARSER_REPORT.md
+  P4_3_NATIVE_DECODER_REPORT.md
+  P4_4_END_TO_END_PIPELINE_REPORT.md
+  NATIVE-SCIP-BACKEND-REPORT.md
+No production source was edited.
+
+Historical P4.5 benchmark invocation (from P4.5 commands_and_results.txt)
+------------------------------------------------------------------------
+  /private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python \
+    scripts/p4_5_benchmark.py \
+    --native-solver /tmp/cgshop2027-p4-5-fresh-build-20261130/bin/scip_p1b_solver \
+    --output-dir EVIDENCE/benchmark \
+    --repetitions 5 \
+    --solver-repetitions 3
+Exit status: 0. P5.1 did not rerun it. P4.5 used one thread and process limits; see environment.json and historical evidence.
+
+P4.5 regression evidence read (not rerun): complete CTest 29/29; direct Python reports 33 rooted-flow, 9 official bridge, 5 decoder, 6 pipeline/robustness; differential test 3 methods passed. Logs and summary remain in the historical evidence directory.
+
+Environment inspection
+----------------------
+P4.5 benchmark environment was read from its environment.json and CMakeCache.txt. Relevant P4.5 virtual environment reported Python 3.13.0 and cgshop2027-pyutils 0.2.0. Current system python3 reports 3.9.6 and was used only to inspect/recompute artifacts; no benchmark was run with it. Machine details and limitations are in environment.json.
+
+Scope / run ledger
+------------------
+P5.1 performed only Git reads, SHA verification, CSV/JSON parsing, code/report reads, environment queries, and creation of this new evidence directory. It ran no KONT, Gurobi, SCIP optimization, official Tier 0/1/2 instance model, census, or new performance measurement. No commit/push, branch change, reset, clean, stash, rebase, or checkout occurred. There were no benchmark run logs created by P5.1; measurements cited are historical P4.5 raw rows only.

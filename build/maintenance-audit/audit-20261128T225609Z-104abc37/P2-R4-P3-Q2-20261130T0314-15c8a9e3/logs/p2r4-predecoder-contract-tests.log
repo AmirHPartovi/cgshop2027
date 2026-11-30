@@ -1,0 +1,37 @@
+$ PYTHONDONTWRITEBYTECODE=1 python3 tests/test_rooted_flow.py -v
+test_all_two_vertex_binary_general_counts (__main__.A1AndTinyExhaustiveTests) ... ok
+test_canonical_250_records_reconcile (__main__.A1AndTinyExhaustiveTests) ... ok
+test_bound_tolerance_is_independent_of_integrality_tolerance (__main__.AssignmentNormalizationTests) ... ok
+test_exact_and_near_integral_values_normalize_only_discrete_domains (__main__.AssignmentNormalizationTests) ... ok
+test_fractional_binary_and_general_integer_values_are_rejected (__main__.AssignmentNormalizationTests) ... ok
+test_general_and_binary_multiplicities_normalize_equivalently (__main__.AssignmentNormalizationTests) ... ok
+test_missing_and_unknown_values_have_distinct_result_states (__main__.AssignmentNormalizationTests) ... ok
+test_nonfinite_values_are_rejected (__main__.AssignmentNormalizationTests) ... ok
+test_objective_is_recomputed_and_compared_with_its_own_tolerance (__main__.AssignmentNormalizationTests) ... ok
+test_reordered_input_mapping_has_identical_normalized_output (__main__.AssignmentNormalizationTests) ... ok
+test_row_feasibility_is_not_inferred_from_integrality_tolerance (__main__.AssignmentNormalizationTests) ... ok
+test_TEST_DECODER_REPEATED_MULTIPLICITY (__main__.DecoderAndVerifierTests) ... ok
+test_disconnected_component_rejected (__main__.DecoderAndVerifierTests) ... ok
+test_repeated_multiplicity_duplicated_occurrence_rejected (__main__.DecoderAndVerifierTests) ... ok
+test_repeated_multiplicity_omitted_occurrence_rejected (__main__.DecoderAndVerifierTests) ... ok
+test_stationary_decoder_general_and_binary (__main__.DecoderAndVerifierTests) ... ok
+test_two_vertex_cycle_decoder (__main__.DecoderAndVerifierTests) ... ok
+test_adjacency_matches_full_scan_and_partitions_arcs (__main__.GraphConstructionTests) ... ok
+test_adjacency_order_is_deterministic (__main__.GraphConstructionTests) ... ok
+test_direct_coverage_matches_exhaustive_oracle (__main__.GraphConstructionTests) ... ok
+test_preoptimization_graph_and_model_fingerprints (__main__.GraphConstructionTests) ... ok
+test_vertex_queries_do_not_rescan_the_arc_sequence (__main__.GraphConstructionTests) ... ok
+test_TEST_BIN_UPPER_BOUND_SATURATED (__main__.IrAndBuilderTests) ... ok
+test_TEST_BIN_Z_SATURATED (__main__.IrAndBuilderTests) ... ok
+test_bin_upper_bound_nonsaturated (__main__.IrAndBuilderTests) ... ok
+test_bin_zero_boundary (__main__.IrAndBuilderTests) ... ok
+test_ir_validation_and_determinism (__main__.IrAndBuilderTests) ... ok
+test_missing_variable_rejection (__main__.IrAndBuilderTests) ... ok
+test_two_vertex_model_has_no_a1_mismatch (__main__.IrAndBuilderTests) ... ok
+test_zero_arc_one_robot_general_and_binary (__main__.IrAndBuilderTests) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.172s
+
+OK
+exit_code=0

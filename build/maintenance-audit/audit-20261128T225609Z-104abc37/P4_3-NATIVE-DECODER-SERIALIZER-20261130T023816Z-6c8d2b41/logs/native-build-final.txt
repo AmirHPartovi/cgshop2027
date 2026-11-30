@@ -1,0 +1,6 @@
+[ 80%] Built target rooted_flow_scip
+[100%] Built target scip_p1b_solver
+[ 80%] Built target rooted_flow_scip
+[100%] Built target test_rooted_flow_serializer
+
+exit_status=0

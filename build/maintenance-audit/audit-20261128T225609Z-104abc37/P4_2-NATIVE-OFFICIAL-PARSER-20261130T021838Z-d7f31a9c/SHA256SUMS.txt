@@ -1,0 +1,12 @@
+0c03fbdf11726bb93f038f28892394cf38608cc95a6ab1c8be9c5fae2dc66697  ./CHANGED-FILES.txt
+ad2c6adc75bcfc60453a88e1346e39857c0ddcd0e6b9c6f2a8573f167128bb4c  ./P4_2_NATIVE_INPUT_PARSER_REPORT.md
+6afa609e00345b62197a127ef1da5fb297da33159a5ad6a94232d904f6514024  ./commands_and_results.txt
+c1a65b8255ffe98e066daaf128f46bd4bcaa3a2c8a3364d4b4c1d8899b585d60  ./logs/environment.txt
+af12ea5f775da2faf75446571e181a8c808cd26cbe3835bfb6d270c91d5b26ec  ./logs/focused-ctest-coercion-failure.txt
+41feccc0485631ee6367cd5376abf63b989b5fb7e28b5ae1232403343633b8fe  ./logs/focused-ctest.txt
+5002a8015c5d99d31b86abfad590e4cda7f216a3c77cdacb346e59d9a5424e54  ./logs/native-build.txt
+1eed15581bb342b628b539be8b0717b28c264b21c4476de8358b764846638798  ./logs/ordinary-build.txt
+cc49237c41dceeb3eef0cef4d472a4478cb36f92f3895d71e144c3958f161e05  ./logs/p4-1-integrity.txt
+3df1404e5cee545f652301119368fa0803cb2bbcaf6b5fdf7b2bc3555a7aed02  ./logs/pydantic-coercion-probe.txt
+e9e1a4060e97b94557463969ab2d46c9d1396df06713cf13dd9c8c9b1fbbd970  ./logs/repository-state.txt
+900cf30cee227b873fbd5841e0652b2dfeccf94432bb5ff372d6e759ba8c4ea2  ./logs/final-state.txt

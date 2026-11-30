@@ -1,0 +1,56 @@
+P4.5 commands and results
+=========================
+
+Git baseline:
+  git status --short --branch
+  git rev-parse HEAD
+  git log -5 --oneline --decorate
+  git diff --stat
+  git diff
+  HEAD: 5385d94e285148b9dd28543946703342f5c55fda
+  Branch: work/p2-r2-scaling
+
+Evidence verification:
+  P4.1, P4.2, P4.3, P4.4, P3 P1B, P3 SCIP manifests
+  Result: all PASS.
+
+Fresh SCIP build:
+  cmake -S . -B /tmp/cgshop2027-p4-5-fresh-build-20261130 \
+    -DPython3_EXECUTABLE=/private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python \
+    -DCGSHOP_ENABLE_ROOTED_FLOW_SCIP=ON \
+    -DSCIP_ROOT=/tmp/cgshop2027-p4-2-native-parser-sdk-20261130
+  cmake --build /tmp/cgshop2027-p4-5-fresh-build-20261130 -j2
+  Exit status: 0.
+
+Complete CTest:
+  ctest --test-dir /tmp/cgshop2027-p4-5-fresh-build-20261130 --output-on-failure
+  Exit status: 0.
+  Passed: 29; failed: 0; not run: 0.
+
+Ordinary build:
+  cmake -S . -B /tmp/cgshop2027-p4-5-ordinary-build-20261130 \
+    -DPython3_EXECUTABLE=/private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python
+  cmake --build /tmp/cgshop2027-p4-5-ordinary-build-20261130 -j2
+  Exit status: 0.
+
+Direct Python:
+  tests/test_rooted_flow.py: 33/33 PASS.
+  tests/test_rooted_flow_official.py: 9/9 PASS.
+  tests/test_native_decode.py: 5/5 PASS.
+  tests/test_native_pipeline.py: 6/6 PASS.
+  tests/test_p4_5_differential.py: 3 test methods PASS.
+
+Controlled benchmark:
+  /private/tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python \
+    scripts/p4_5_benchmark.py \
+    --native-solver /tmp/cgshop2027-p4-5-fresh-build-20261130/bin/scip_p1b_solver \
+    --output-dir EVIDENCE/benchmark \
+    --repetitions 5 \
+    --solver-repetitions 3
+  Exit status: 0.
+  Tiny-square native median end-to-end: 652.991 ms.
+  Tiny-square native median solve: 52 ms.
+
+Scope:
+  No KONT, Gurobi, Tier0, census, official competition instance,
+  commit or push was run.

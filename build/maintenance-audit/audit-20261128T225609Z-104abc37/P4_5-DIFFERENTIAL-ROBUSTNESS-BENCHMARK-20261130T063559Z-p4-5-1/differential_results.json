@@ -1,0 +1,1640 @@
+[
+  {
+    "decoder_comparison": {
+      "mismatch_count": 0,
+      "status": "PASS"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "tiny-single.instance",
+    "input_provenance": {
+      "input_bytes": 329,
+      "raw_input_sha256": "17978b13a9b1491839e38ea04d22217bcea3599c401ab8ad641ab35cf1b9f6c4"
+    },
+    "model_comparison": {
+      "constraint_count": 10,
+      "fingerprint_native": "N/A",
+      "fingerprint_reference": "N/A",
+      "nonzero_count": 18,
+      "status": "PASS",
+      "variable_count": 5
+    },
+    "official_verifier": {
+      "result": "exit 0",
+      "status": "VALID"
+    },
+    "parser_comparison": {
+      "field_count": "N/A",
+      "mismatch_count": 0,
+      "native_canonical_identity": "tiny-single",
+      "python_canonical_identity": "tiny-single",
+      "status": "PASS"
+    },
+    "serializer_comparison": {
+      "exact_bytes_required": "NO",
+      "semantic_mismatch_count": 0,
+      "status": "PASS"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "mismatch_count": 0,
+      "status": "PASS"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "tiny-square.instance",
+    "input_provenance": {
+      "input_bytes": 329,
+      "raw_input_sha256": "f929eeea170d6b7200d6d71c389e4681d951611c2734348893197033beb03163"
+    },
+    "model_comparison": {
+      "constraint_count": 75,
+      "fingerprint_native": "N/A",
+      "fingerprint_reference": "N/A",
+      "nonzero_count": 202,
+      "status": "PASS",
+      "variable_count": 38
+    },
+    "official_verifier": {
+      "result": "exit 0",
+      "status": "VALID"
+    },
+    "parser_comparison": {
+      "field_count": "N/A",
+      "mismatch_count": 0,
+      "native_canonical_identity": "tiny-square",
+      "python_canonical_identity": "tiny-square",
+      "status": "PASS"
+    },
+    "serializer_comparison": {
+      "exact_bytes_required": "NO",
+      "semantic_mismatch_count": 0,
+      "status": "PASS"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "mismatch_count": 0,
+      "status": "PASS"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "tiny-hole-multicutter.instance",
+    "input_provenance": {
+      "input_bytes": 413,
+      "raw_input_sha256": "39f401f60bdc4228d98b2de860a4b3047cb9ac1db3707478a2020fb04b1185b4"
+    },
+    "model_comparison": {
+      "constraint_count": 380,
+      "fingerprint_native": "N/A",
+      "fingerprint_reference": "N/A",
+      "nonzero_count": 1106,
+      "status": "PASS",
+      "variable_count": 201
+    },
+    "official_verifier": {
+      "result": "exit 0",
+      "status": "VALID"
+    },
+    "parser_comparison": {
+      "field_count": "N/A",
+      "mismatch_count": 0,
+      "native_canonical_identity": "tiny-hole-multicutter",
+      "python_canonical_identity": "tiny-hole-multicutter",
+      "status": "PASS"
+    },
+    "serializer_comparison": {
+      "exact_bytes_required": "NO",
+      "semantic_mismatch_count": 0,
+      "status": "PASS"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "tiny-one",
+    "input_provenance": {
+      "origin": "P3 synthetic cell sets",
+      "raw_input_sha256": "NOT_APPLICABLE"
+    },
+    "model_comparison": {
+      "constraint_count": 10,
+      "nonzero_count": 18,
+      "status": "PASS",
+      "variable_count": 5
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "tiny-line-three",
+    "input_provenance": {
+      "origin": "P3 synthetic cell sets",
+      "raw_input_sha256": "NOT_APPLICABLE"
+    },
+    "model_comparison": {
+      "constraint_count": 47,
+      "nonzero_count": 118,
+      "status": "PASS",
+      "variable_count": 23
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "tiny-square-two",
+    "input_provenance": {
+      "origin": "P3 synthetic cell sets",
+      "raw_input_sha256": "NOT_APPLICABLE"
+    },
+    "model_comparison": {
+      "constraint_count": 75,
+      "nonzero_count": 202,
+      "status": "PASS",
+      "variable_count": 38
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "tiny-square-cross-cutter",
+    "input_provenance": {
+      "origin": "P3 synthetic cell sets",
+      "raw_input_sha256": "NOT_APPLICABLE"
+    },
+    "model_comparison": {
+      "constraint_count": 190,
+      "nonzero_count": 557,
+      "status": "PASS",
+      "variable_count": 101
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "tiny-square-two-robots",
+    "input_provenance": {
+      "origin": "P3 synthetic cell sets",
+      "raw_input_sha256": "NOT_APPLICABLE"
+    },
+    "model_comparison": {
+      "constraint_count": 146,
+      "nonzero_count": 404,
+      "status": "PASS",
+      "variable_count": 75
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-000",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 0
+    },
+    "model_comparison": {
+      "constraint_count": 1312,
+      "mismatch_count": 0,
+      "nonzero_count": 3960,
+      "status": "PASS",
+      "variable_count": 711
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-001",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 1
+    },
+    "model_comparison": {
+      "constraint_count": 406,
+      "mismatch_count": 0,
+      "nonzero_count": 1204,
+      "status": "PASS",
+      "variable_count": 218
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-002",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 2
+    },
+    "model_comparison": {
+      "constraint_count": 559,
+      "mismatch_count": 0,
+      "nonzero_count": 1686,
+      "status": "PASS",
+      "variable_count": 302
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-003",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 3
+    },
+    "model_comparison": {
+      "constraint_count": 2545,
+      "mismatch_count": 0,
+      "nonzero_count": 7704,
+      "status": "PASS",
+      "variable_count": 1390
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-004",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 4
+    },
+    "model_comparison": {
+      "constraint_count": 592,
+      "mismatch_count": 0,
+      "nonzero_count": 1736,
+      "status": "PASS",
+      "variable_count": 315
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-005",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 5
+    },
+    "model_comparison": {
+      "constraint_count": 909,
+      "mismatch_count": 0,
+      "nonzero_count": 2724,
+      "status": "PASS",
+      "variable_count": 495
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-006",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 6
+    },
+    "model_comparison": {
+      "constraint_count": 803,
+      "mismatch_count": 0,
+      "nonzero_count": 2420,
+      "status": "PASS",
+      "variable_count": 435
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-007",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 7
+    },
+    "model_comparison": {
+      "constraint_count": 483,
+      "mismatch_count": 0,
+      "nonzero_count": 1404,
+      "status": "PASS",
+      "variable_count": 256
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-008",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 8
+    },
+    "model_comparison": {
+      "constraint_count": 1167,
+      "mismatch_count": 0,
+      "nonzero_count": 3518,
+      "status": "PASS",
+      "variable_count": 633
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-009",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 9
+    },
+    "model_comparison": {
+      "constraint_count": 6067,
+      "mismatch_count": 0,
+      "nonzero_count": 18596,
+      "status": "PASS",
+      "variable_count": 3339
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-010",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 10
+    },
+    "model_comparison": {
+      "constraint_count": 1209,
+      "mismatch_count": 0,
+      "nonzero_count": 3616,
+      "status": "PASS",
+      "variable_count": 653
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-011",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 11
+    },
+    "model_comparison": {
+      "constraint_count": 1895,
+      "mismatch_count": 0,
+      "nonzero_count": 5764,
+      "status": "PASS",
+      "variable_count": 1035
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-012",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 12
+    },
+    "model_comparison": {
+      "constraint_count": 1846,
+      "mismatch_count": 0,
+      "nonzero_count": 5625,
+      "status": "PASS",
+      "variable_count": 1003
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-013",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 13
+    },
+    "model_comparison": {
+      "constraint_count": 480,
+      "mismatch_count": 0,
+      "nonzero_count": 1415,
+      "status": "PASS",
+      "variable_count": 257
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-014",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 14
+    },
+    "model_comparison": {
+      "constraint_count": 518,
+      "mismatch_count": 0,
+      "nonzero_count": 1536,
+      "status": "PASS",
+      "variable_count": 279
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-015",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 15
+    },
+    "model_comparison": {
+      "constraint_count": 1165,
+      "mismatch_count": 0,
+      "nonzero_count": 3546,
+      "status": "PASS",
+      "variable_count": 633
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-016",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 16
+    },
+    "model_comparison": {
+      "constraint_count": 2941,
+      "mismatch_count": 0,
+      "nonzero_count": 8936,
+      "status": "PASS",
+      "variable_count": 1611
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-017",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 17
+    },
+    "model_comparison": {
+      "constraint_count": 4111,
+      "mismatch_count": 0,
+      "nonzero_count": 12612,
+      "status": "PASS",
+      "variable_count": 2254
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-018",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 18
+    },
+    "model_comparison": {
+      "constraint_count": 878,
+      "mismatch_count": 0,
+      "nonzero_count": 2619,
+      "status": "PASS",
+      "variable_count": 472
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-019",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 19
+    },
+    "model_comparison": {
+      "constraint_count": 774,
+      "mismatch_count": 0,
+      "nonzero_count": 2316,
+      "status": "PASS",
+      "variable_count": 418
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-020",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 20
+    },
+    "model_comparison": {
+      "constraint_count": 2865,
+      "mismatch_count": 0,
+      "nonzero_count": 8730,
+      "status": "PASS",
+      "variable_count": 1570
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-021",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 21
+    },
+    "model_comparison": {
+      "constraint_count": 1367,
+      "mismatch_count": 0,
+      "nonzero_count": 4092,
+      "status": "PASS",
+      "variable_count": 742
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-022",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 22
+    },
+    "model_comparison": {
+      "constraint_count": 2417,
+      "mismatch_count": 0,
+      "nonzero_count": 7394,
+      "status": "PASS",
+      "variable_count": 1323
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-023",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 23
+    },
+    "model_comparison": {
+      "constraint_count": 1627,
+      "mismatch_count": 0,
+      "nonzero_count": 4896,
+      "status": "PASS",
+      "variable_count": 886
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-024",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 24
+    },
+    "model_comparison": {
+      "constraint_count": 559,
+      "mismatch_count": 0,
+      "nonzero_count": 1670,
+      "status": "PASS",
+      "variable_count": 302
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-025",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 25
+    },
+    "model_comparison": {
+      "constraint_count": 2878,
+      "mismatch_count": 0,
+      "nonzero_count": 8754,
+      "status": "PASS",
+      "variable_count": 1570
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-026",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 26
+    },
+    "model_comparison": {
+      "constraint_count": 1732,
+      "mismatch_count": 0,
+      "nonzero_count": 5252,
+      "status": "PASS",
+      "variable_count": 950
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-027",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 27
+    },
+    "model_comparison": {
+      "constraint_count": 3456,
+      "mismatch_count": 0,
+      "nonzero_count": 10548,
+      "status": "PASS",
+      "variable_count": 1899
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-028",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 28
+    },
+    "model_comparison": {
+      "constraint_count": 1953,
+      "mismatch_count": 0,
+      "nonzero_count": 5910,
+      "status": "PASS",
+      "variable_count": 1066
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-029",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 29
+    },
+    "model_comparison": {
+      "constraint_count": 2750,
+      "mismatch_count": 0,
+      "nonzero_count": 8360,
+      "status": "PASS",
+      "variable_count": 1503
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-030",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 30
+    },
+    "model_comparison": {
+      "constraint_count": 1220,
+      "mismatch_count": 0,
+      "nonzero_count": 3627,
+      "status": "PASS",
+      "variable_count": 653
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-031",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 31
+    },
+    "model_comparison": {
+      "constraint_count": 56,
+      "mismatch_count": 0,
+      "nonzero_count": 136,
+      "status": "PASS",
+      "variable_count": 27
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-032",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 32
+    },
+    "model_comparison": {
+      "constraint_count": 1516,
+      "mismatch_count": 0,
+      "nonzero_count": 4588,
+      "status": "PASS",
+      "variable_count": 819
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-033",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 33
+    },
+    "model_comparison": {
+      "constraint_count": 689,
+      "mismatch_count": 0,
+      "nonzero_count": 2080,
+      "status": "PASS",
+      "variable_count": 374
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-034",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 34
+    },
+    "model_comparison": {
+      "constraint_count": 412,
+      "mismatch_count": 0,
+      "nonzero_count": 1200,
+      "status": "PASS",
+      "variable_count": 219
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-035",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 35
+    },
+    "model_comparison": {
+      "constraint_count": 1099,
+      "mismatch_count": 0,
+      "nonzero_count": 3303,
+      "status": "PASS",
+      "variable_count": 593
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-036",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 36
+    },
+    "model_comparison": {
+      "constraint_count": 254,
+      "mismatch_count": 0,
+      "nonzero_count": 733,
+      "status": "PASS",
+      "variable_count": 134
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-037",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 37
+    },
+    "model_comparison": {
+      "constraint_count": 1801,
+      "mismatch_count": 0,
+      "nonzero_count": 5444,
+      "status": "PASS",
+      "variable_count": 981
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-038",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 38
+    },
+    "model_comparison": {
+      "constraint_count": 1416,
+      "mismatch_count": 0,
+      "nonzero_count": 4336,
+      "status": "PASS",
+      "variable_count": 771
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-039",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 39
+    },
+    "model_comparison": {
+      "constraint_count": 961,
+      "mismatch_count": 0,
+      "nonzero_count": 2920,
+      "status": "PASS",
+      "variable_count": 524
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-040",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 40
+    },
+    "model_comparison": {
+      "constraint_count": 3460,
+      "mismatch_count": 0,
+      "nonzero_count": 10608,
+      "status": "PASS",
+      "variable_count": 1899
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-041",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 41
+    },
+    "model_comparison": {
+      "constraint_count": 411,
+      "mismatch_count": 0,
+      "nonzero_count": 1218,
+      "status": "PASS",
+      "variable_count": 219
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-042",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 42
+    },
+    "model_comparison": {
+      "constraint_count": 405,
+      "mismatch_count": 0,
+      "nonzero_count": 1202,
+      "status": "PASS",
+      "variable_count": 218
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-043",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 43
+    },
+    "model_comparison": {
+      "constraint_count": 8304,
+      "mismatch_count": 0,
+      "nonzero_count": 25434,
+      "status": "PASS",
+      "variable_count": 4576
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-044",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 44
+    },
+    "model_comparison": {
+      "constraint_count": 3103,
+      "mismatch_count": 0,
+      "nonzero_count": 9464,
+      "status": "PASS",
+      "variable_count": 1701
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-045",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 45
+    },
+    "model_comparison": {
+      "constraint_count": 10036,
+      "mismatch_count": 0,
+      "nonzero_count": 30903,
+      "status": "PASS",
+      "variable_count": 5530
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-046",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 46
+    },
+    "model_comparison": {
+      "constraint_count": 2387,
+      "mismatch_count": 0,
+      "nonzero_count": 7336,
+      "status": "PASS",
+      "variable_count": 1305
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-047",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 47
+    },
+    "model_comparison": {
+      "constraint_count": 3490,
+      "mismatch_count": 0,
+      "nonzero_count": 10647,
+      "status": "PASS",
+      "variable_count": 1912
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-048",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 48
+    },
+    "model_comparison": {
+      "constraint_count": 456,
+      "mismatch_count": 0,
+      "nonzero_count": 1371,
+      "status": "PASS",
+      "variable_count": 248
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  {
+    "decoder_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "detailed_mismatches": [],
+    "fixture_id": "p45-generated-049",
+    "input_provenance": {
+      "origin": "P4.5 deterministic synthetic generator",
+      "raw_input_sha256": "NOT_APPLICABLE",
+      "synthetic_seed": 49
+    },
+    "model_comparison": {
+      "constraint_count": 322,
+      "mismatch_count": 0,
+      "nonzero_count": 940,
+      "status": "PASS",
+      "variable_count": 171
+    },
+    "official_verifier": {
+      "status": "NOT_APPLICABLE"
+    },
+    "parser_comparison": {
+      "status": "NOT_APPLICABLE"
+    },
+    "serializer_comparison": {
+      "status": "NOT_APPLICABLE"
+    }
+  }
+]

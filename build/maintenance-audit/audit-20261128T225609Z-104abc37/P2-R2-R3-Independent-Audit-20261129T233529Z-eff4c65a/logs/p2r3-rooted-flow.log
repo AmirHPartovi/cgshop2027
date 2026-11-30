@@ -1,0 +1,28 @@
+$ PYTHONDONTWRITEBYTECODE=1 /tmp/cgshop2027-p2r3-venv-eff4c65a/bin/python tests/test_rooted_flow.py -v
+test_all_two_vertex_binary_general_counts (__main__.A1AndTinyExhaustiveTests.test_all_two_vertex_binary_general_counts) ... ok
+test_canonical_250_records_reconcile (__main__.A1AndTinyExhaustiveTests.test_canonical_250_records_reconcile) ... ok
+test_TEST_DECODER_REPEATED_MULTIPLICITY (__main__.DecoderAndVerifierTests.test_TEST_DECODER_REPEATED_MULTIPLICITY) ... ok
+test_disconnected_component_rejected (__main__.DecoderAndVerifierTests.test_disconnected_component_rejected) ... ok
+test_repeated_multiplicity_duplicated_occurrence_rejected (__main__.DecoderAndVerifierTests.test_repeated_multiplicity_duplicated_occurrence_rejected) ... ok
+test_repeated_multiplicity_omitted_occurrence_rejected (__main__.DecoderAndVerifierTests.test_repeated_multiplicity_omitted_occurrence_rejected) ... ok
+test_stationary_decoder_general_and_binary (__main__.DecoderAndVerifierTests.test_stationary_decoder_general_and_binary) ... ok
+test_two_vertex_cycle_decoder (__main__.DecoderAndVerifierTests.test_two_vertex_cycle_decoder) ... ok
+test_adjacency_matches_full_scan_and_partitions_arcs (__main__.GraphConstructionTests.test_adjacency_matches_full_scan_and_partitions_arcs) ... ok
+test_adjacency_order_is_deterministic (__main__.GraphConstructionTests.test_adjacency_order_is_deterministic) ... ok
+test_direct_coverage_matches_exhaustive_oracle (__main__.GraphConstructionTests.test_direct_coverage_matches_exhaustive_oracle) ... ok
+test_preoptimization_graph_and_model_fingerprints (__main__.GraphConstructionTests.test_preoptimization_graph_and_model_fingerprints) ... ok
+test_vertex_queries_do_not_rescan_the_arc_sequence (__main__.GraphConstructionTests.test_vertex_queries_do_not_rescan_the_arc_sequence) ... ok
+test_TEST_BIN_UPPER_BOUND_SATURATED (__main__.IrAndBuilderTests.test_TEST_BIN_UPPER_BOUND_SATURATED) ... ok
+test_TEST_BIN_Z_SATURATED (__main__.IrAndBuilderTests.test_TEST_BIN_Z_SATURATED) ... ok
+test_bin_upper_bound_nonsaturated (__main__.IrAndBuilderTests.test_bin_upper_bound_nonsaturated) ... ok
+test_bin_zero_boundary (__main__.IrAndBuilderTests.test_bin_zero_boundary) ... ok
+test_ir_validation_and_determinism (__main__.IrAndBuilderTests.test_ir_validation_and_determinism) ... ok
+test_missing_variable_rejection (__main__.IrAndBuilderTests.test_missing_variable_rejection) ... ok
+test_two_vertex_model_has_no_a1_mismatch (__main__.IrAndBuilderTests.test_two_vertex_model_has_no_a1_mismatch) ... ok
+test_zero_arc_one_robot_general_and_binary (__main__.IrAndBuilderTests.test_zero_arc_one_robot_general_and_binary) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.110s
+
+OK
+exit_code=0

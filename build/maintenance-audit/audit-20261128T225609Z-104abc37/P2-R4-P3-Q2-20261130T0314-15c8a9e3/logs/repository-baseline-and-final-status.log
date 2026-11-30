@@ -1,0 +1,236 @@
+Starting milestone checkpoint: expected dirty worktree preserved from P2-R2/P2-R3.
+
+P2 worktree initial identity recorded at start:
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling
+work/p2-r2-scaling
+5385d94e285148b9dd28543946703342f5c55fda
+
+Final P2 worktree status:
+ M tests/CMakeLists.txt
+ M tests/test_rooted_flow.py
+ M tools/rooted_flow/__init__.py
+ M tools/rooted_flow/decoder.py
+ M tools/rooted_flow/graph.py
+ M tools/rooted_flow/pyutils_adapter.py
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/A5-03-P2-R2-Graph-Scaling-20261129T231500Z-5842bb38/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/
+?? build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R4-P3-Q2-20261130T0314-15c8a9e3/
+?? tests/test_rooted_flow_official.py
+?? tools/rooted_flow/NUMERICAL_NORMALIZATION.md
+?? tools/rooted_flow/normalization.py
+
+Recent history:
+5385d94 kont
+06bd8db data a5
+2c293ce a4 audit
+4b02590 audit: Add A3 Pilot audit files and related test scripts
+1fddbdd audit: add maintenance audit for instance census
+
+Original main worktree read-only check:
+main
+5385d94e285148b9dd28543946703342f5c55fda
+
+Existing integration worktree read-only check:
+amirhosseinpartovi06-blip-prompt-7-integration
+f43b30f986f5ac1e87e6b561aa2f7c60f3d3f665
+D  .DS_Store
+D  .cache/clangd/index/AnchorCoverAlgorithm.cpp.28A12332E646C48E.idx
+D  .cache/clangd/index/AnchorCoverAlgorithm.cpp.42357AC2274A75F6.idx
+D  .cache/clangd/index/AnchorCoverAlgorithm.h.0058BCB7AFF98FE9.idx
+D  .cache/clangd/index/AnchorCoverAlgorithm.h.7342E7A3FC487BB4.idx
+D  .cache/clangd/index/BalancedGreedyRouteAlgorithm.cpp.884A8F49CB17440D.idx
+D  .cache/clangd/index/BalancedGreedyRouteAlgorithm.cpp.8E5AE1193EF39E84.idx
+D  .cache/clangd/index/BalancedGreedyRouteAlgorithm.h.2E5FD02B31FB6B71.idx
+D  .cache/clangd/index/BalancedGreedyRouteAlgorithm.h.D30CA116C5ABFD71.idx
+D  .cache/clangd/index/BaseAlgorithm.cpp.1382380573543D34.idx
+D  .cache/clangd/index/BaseAlgorithm.cpp.32E3FE60429DA853.idx
+D  .cache/clangd/index/BaseAlgorithm.h.35A23B4CA10B5A3A.idx
+D  .cache/clangd/index/BaseAlgorithm.h.BD0BC094007743FD.idx
+D  .cache/clangd/index/BoustrophedonAlgorithm.cpp.28D418104BD44D79.idx
+D  .cache/clangd/index/BoustrophedonAlgorithm.cpp.C2B79DC8CEF483E4.idx
+D  .cache/clangd/index/BoustrophedonAlgorithm.h.515077C4DA381302.idx
+D  .cache/clangd/index/BoustrophedonAlgorithm.h.74450533901CF6BA.idx
+D  .cache/clangd/index/ColumnGenerationAlgorithm.cpp.A884190087345810.idx
+D  .cache/clangd/index/ColumnGenerationAlgorithm.cpp.E6C0ED011991DD8C.idx
+D  .cache/clangd/index/ColumnGenerationAlgorithm.h.6EAD6B411A0AB68C.idx
+D  .cache/clangd/index/ColumnGenerationAlgorithm.h.E299AA5FE6FAE837.idx
+D  .cache/clangd/index/FredericksonSplitAlgorithm.cpp.19D6AD8218A8C832.idx
+D  .cache/clangd/index/FredericksonSplitAlgorithm.cpp.7FF46F78D85638A8.idx
+D  .cache/clangd/index/FredericksonSplitAlgorithm.h.7C1D6291E65A30A9.idx
+D  .cache/clangd/index/FredericksonSplitAlgorithm.h.9591EC9B5E297C29.idx
+D  .cache/clangd/index/GeometryUtils.cpp.7FEFAFED8504A991.idx
+D  .cache/clangd/index/GeometryUtils.cpp.C5EA434A39523651.idx
+D  .cache/clangd/index/GeometryUtils.h.B0DDAD19004DEA03.idx
+D  .cache/clangd/index/GeometryUtils.h.BB68DDBD14DF04E9.idx
+D  .cache/clangd/index/HybridSolver.cpp.5B06645C9062661A.idx
+D  .cache/clangd/index/HybridSolver.cpp.8C9F1F896A6F594F.idx
+D  .cache/clangd/index/HybridSolver.h.2B154DF6F64684D9.idx
+D  .cache/clangd/index/HybridSolver.h.C24B78E11DC458B9.idx
+D  .cache/clangd/index/IlpAlgorithm.cpp.96059D1DA70D02B1.idx
+D  .cache/clangd/index/IlpAlgorithm.cpp.D9DE81E57776F86B.idx
+D  .cache/clangd/index/IlpAlgorithm.h.4FEC037A3D1F25D5.idx
+D  .cache/clangd/index/IlpAlgorithm.h.8146DA6B55321BD8.idx
+D  .cache/clangd/index/InstanceReader.cpp.282B52DE7DC13109.idx
+D  .cache/clangd/index/InstanceReader.cpp.CF3A6D71B626C3E4.idx
+D  .cache/clangd/index/InstanceReader.h.164B083E85298EDC.idx
+D  .cache/clangd/index/InstanceReader.h.2B0560DE70FFA863.idx
+D  .cache/clangd/index/Json.h.BB4C05A620090297.idx
+D  .cache/clangd/index/Json.h.E4CC875FB7016D2F.idx
+D  .cache/clangd/index/LnsMultiCutterAlgorithm.cpp.764E771994F5B343.idx
+D  .cache/clangd/index/LnsMultiCutterAlgorithm.cpp.90EFFEAE3CE1AE47.idx
+D  .cache/clangd/index/LnsMultiCutterAlgorithm.h.B71A50074EB8C661.idx
+D  .cache/clangd/index/LnsMultiCutterAlgorithm.h.DCD60DC71F3F7923.idx
+D  .cache/clangd/index/LocalSearch.cpp.5F2F1434AE0BF73A.idx
+D  .cache/clangd/index/LocalSearch.cpp.B3416DB4D1621E04.idx
+D  .cache/clangd/index/LocalSearch.h.ACC3D71BBA5DEA84.idx
+D  .cache/clangd/index/LocalSearch.h.BD0D66CCC3E9143B.idx
+D  .cache/clangd/index/Logger.cpp.5ED819A33E98602F.idx
+D  .cache/clangd/index/Logger.cpp.F12039F14839509A.idx
+D  .cache/clangd/index/Logger.h.09FAC91DCC77EA76.idx
+D  .cache/clangd/index/Logger.h.AB2C9E909CB74B39.idx
+D  .cache/clangd/index/MstcAlgorithm.cpp.4D4508AB41B7A1C3.idx
+D  .cache/clangd/index/MstcAlgorithm.cpp.8CF822A4FF311A61.idx
+D  .cache/clangd/index/MstcAlgorithm.h.A71344962B5D9BF4.idx
+D  .cache/clangd/index/MstcAlgorithm.h.DDC9C8CFBADB2FF5.idx
+D  .cache/clangd/index/PartitioningAlgorithm.cpp.3E6505F776FB7CD7.idx
+D  .cache/clangd/index/PartitioningAlgorithm.cpp.51B308920A0E8716.idx
+D  .cache/clangd/index/PartitioningAlgorithm.h.7D253767C12C44F0.idx
+D  .cache/clangd/index/PartitioningAlgorithm.h.D5BD58503240BA68.idx
+D  .cache/clangd/index/Point.cpp.A634E192EFC0B023.idx
+D  .cache/clangd/index/Point.cpp.B61017F249EEC7AD.idx
+D  .cache/clangd/index/Point.h.250BB1D84FBBA3FB.idx
+D  .cache/clangd/index/Point.h.9D730868B1DA0467.idx
+D  .cache/clangd/index/Polyomino.cpp.72D29BAE396E1D94.idx
+D  .cache/clangd/index/Polyomino.cpp.BD74A4A7852C401C.idx
+D  .cache/clangd/index/Polyomino.h.A644C1432429B56F.idx
+D  .cache/clangd/index/Polyomino.h.CA1C5CD1559F916C.idx
+D  .cache/clangd/index/Problem.cpp.1D46D7D01858AA3B.idx
+D  .cache/clangd/index/Problem.cpp.34278E786838BF7B.idx
+D  .cache/clangd/index/Problem.h.C363C9F25A9AA015.idx
+D  .cache/clangd/index/Problem.h.C91FC78402128792.idx
+D  .cache/clangd/index/RegionPartitionAssignAlgorithm.cpp.38B556D1EA49AFAB.idx
+D  .cache/clangd/index/RegionPartitionAssignAlgorithm.cpp.5C7153072265164C.idx
+D  .cache/clangd/index/RegionPartitionAssignAlgorithm.h.EBA0024901A79925.idx
+D  .cache/clangd/index/RegionPartitionAssignAlgorithm.h.F751EBA3D80580D8.idx
+D  .cache/clangd/index/Solution.cpp.2D4BF92BF351DFA5.idx
+D  .cache/clangd/index/Solution.cpp.F57F2D4CBE822F9B.idx
+D  .cache/clangd/index/Solution.h.655F3A275323E928.idx
+D  .cache/clangd/index/Solution.h.DBC58633AD0119BF.idx
+D  .cache/clangd/index/SolutionWriter.cpp.2FAB1468880B009C.idx
+D  .cache/clangd/index/SolutionWriter.cpp.8DFD3ED05ACA19D8.idx
+D  .cache/clangd/index/SolutionWriter.h.8BB3E19C475A6026.idx
+D  .cache/clangd/index/SolutionWriter.h.9EBDFE2D3382D622.idx
+D  .cache/clangd/index/StcAlgorithm.cpp.30C36FEEEB43A542.idx
+D  .cache/clangd/index/StcAlgorithm.cpp.7DCC1330E229BE8B.idx
+D  .cache/clangd/index/StcAlgorithm.h.399D2E108B6C6E90.idx
+D  .cache/clangd/index/StcAlgorithm.h.582E312A54271856.idx
+D  .cache/clangd/index/StripAlgorithm.cpp.62FBB3E623549A75.idx
+D  .cache/clangd/index/StripAlgorithm.cpp.D8FDE70CAA5A53F3.idx
+D  .cache/clangd/index/StripAlgorithm.h.445F6ECFE3848710.idx
+D  .cache/clangd/index/StripAlgorithm.h.F005C94C53052336.idx
+D  .cache/clangd/index/TourConstruction.cpp.CFA39296B75209B3.idx
+D  .cache/clangd/index/TourConstruction.cpp.D39C4A236E77121E.idx
+D  .cache/clangd/index/TourConstruction.h.602FDA3343D80151.idx
+D  .cache/clangd/index/TourConstruction.h.81FFDD9F2182C335.idx
+D  .cache/clangd/index/TspCovAlgorithm.cpp.21217A2AEF9153F4.idx
+D  .cache/clangd/index/TspCovAlgorithm.cpp.7ECC9514B023A33F.idx
+D  .cache/clangd/index/TspCovAlgorithm.h.AC93880C9CA70C52.idx
+D  .cache/clangd/index/TspCovAlgorithm.h.FFC2B039C626F632.idx
+D  .cache/clangd/index/main.cpp.021C382E5F2D8574.idx
+D  .cache/clangd/index/main.cpp.CE3A9352EB66C945.idx
+D  .cache/clangd/index/test_algorithms.cpp.6BC2367811EEBE40.idx
+D  .cache/clangd/index/test_algorithms.cpp.D536DDC935A0145B.idx
+D  .cache/clangd/index/test_geometry.cpp.0A95CE2AA531AEC4.idx
+D  .cache/clangd/index/test_geometry.cpp.E1ABF4D912B1B39B.idx
+D  .cache/clangd/index/test_io.cpp.4D610076F8317220.idx
+D  .cache/clangd/index/test_io.cpp.87D6519E75AD8B75.idx
+ M .gitignore
+ M CMakeLists.txt
+ M README.md
+ M config/auto_policy.json
+ M config/default.json
+ M config/instance_profiler.json
+D  data/.DS_Store
+ M data/test/README.md
+ M docs/architecture.md
+ M docs/architecture/algorithm-registration-map.md
+ M docs/architecture/architecture-evidence.md
+ M docs/architecture/function-call-graph.mmd
+ M docs/architecture/module-dependency-graph.mmd
+ M docs/architecture/repository-map.md
+ M docs/architecture/solver-execution-flow.mmd
+ M docs/geometry-performance.md
+ M docs/ilp-analysis.md
+ M docs/results.md
+ M scripts/auto_solve.py
+ M scripts/benchmark.py
+ M scripts/profile_instances.py
+ M scripts/reference_comparison.py
+ M scripts/run_paper_algorithms.py
+ M scripts/runtime_config.py
+ M scripts/solve_all.py
+ M scripts/solver_policy.py
+D  src/.DS_Store
+ D src/algorithms/AnchorCoverAlgorithm.cpp
+ D src/algorithms/AnchorCoverAlgorithm.h
+ D src/algorithms/BalancedGreedyRouteAlgorithm.cpp
+ D src/algorithms/BalancedGreedyRouteAlgorithm.h
+ D src/algorithms/ColumnGenerationAlgorithm.cpp
+ D src/algorithms/ColumnGenerationAlgorithm.h
+ M src/algorithms/HybridSolver.cpp
+ D src/algorithms/IlpAlgorithm.cpp
+ D src/algorithms/IlpAlgorithm.h
+ D src/algorithms/LnsMultiCutterAlgorithm.cpp
+ D src/algorithms/LnsMultiCutterAlgorithm.h
+ D src/algorithms/LocalSearch.cpp
+ D src/algorithms/LocalSearch.h
+ D src/algorithms/StripAlgorithm.cpp
+ D src/algorithms/StripAlgorithm.h
+ M src/algorithms/TourConstruction.cpp
+ M src/algorithms/TourConstruction.h
+ M src/core/RuntimeConfig.cpp
+ M src/core/RuntimeConfig.h
+ M src/main.cpp
+ M tests/fixtures/profiler/thresholds.json
+ M tests/test_algorithms.cpp
+ M tests/test_auto_solve_cli.py
+ M tests/test_benchmark_cli.py
+ M tests/test_benchmark_reports.py
+ M tests/test_benchmark_resources.py
+ M tests/test_instance_profiler.py
+ M tests/test_reference_comparison.py
+ M tests/test_runtime_config_cli.py
+ M tests/test_solver_policy.py
+ M tests/test_visualization.py
+?? config/modes.json
+?? docs/benchmark-protocol.md
+?? docs/decomposition.md
+?? docs/ip-kont-formulation.md
+?? src/algorithms/ConnectedGrowthAlgorithm.cpp
+?? src/algorithms/ConnectedGrowthAlgorithm.h
+?? src/algorithms/DecomposeSolver.cpp
+?? src/algorithms/DecomposeSolver.h
+
+Pre-existing evidence directory:
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/P2-R2-INDEPENDENT-AUDIT-REPORT.md
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/P2-R3-OFFICIAL-VERIFIER-REPORT.md
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/SHA256SUMS
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/SHA256SUMS.sha256
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/final-state.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/final-worktree-check.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r2-ctest-configure.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r2-ctest.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r2-focused.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r2-independent-oracles-retry.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r2-independent-oracles.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r2-integrity-audit.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r3-ctest-configure.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r3-ctest.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r3-official-verifier.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/logs/p2r3-rooted-flow.log
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/metadata/canonical-fixture.json
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/metadata/changed-files.tsv
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/metadata/official-instance-checker-source.txt
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/metadata/official-pyutils-interface.txt
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/metadata/p2r3-cmake-build-path.txt
+/Users/amirpartovi/Desktop/Codes/cgshop2027-p2-r2-scaling/build/maintenance-audit/audit-20261128T225609Z-104abc37/P2-R2-R3-Independent-Audit-20261129T233529Z-eff4c65a/metadata/validation-environment.txt

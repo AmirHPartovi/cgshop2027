@@ -1,0 +1,4 @@
+$ python3 <corrected bounded coverage/adjacency/Euler audit script>
+250 deterministic randomized bounded graph/coverage oracle cases passed
+branching cycles + repeated arcs consumed exactly; empty route valid
+exit_code=0

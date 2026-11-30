@@ -1,0 +1,6 @@
+$ python3 <bounded coverage/adjacency/Euler audit script>
+  File "<stdin>", line 19
+    assert graph.coverage == expected
+    ^
+SyntaxError: invalid syntax
+exit_code=1

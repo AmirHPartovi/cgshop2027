@@ -1,0 +1,7 @@
+test_name,failure_stage,injected_condition,expected_behavior,observed_behavior,exit_status,final_output_published,existing_file_preserved,temporary_artifacts_safe,result,log_path
+missing_input,input,missing instance file,stop before native solver; no output,"stage=input diagnostic, exit 10",10,NO,NOT_APPLICABLE,PASS,PASS,python-pipeline-robustness-tests.txt
+existing_output_collision,publication,destination already exists,preserve existing bytes; staged solution retained,"stage=publication, existing sentinel unchanged",N/A,NO,PASS,PASS,PASS,python-pipeline-robustness-tests.txt
+solver_process_timeout,solve,0.0001 second process timeout,stop before normalization,"process timed out, no output",11,NO,PASS,PASS,PASS,python-pipeline-robustness-tests.txt
+verifier_process_timeout,official_verifier,0.0001 second verifier timeout,no final publication,"process timed out, no output",15,NO,PASS,PASS,PASS,python-pipeline-robustness-tests.txt
+reused_run_id,input,same caller run-id reused in work directory,reject reused run directory,could not create isolated run directory,10,NO,PASS,PASS,PASS,python-pipeline-robustness-tests.txt
+corrupt_accepted_handoff,handoff/decoding,unsupported contract envelope,"native handoff rejection, no output",native decoder rejected envelope,2,NO,PASS,PASS,PASS,python-pipeline-robustness-tests.txt

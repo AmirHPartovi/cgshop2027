@@ -1,6 +1,9 @@
 cmake_minimum_required(VERSION 3.16)
 project(cgshop2027_solver LANGUAGES CXX)
 
+option(CGSHOP_ENABLE_ROOTED_FLOW_SCIP "Enable the optional native SCIP rooted-flow backend" OFF)
+set(SCIP_ROOT "" CACHE PATH "Path to an official SCIP SDK installation")
+
 find_program(KONT_CMD_EXECUTABLE
     NAMES kont_cmd
     PATHS /Applications/kont72/bin
@@ -72,6 +75,76 @@ endif()
 
 add_executable(solver src/main.cpp)
 target_link_libraries(solver PRIVATE cgshop_core)
+
+if(CGSHOP_ENABLE_ROOTED_FLOW_SCIP)
+    if(NOT SCIP_ROOT)
+        message(FATAL_ERROR "CGSHOP_ENABLE_ROOTED_FLOW_SCIP requires SCIP_ROOT")
+    endif()
+    if(NOT EXISTS "${SCIP_ROOT}/include/scip/scip.h")
+        message(FATAL_ERROR "SCIP SDK headers not found under SCIP_ROOT=${SCIP_ROOT}")
+    endif()
+
+    set(SCIP_LIBRARY "${SCIP_ROOT}/lib/libscip.10.1.0.dylib")
+    set(SCIP_GMP_LIBRARY "${SCIP_ROOT}/lib/libgmp.10.dylib")
+    set(SCIP_GMPXX_LIBRARY "${SCIP_ROOT}/lib/libgmpxx.4.dylib")
+    set(SCIP_MPFR_LIBRARY "${SCIP_ROOT}/lib/libmpfr.6.dylib")
+    set(SCIP_TBB_LIBRARY "${SCIP_ROOT}/lib/libtbb.12.dylib")
+    foreach(SCIP_DEPENDENCY
+        "${SCIP_LIBRARY}"
+        "${SCIP_GMP_LIBRARY}"
+        "${SCIP_GMPXX_LIBRARY}"
+        "${SCIP_MPFR_LIBRARY}"
+        "${SCIP_TBB_LIBRARY}"
+    )
+        if(NOT EXISTS "${SCIP_DEPENDENCY}")
+            message(FATAL_ERROR "SCIP SDK dependency not found: ${SCIP_DEPENDENCY}")
+        endif()
+    endforeach()
+
+    add_library(rooted_flow_scip
+        src/solvers/scip/Json.cpp
+        src/solvers/scip/LinearModel.cpp
+        src/solvers/scip/RootedFlowBuilder.cpp
+        src/solvers/scip/RootedFlowDecoder.cpp
+        src/solvers/scip/OfficialSolutionSerializer.cpp
+        src/solvers/scip/OfficialInput.cpp
+        src/solvers/scip/ScipBackend.cpp
+    )
+    target_include_directories(rooted_flow_scip
+        PUBLIC
+            ${CMAKE_CURRENT_SOURCE_DIR}/src
+            ${SCIP_ROOT}/include
+    )
+    if(NOT MSVC)
+        target_compile_options(rooted_flow_scip PRIVATE -Wno-unused-parameter)
+    endif()
+    target_link_libraries(rooted_flow_scip PUBLIC
+        "${SCIP_LIBRARY}"
+        "${SCIP_GMP_LIBRARY}"
+        "${SCIP_GMPXX_LIBRARY}"
+        "${SCIP_MPFR_LIBRARY}"
+        "${SCIP_TBB_LIBRARY}"
+    )
+    if(APPLE)
+        set_target_properties(rooted_flow_scip PROPERTIES
+            BUILD_RPATH "${SCIP_ROOT}/lib"
+            INSTALL_RPATH "@loader_path"
+        )
+    endif()
+
+    add_executable(scip_ir_solver src/solvers/scip/scip_ir_solver.cpp)
+    target_link_libraries(scip_ir_solver PRIVATE rooted_flow_scip)
+    add_executable(scip_p1b_solver src/solvers/scip/scip_p1b_solver.cpp)
+    target_link_libraries(scip_p1b_solver PRIVATE rooted_flow_scip)
+    if(APPLE)
+        set_target_properties(scip_ir_solver PROPERTIES
+            BUILD_RPATH "${SCIP_ROOT}/lib"
+        )
+        set_target_properties(scip_p1b_solver PROPERTIES
+            BUILD_RPATH "${SCIP_ROOT}/lib"
+        )
+    endif()
+endif()
 
 enable_testing()
 add_subdirectory(tests)

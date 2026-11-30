@@ -1,0 +1,19 @@
+New or modified files for the native SCIP integration:
+CMakeLists.txt
+tests/CMakeLists.txt
+tests/test_rooted_flow.py
+tools/rooted_flow/__init__.py
+tools/rooted_flow/decoder.py
+tools/rooted_flow/graph.py
+tools/rooted_flow/pyutils_adapter.py
+src/solvers/scip/Json.cpp
+src/solvers/scip/Json.h
+src/solvers/scip/LinearModel.cpp
+src/solvers/scip/LinearModel.h
+src/solvers/scip/ScipBackend.cpp
+src/solvers/scip/ScipBackend.h
+src/solvers/scip/scip_ir_solver.cpp
+tests/test_scip_backend.cpp
+tools/rooted_flow/export_ir_json.py
+tools/rooted_flow/validate_scip_result.py
+No commit or push performed.

@@ -1,0 +1,67 @@
+[  3%] Building CXX object CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/Json.cpp.o
+[  3%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/Point.cpp.o
+[  5%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/Polyomino.cpp.o
+[  7%] Building CXX object CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/LinearModel.cpp.o
+[  8%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/GeometryUtils.cpp.o
+[ 10%] Building CXX object CMakeFiles/rooted_flow_scip.dir/src/solvers/scip/ScipBackend.cpp.o
+[ 12%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/Problem.cpp.o
+[ 14%] Linking CXX static library librooted_flow_scip.a
+[ 16%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/Solution.cpp.o
+[ 16%] Built target rooted_flow_scip
+[ 17%] Building CXX object CMakeFiles/scip_ir_solver.dir/src/solvers/scip/scip_ir_solver.cpp.o
+[ 19%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/SolverResult.cpp.o
+[ 21%] Linking CXX executable bin/scip_ir_solver
+[ 21%] Built target scip_ir_solver
+[ 23%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/RuntimeConfig.cpp.o
+[ 25%] Building CXX object CMakeFiles/cgshop_core.dir/src/core/ExecutionControl.cpp.o
+[ 26%] Building CXX object tests/CMakeFiles/test_scip_backend.dir/test_scip_backend.cpp.o
+[ 28%] Building CXX object CMakeFiles/cgshop_core.dir/src/io/InstanceReader.cpp.o
+[ 30%] Linking CXX executable ../bin/test_scip_backend
+[ 30%] Built target test_scip_backend
+[ 32%] Building CXX object CMakeFiles/cgshop_core.dir/src/io/SolutionReader.cpp.o
+[ 33%] Building CXX object CMakeFiles/cgshop_core.dir/src/io/SolutionWriter.cpp.o
+[ 35%] Building CXX object CMakeFiles/cgshop_core.dir/src/utils/Logger.cpp.o
+[ 37%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/BaseAlgorithm.cpp.o
+[ 39%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/TourConstruction.cpp.o
+[ 41%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/StripAlgorithm.cpp.o
+[ 42%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/PartitioningAlgorithm.cpp.o
+[ 44%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/LocalSearch.cpp.o
+[ 46%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/AnchorCoverAlgorithm.cpp.o
+[ 48%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/BalancedGreedyRouteAlgorithm.cpp.o
+[ 50%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/BoustrophedonAlgorithm.cpp.o
+[ 51%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/StcAlgorithm.cpp.o
+[ 53%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/TspCovAlgorithm.cpp.o
+[ 55%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/FredericksonSplitAlgorithm.cpp.o
+[ 57%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/MstcAlgorithm.cpp.o
+[ 58%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/RegionPartitionAssignAlgorithm.cpp.o
+[ 60%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/IlpAlgorithm.cpp.o
+[ 62%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/ColumnGenerationAlgorithm.cpp.o
+[ 64%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/LnsMultiCutterAlgorithm.cpp.o
+[ 66%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/HybridSolver.cpp.o
+[ 67%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/RegionPartitioner.cpp.o
+[ 69%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/LocalSubproblemSolver.cpp.o
+[ 71%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/MergeSolver.cpp.o
+[ 73%] Building CXX object CMakeFiles/cgshop_core.dir/src/algorithms/DecomposeSolver.cpp.o
+[ 75%] Linking CXX static library libcgshop_core.a
+[ 75%] Built target cgshop_core
+[ 78%] Building CXX object CMakeFiles/solver.dir/src/main.cpp.o
+[ 78%] Building CXX object tests/CMakeFiles/test_geometry.dir/test_geometry.cpp.o
+[ 80%] Linking CXX executable ../bin/test_geometry
+[ 80%] Built target test_geometry
+[ 82%] Building CXX object tests/CMakeFiles/test_algorithms.dir/test_algorithms.cpp.o
+[ 83%] Linking CXX executable bin/solver
+[ 83%] Built target solver
+[ 85%] Building CXX object tests/CMakeFiles/test_io.dir/test_io.cpp.o
+[ 87%] Linking CXX executable ../bin/test_algorithms
+[ 87%] Built target test_algorithms
+[ 89%] Building CXX object tests/CMakeFiles/test_execution_control.dir/test_execution_control.cpp.o
+[ 91%] Linking CXX executable ../bin/test_io
+[ 91%] Built target test_io
+[ 92%] Building CXX object tests/CMakeFiles/test_decomposition.dir/test_decomposition.cpp.o
+[ 94%] Linking CXX executable ../bin/test_execution_control
+[ 94%] Built target test_execution_control
+[ 96%] Building CXX object tests/CMakeFiles/internal_solution_check.dir/internal_solution_check.cpp.o
+[ 98%] Linking CXX executable ../bin/test_decomposition
+[ 98%] Built target test_decomposition
+[100%] Linking CXX executable ../bin/internal_solution_check
+[100%] Built target internal_solution_check

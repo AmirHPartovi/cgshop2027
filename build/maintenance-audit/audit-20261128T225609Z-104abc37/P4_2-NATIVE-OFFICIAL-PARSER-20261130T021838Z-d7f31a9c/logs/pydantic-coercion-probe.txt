@@ -1,0 +1,8 @@
+'1_0' ACCEPT 10
+'1_0.0' ACCEPT 10
+'1.0_0' REJECT ValidationError
+'1e0' REJECT ValidationError
+'1.0' ACCEPT 1
+'1.' REJECT ValidationError
+
+exit_status=0

@@ -1,0 +1,25 @@
+P4.5 changed files
+==================
+
+scripts/native_rooted_flow_pipeline.py
+  P4.4 opt-in coordinator hardened with explicit solver/verifier process
+  timeout options and reused-run-directory rejection.
+
+tests/test_native_pipeline.py
+  Added missing-input, solver/verifier timeout, reused-run-ID and corrupt
+  accepted-handoff robustness tests.
+
+tests/test_p4_5_differential.py
+  Added three official-fixture parser/P1B comparisons, 50 fixed-seed
+  synthetic structural models, and three official solver-backed E2E checks.
+
+scripts/p4_5_benchmark.py
+  Added controlled bounded benchmark raw/summary/environment generation.
+
+tests/CMakeLists.txt
+  Registered rooted_flow_native_p4_5_differential.
+
+P4.5 evidence directory
+  Added report, fixture matrix, differential results, robustness CSV,
+  benchmark raw/summary, test results, readiness matrix, environment,
+  commands, repository state and integrity manifests.
