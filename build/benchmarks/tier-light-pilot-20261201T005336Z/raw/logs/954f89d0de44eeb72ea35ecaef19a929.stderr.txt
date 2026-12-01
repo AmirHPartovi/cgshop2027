@@ -1,0 +1,8 @@
+[2026-12-01T04:36:23][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/iso331_102k_2p3.instance.json
+[2026-12-01T04:36:23][INFO][tid=0x1fb061300][reader] loaded uid=iso331_102k_2p3 region_cells=101536 cutters=2
+[2026-12-01T04:36:23][INFO][tid=0x1fb061300][solver] algorithm=hybrid effective_timeout=120.000000s cooperative_search_cap=115.000000s finalization_reserve=5.000000s
+[2026-12-01T04:36:23][INFO][tid=0x1fb061300][solver.hybrid] starting candidate portfolio timeout=115.000000s
+[2026-12-01T04:38:18][WARN][tid=0x1fb061300][solver.hybrid] deadline reached; retaining the best validated incumbent
+[2026-12-01T04:38:18][INFO][tid=0x1fb061300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/raw/solutions/954f89d0de44eeb72ea35ecaef19a929.solution.json tours=2
+[2026-12-01T04:38:18][INFO][tid=0x1fb061300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/raw/solutions/954f89d0de44eeb72ea35ecaef19a929.solution.json
+[2026-12-01T04:38:18][INFO][tid=0x1fb061300][solver] validated solution uid=iso331_102k_2p3

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "solver_mode": "heuristic",
+  "candidate_exists": true,
+  "candidate_solution_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T001234Z/raw/solutions/c48e477d0c02ad1e965d9a482a1921cf.solution.json",
+  "internal_validation_status": "passed",
+  "official_validation_status": "not_requested",
+  "solver_completion_status": "feasible_not_proven",
+  "optimality_proved": false,
+  "optimality_model": null,
+  "optimality_objective": null,
+  "algorithm_implementation": "mstc",
+  "candidate_source": "mstc",
+  "runtime_seconds": 0.013146,
+  "termination_reason": "heuristic search completed without an optimality proof"
+}

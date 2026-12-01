@@ -1,0 +1,31 @@
+{
+  "absolute_repo_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027",
+  "branch": "main",
+  "head": "69726d4f8f5433f8c76746e7ff75f03f976ab6d8",
+  "status": "## main...origin/main\n?? build/benchmarks/\n",
+  "staged_diff": "",
+  "unstaged_diff": "",
+  "untracked_files": [
+    "build/benchmarks/tier-light-audit-20261201T000642Z/input/input-integrity.json",
+    "build/benchmarks/tier-light-audit-20261201T000642Z/input/light-manifest.tsv",
+    "build/benchmarks/tier-light-audit-20261201T000642Z/planning/pilot-selections.json"
+  ],
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.3.2)",
+  "cmake": "cmake version 4.5.1",
+  "python_interpreter": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3.13",
+  "python_version": "3.13.0 (v3.13.0:60403a5409f, Oct  7 2024, 00:37:40) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "pyutils_distribution": "cgshop2027_pyutils",
+  "pyutils_version": "0.2.0",
+  "architecture": "arm64",
+  "physical_memory_bytes": 17179869184,
+  "cpu_workers": 8,
+  "memory_pressure": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 48583 \nPages purgeable: 63217 \nPages purged: 2180896 \n\nSwap I/O:\nSwapins: 0 \nSwapouts: 0 \n\nPage Q counts:\nPages active: 348546 \nPages inactive: 340786 \nPages speculative: 7278 \nPages throttled: 0 \nPages wired down: 107822 \n\nCompressor Stats:\nPages used by compressor: 156204 \nPages decompressed: 3801807 \nPages compressed: 7137322 \n\nFile I/O:\nPageins: 5470989 \nPageouts: 1252 \n\nSystem-wide memory free percentage: 73%\n",
+  "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    48579.\nPages active:                                 348544.\nPages inactive:                               340791.\nPages speculative:                              7279.\nPages throttled:                                   0.\nPages wired down:                             107822.\nPages purgeable:                               63217.\n\"Translation faults\":                      260868995.\nPages copy-on-write:                        17966503.\nPages zero filled:                         161776637.\nPages reactivated:                           9143353.\nPages purged:                                2180896.\nFile-backed pages:                            228749.\nAnonymous pages:                              467865.\nPages stored in compressor:                   402310.\nPages occupied by compressor:                 156204.\nDecompressions:                              3801807.\nCompressions:                                7137322.\nPageins:                                     5470992.\nPageouts:                                       1252.\nSwapins:                                           0.\nSwapouts:                                          0.\n",
+  "kont_executable": "/Applications/kont72/bin/kont_cmd",
+  "existing_solver": {
+    "path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/bin/solver",
+    "timestamp": 1795994024.1956756,
+    "sha256": "e29018f7f61a5ff41c463e0ec4a8350ca1ada0d769390affdb204ce7352817d4",
+    "executable": true
+  }
+}

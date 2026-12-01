@@ -1,0 +1,7 @@
+[2026-12-01T04:24:02][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json
+[2026-12-01T04:24:02][INFO][tid=0x1fb061300][reader] loaded uid=ics39603_9468_1l5 region_cells=9468 cutters=1
+[2026-12-01T04:24:02][INFO][tid=0x1fb061300][solver] algorithm=ilp effective_timeout=120.000000s cooperative_search_cap=115.000000s finalization_reserve=5.000000s
+[2026-12-01T04:24:02][WARN][tid=0x1fb061300] KONT surrogate unavailable or did not produce a feasible route; using the validated partition fallback (KONT process exited with code 2)
+[2026-12-01T04:24:02][INFO][tid=0x1fb061300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/raw/solutions/932a9ce1723181b397ec3e470c23a2f6.solution.json tours=1
+[2026-12-01T04:24:02][INFO][tid=0x1fb061300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/raw/solutions/932a9ce1723181b397ec3e470c23a2f6.solution.json
+[2026-12-01T04:24:02][INFO][tid=0x1fb061300][solver] validated solution uid=ics39603_9468_1l5

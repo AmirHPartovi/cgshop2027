@@ -1,0 +1,14 @@
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/CMakeFiles/cgshop_core.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/CMakeFiles/solver.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/CMakeFiles/test.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/CMakeFiles/edit_cache.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/CMakeFiles/rebuild_cache.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/CMakeFiles/test_geometry.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/CMakeFiles/test_algorithms.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/CMakeFiles/test_io.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/CMakeFiles/test_execution_control.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/CMakeFiles/test_decomposition.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/CMakeFiles/internal_solution_check.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/CMakeFiles/test.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/CMakeFiles/edit_cache.dir
+/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/CMakeFiles/rebuild_cache.dir

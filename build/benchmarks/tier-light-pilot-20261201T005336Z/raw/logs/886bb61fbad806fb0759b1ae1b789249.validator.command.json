@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python",
+    "-B",
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/scripts/validate.py",
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json",
+    "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/raw/solutions/886bb61fbad806fb0759b1ae1b789249.solution.json"
+  ],
+  "text": "/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python -B /Users/amirpartovi/Desktop/Codes/cgshop2027/scripts/validate.py /Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json /Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/raw/solutions/886bb61fbad806fb0759b1ae1b789249.solution.json"
+}

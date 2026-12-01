@@ -1,0 +1,7 @@
+[2026-12-01T03:53:24][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/iso331_102k_2p3.instance.json
+[2026-12-01T03:53:24][INFO][tid=0x1fb061300][reader] loaded uid=iso331_102k_2p3 region_cells=101536 cutters=2
+[2026-12-01T03:53:24][INFO][tid=0x1fb061300][solver] algorithm=lns effective_timeout=120.000000s cooperative_search_cap=115.000000s finalization_reserve=5.000000s
+[2026-12-01T03:55:19][WARN][tid=0x1fb061300][solver] requested algorithm exceeded its cooperative deadline; using partition fallback
+[2026-12-01T03:55:19][INFO][tid=0x1fb061300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T001234Z/raw/solutions/d5e7a3d5a2673d4167719379cd0f1fba.solution.json tours=2
+[2026-12-01T03:55:19][INFO][tid=0x1fb061300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T001234Z/raw/solutions/d5e7a3d5a2673d4167719379cd0f1fba.solution.json
+[2026-12-01T03:55:19][INFO][tid=0x1fb061300][solver] validated solution uid=iso331_102k_2p3

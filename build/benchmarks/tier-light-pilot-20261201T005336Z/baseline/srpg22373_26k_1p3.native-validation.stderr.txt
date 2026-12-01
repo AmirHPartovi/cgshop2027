@@ -1,0 +1,2 @@
+[2026-12-01T04:23:37][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/srpg22373_26k_1p3.instance.json
+[2026-12-01T04:23:37][INFO][tid=0x1fb061300][reader] loaded uid=srpg22373_26k_1p3 region_cells=25646 cutters=1

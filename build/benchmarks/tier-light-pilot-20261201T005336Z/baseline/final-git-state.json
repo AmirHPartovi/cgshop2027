@@ -1,0 +1,7 @@
+{
+  "branch": "main",
+  "head": "69726d4f8f5433f8c76746e7ff75f03f976ab6d8",
+  "status": "## main...origin/main\n M src/algorithms/LocalSearch.cpp\n M tests/CMakeLists.txt\n M tests/test_algorithms.cpp\n?? build/benchmarks/\n?? scripts/tier_light_campaign.py\n?? tests/test_tier_light_campaign.py\n",
+  "staged_diff": "",
+  "unstaged_diff": " src/algorithms/LocalSearch.cpp | 8 ++++++++\n tests/CMakeLists.txt           | 5 +++++\n tests/test_algorithms.cpp      | 7 +++++++\n 3 files changed, 20 insertions(+)\n"
+}

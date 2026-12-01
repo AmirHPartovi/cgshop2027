@@ -1,0 +1,4 @@
+[2026-12-01T03:51:28][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/iso331_102k_2p3.instance.json
+[2026-12-01T03:51:28][INFO][tid=0x1fb061300][reader] loaded uid=iso331_102k_2p3 region_cells=101536 cutters=2
+[2026-12-01T03:51:28][INFO][tid=0x1fb061300][solver] algorithm=local effective_timeout=120.000000s cooperative_search_cap=115.000000s finalization_reserve=5.000000s
+[2026-12-01T03:53:23][ERROR][tid=0x1fb061300][solver] map::at:  key not found

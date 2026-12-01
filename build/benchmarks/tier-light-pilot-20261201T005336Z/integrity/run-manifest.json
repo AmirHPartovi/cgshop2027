@@ -1,0 +1,34 @@
+{
+  "run_id": "tier-light-pilot-20261201T005336Z",
+  "planned_tasks": 64,
+  "completed_task_records": 64,
+  "valid_feasible": 64,
+  "no_errors": true,
+  "light_manifest": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/input/light-manifest.tsv",
+  "light_manifest_sha256": "965689d98785bf99bb2588bd45670b671c13b9f95eb82d18281d71aa1b500b23",
+  "solver": "build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z/bin/solver",
+  "solver_sha256": "0020aae56f15b8c491fe2b4224be961c4e410eb1eaafa2f0373027232feb9715",
+  "source_fingerprint": "b6b67dfcd22ab6ab11966a2d6235cb02cc867d757b24a42672b77ad1d8e0f0cd",
+  "bks": {
+    "bgf4475_195k_3l3": 67678,
+    "srpg22373_26k_1p3": 27568,
+    "ics39603_9468_1l5": 9770,
+    "iso331_102k_2p3": 52592
+  },
+  "bks_producers": {
+    "bgf4475_195k_3l3": [
+      "balanced-greedy"
+    ],
+    "srpg22373_26k_1p3": [
+      "frederickson",
+      "tsp-cov"
+    ],
+    "ics39603_9468_1l5": [
+      "frederickson",
+      "tsp-cov"
+    ],
+    "iso331_102k_2p3": [
+      "balanced-greedy"
+    ]
+  }
+}

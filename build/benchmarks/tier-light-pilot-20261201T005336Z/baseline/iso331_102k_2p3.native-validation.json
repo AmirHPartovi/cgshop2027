@@ -1,0 +1,16 @@
+{
+  "child_process_tree_cpu_seconds": 0.0,
+  "command": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z/bin/solver --validate-instance -i /Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/iso331_102k_2p3.instance.json",
+  "cpu_measurement": "sampled cumulative process-tree CPU from ps",
+  "exit_code": 0,
+  "input_sha256": "5d80220410e890da054229e4c45879f1b45d69d1be38b982959ade7e9ac8544a",
+  "instance_uid": "iso331_102k_2p3",
+  "limit_error": null,
+  "memory_enforcement": "sampled aggregate process-tree RSS watchdog",
+  "peak_process_tree_rss_bytes": 4145152,
+  "process_sample_log_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/raw/logs/iso331_102k_2p3.native-validation.rss.jsonl",
+  "process_tree_cpu_sample_count": 1,
+  "process_tree_rss_sample_count": 1,
+  "termination_reason": "process_exited",
+  "wall_seconds": 0.09810599999946135
+}

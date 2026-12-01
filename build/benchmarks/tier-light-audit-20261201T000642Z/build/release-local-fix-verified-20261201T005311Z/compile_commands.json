@@ -1,0 +1,242 @@
+[
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/core/Point.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/Point.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/Point.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/core/Point.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/core/Polyomino.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/Polyomino.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/Polyomino.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/core/Polyomino.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/core/GeometryUtils.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/GeometryUtils.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/GeometryUtils.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/core/GeometryUtils.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/core/Problem.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/Problem.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/Problem.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/core/Problem.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/core/Solution.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/Solution.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/Solution.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/core/Solution.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/core/SolverResult.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/SolverResult.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/SolverResult.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/core/SolverResult.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/core/RuntimeConfig.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/RuntimeConfig.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/RuntimeConfig.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/core/RuntimeConfig.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/core/ExecutionControl.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/ExecutionControl.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/core/ExecutionControl.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/core/ExecutionControl.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/io/InstanceReader.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/io/InstanceReader.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/io/InstanceReader.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/io/InstanceReader.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/io/SolutionReader.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/io/SolutionReader.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/io/SolutionReader.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/io/SolutionReader.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/io/SolutionWriter.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/io/SolutionWriter.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/io/SolutionWriter.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/io/SolutionWriter.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/utils/Logger.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/utils/Logger.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/utils/Logger.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/utils/Logger.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/BaseAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/BaseAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/BaseAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/BaseAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/TourConstruction.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/TourConstruction.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/TourConstruction.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/TourConstruction.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/StripAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/StripAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/StripAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/StripAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/PartitioningAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/PartitioningAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/PartitioningAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/PartitioningAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/LocalSearch.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/LocalSearch.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/LocalSearch.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/LocalSearch.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/AnchorCoverAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/AnchorCoverAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/AnchorCoverAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/AnchorCoverAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/BalancedGreedyRouteAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/BalancedGreedyRouteAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/BalancedGreedyRouteAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/BalancedGreedyRouteAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/BoustrophedonAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/BoustrophedonAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/BoustrophedonAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/BoustrophedonAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/StcAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/StcAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/StcAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/StcAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/TspCovAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/TspCovAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/TspCovAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/TspCovAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/FredericksonSplitAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/FredericksonSplitAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/FredericksonSplitAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/FredericksonSplitAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/MstcAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/MstcAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/MstcAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/MstcAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/RegionPartitionAssignAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/RegionPartitionAssignAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/RegionPartitionAssignAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/RegionPartitionAssignAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/IlpAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/IlpAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/IlpAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/IlpAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/ColumnGenerationAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/ColumnGenerationAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/ColumnGenerationAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/ColumnGenerationAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/LnsMultiCutterAlgorithm.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/LnsMultiCutterAlgorithm.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/LnsMultiCutterAlgorithm.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/LnsMultiCutterAlgorithm.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/HybridSolver.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/HybridSolver.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/HybridSolver.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/HybridSolver.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/RegionPartitioner.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/RegionPartitioner.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/RegionPartitioner.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/RegionPartitioner.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/LocalSubproblemSolver.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/LocalSubproblemSolver.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/LocalSubproblemSolver.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/LocalSubproblemSolver.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/MergeSolver.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/MergeSolver.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/MergeSolver.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/MergeSolver.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_KONT_CMD=\\\"/Applications/kont72/bin/kont_cmd\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/cgshop_core.dir/src/algorithms/DecomposeSolver.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/DecomposeSolver.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/algorithms/DecomposeSolver.cpp",
+  "output": "CMakeFiles/cgshop_core.dir/src/algorithms/DecomposeSolver.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles/solver.dir/src/main.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/src/main.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/src/main.cpp",
+  "output": "CMakeFiles/solver.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z/tests",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -UNDEBUG -o CMakeFiles/test_geometry.dir/test_geometry.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_geometry.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_geometry.cpp",
+  "output": "tests/CMakeFiles/test_geometry.dir/test_geometry.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z/tests",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -DCGSHOP_TEST_FIXTURE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -UNDEBUG -o CMakeFiles/test_algorithms.dir/test_algorithms.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_algorithms.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_algorithms.cpp",
+  "output": "tests/CMakeFiles/test_algorithms.dir/test_algorithms.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z/tests",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -DCGSHOP_TEST_FIXTURE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -UNDEBUG -o CMakeFiles/test_io.dir/test_io.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_io.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_io.cpp",
+  "output": "tests/CMakeFiles/test_io.dir/test_io.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z/tests",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -UNDEBUG -o CMakeFiles/test_execution_control.dir/test_execution_control.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_execution_control.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_execution_control.cpp",
+  "output": "tests/CMakeFiles/test_execution_control.dir/test_execution_control.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z/tests",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -DCGSHOP_TEST_FIXTURE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -UNDEBUG -o CMakeFiles/test_decomposition.dir/test_decomposition.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_decomposition.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/test_decomposition.cpp",
+  "output": "tests/CMakeFiles/test_decomposition.dir/test_decomposition.cpp.o"
+},
+{
+  "directory": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-verified-20261201T005311Z/tests",
+  "command": "/usr/bin/c++ -DCGSHOP_DEFAULT_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/default.json\\\" -DCGSHOP_PROJECT_SOURCE_DIR=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027\\\" -DCGSHOP_SOLVER_MODES_CONFIG=\\\"/Users/amirpartovi/Desktop/Codes/cgshop2027/config/solver_modes.json\\\" -I/Users/amirpartovi/Desktop/Codes/cgshop2027/src -O3 -DNDEBUG -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -UNDEBUG -o CMakeFiles/internal_solution_check.dir/internal_solution_check.cpp.o -c /Users/amirpartovi/Desktop/Codes/cgshop2027/tests/internal_solution_check.cpp",
+  "file": "/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/internal_solution_check.cpp",
+  "output": "tests/CMakeFiles/internal_solution_check.dir/internal_solution_check.cpp.o"
+}
+]

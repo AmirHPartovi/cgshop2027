@@ -1,0 +1,855 @@
+{
+  "classification_artifact_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cgshop2027-study/instance-classification-20261025T174630.291637Z-21537",
+  "classification_artifact_sha256": "520d473bc4cc6163fce85cdadbcdebaca0d4073cb17646343445b8ff9494731d",
+  "classification_summary_sha256": "7c06e185aaf34553cabdff2026474076de40fad297ef55dfbc452b06ae375a72",
+  "classification_profile_sha256": "bf4b5bc09431db7f6175a906928b4bfbaac999ae0ad109cf112252d8919502ce",
+  "classification_method": "relative_workload",
+  "classification_version": "cgshop-contest-relative-workload-v1",
+  "selected_count": 83,
+  "cutter_count_distribution": {
+    "1": 53,
+    "2": 29,
+    "3": 1
+  },
+  "source_inputs_modified": false,
+  "validation_results": {
+    "rows": 83,
+    "unique_uids": 83,
+    "unique_paths": 83,
+    "all_hashes_match": true,
+    "all_uids_match": true,
+    "all_paths_inside_data_instances": true
+  },
+  "instances": [
+    {
+      "instance_uid": "bck2217_18k_1d6",
+      "relative_source_path": "data/instances/bck2217_18k_1d6.instance.json",
+      "sha256": "29fcae1d98aff0da5445208184a5573a98063a233c09686d380239752085a61f",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 10198440,
+      "estimated_coverage_candidate_pairs": 580864,
+      "estimated_anchor_count": 18152,
+      "boundary_vertices": 360
+    },
+    {
+      "instance_uid": "bgf4475_195k_3l3",
+      "relative_source_path": "data/instances/bgf4475_195k_3l3.instance.json",
+      "sha256": "30cf3a3eb83a8aeb23c260bc5631f656bf2f4f435fcfcc46e602ba7f836804d5",
+      "number_of_cutters": 3,
+      "estimated_raster_point_tests": 118765440,
+      "estimated_coverage_candidate_pairs": 35102160,
+      "estimated_anchor_count": 195012,
+      "boundary_vertices": 360
+    },
+    {
+      "instance_uid": "bnd7168_28k_1p7",
+      "relative_source_path": "data/instances/bnd7168_28k_1p7.instance.json",
+      "sha256": "bf5ea169b28f56bca4a26369ade30967179c8b01115e1ab8a17bd0ee079de91c",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 42468672,
+      "estimated_coverage_candidate_pairs": 921360,
+      "estimated_anchor_count": 27920,
+      "boundary_vertices": 944
+    },
+    {
+      "instance_uid": "bva2144_58k_1d5",
+      "relative_source_path": "data/instances/bva2144_58k_1d5.instance.json",
+      "sha256": "4fa25b5bdb9b96c96e129f565107d1334941240fd8fe9e5b8988d27f36327155",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 59611008,
+      "estimated_coverage_candidate_pairs": 1214199,
+      "estimated_anchor_count": 57819,
+      "boundary_vertices": 696
+    },
+    {
+      "instance_uid": "d2103_195k_2x6",
+      "relative_source_path": "data/instances/d2103_195k_2x6.instance.json",
+      "sha256": "1c46bf6dbfdfe1764058814f077b6cd1cd23ce7551fd7703d43f6fc4a00fbc75",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 141223680,
+      "estimated_coverage_candidate_pairs": 21848512,
+      "estimated_anchor_count": 195076,
+      "boundary_vertices": 460
+    },
+    {
+      "instance_uid": "dbj2924_32k_2p4",
+      "relative_source_path": "data/instances/dbj2924_32k_2p4.instance.json",
+      "sha256": "84f49ac6e251e06e369b94c26f2cff7dd614d5bcb356ce5500f04f1954578ace",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 72825480,
+      "estimated_coverage_candidate_pairs": 1538496,
+      "estimated_anchor_count": 32052,
+      "boundary_vertices": 1330
+    },
+    {
+      "instance_uid": "dca1389_49k_1x12",
+      "relative_source_path": "data/instances/dca1389_49k_1x12.instance.json",
+      "sha256": "5bc806c95ecd07c0e820873049ead4e39997213638907f91aa8a87e320a8c588",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 73995612,
+      "estimated_coverage_candidate_pairs": 4728288,
+      "estimated_anchor_count": 49253,
+      "boundary_vertices": 914
+    },
+    {
+      "instance_uid": "dcc1911_10k_1l4",
+      "relative_source_path": "data/instances/dcc1911_10k_1l4.instance.json",
+      "sha256": "3410f6a47d9ce86cbf3514de815d917df9bd22b5e8892b2a5e760cb0ac6653e7",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 33954128,
+      "estimated_coverage_candidate_pairs": 120036,
+      "estimated_anchor_count": 10003,
+      "boundary_vertices": 1732
+    },
+    {
+      "instance_uid": "djb2036_158k_2p8",
+      "relative_source_path": "data/instances/djb2036_158k_2p8.instance.json",
+      "sha256": "1201a53907ff0e54a333bc613aa6d0d0f050867feebf0cbac8888d3bb8a86e38",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 85036224,
+      "estimated_coverage_candidate_pairs": 30357504,
+      "estimated_anchor_count": 158112,
+      "boundary_vertices": 314
+    },
+    {
+      "instance_uid": "dka1376_23k_1p7",
+      "relative_source_path": "data/instances/dka1376_23k_1p7.instance.json",
+      "sha256": "2c425cb4ba1f8ec6775774205ad9cf964d83d8169361fae093979017592f432d",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 32886228,
+      "estimated_coverage_candidate_pairs": 755502,
+      "estimated_anchor_count": 22894,
+      "boundary_vertices": 782
+    },
+    {
+      "instance_uid": "dkd1973_128k_2d8",
+      "relative_source_path": "data/instances/dkd1973_128k_2d8.instance.json",
+      "sha256": "7387b117762aa3bcc2ee96d8daef4a00f19353d05075125a2b21eb2d988f4998",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 82871328,
+      "estimated_coverage_candidate_pairs": 26675584,
+      "estimated_anchor_count": 128248,
+      "boundary_vertices": 412
+    },
+    {
+      "instance_uid": "dkd1973_32k_1d8",
+      "relative_source_path": "data/instances/dkd1973_32k_1d8.instance.json",
+      "sha256": "c51572d8f0f5f72da25f21fc19503e50ae5f76b6172fa314f73c9364a6e11a56",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 20717832,
+      "estimated_coverage_candidate_pairs": 1667224,
+      "estimated_anchor_count": 32062,
+      "boundary_vertices": 412
+    },
+    {
+      "instance_uid": "dke3097_19k_1d6",
+      "relative_source_path": "data/instances/dke3097_19k_1d6.instance.json",
+      "sha256": "0bb4b6fce4fe997632ccdf8f0984ce9c6ca430c973b51030f7390cfafc87aa51",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 17192448,
+      "estimated_coverage_candidate_pairs": 594976,
+      "estimated_anchor_count": 18593,
+      "boundary_vertices": 576
+    },
+    {
+      "instance_uid": "dlb3694_192k_2d9",
+      "relative_source_path": "data/instances/dlb3694_192k_2d9.instance.json",
+      "sha256": "761f88324c6a889d016fc36a41eeb14355bfc22b20d8f0bf202fbb1315587f9d",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 73432800,
+      "estimated_coverage_candidate_pairs": 52950048,
+      "estimated_anchor_count": 191848,
+      "boundary_vertices": 252
+    },
+    {
+      "instance_uid": "dsj1000_38k_2l3",
+      "relative_source_path": "data/instances/dsj1000_38k_2l3.instance.json",
+      "sha256": "8fb19c5a26156cf93c1487d6e76afc51e5dbd95cf2d62d2970d2f19097624d2c",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 28823040,
+      "estimated_coverage_candidate_pairs": 751440,
+      "estimated_anchor_count": 37572,
+      "boundary_vertices": 384
+    },
+    {
+      "instance_uid": "fht47608_34k_2p4",
+      "relative_source_path": "data/instances/fht47608_34k_2p4.instance.json",
+      "sha256": "71bb79c8362e66bd8a64eebbe257c8785e18b0a7b53c0c7d4522e462012f88db",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 53939200,
+      "estimated_coverage_candidate_pairs": 1609152,
+      "estimated_anchor_count": 33524,
+      "boundary_vertices": 896
+    },
+    {
+      "instance_uid": "fjs3649_17k_1x7",
+      "relative_source_path": "data/instances/fjs3649_17k_1x7.instance.json",
+      "sha256": "f8a2d87d98ddb7e759f52bd05e03430a5f068b373d6bc33e2a9ef06001176a22",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 31309116,
+      "estimated_coverage_candidate_pairs": 571065,
+      "estimated_anchor_count": 17305,
+      "boundary_vertices": 618
+    },
+    {
+      "instance_uid": "fma21553_34k_2l3",
+      "relative_source_path": "data/instances/fma21553_34k_2l3.instance.json",
+      "sha256": "b88a79b46a47cf0ab23f4dec718f7848c8504ffdb63771a6542479f392cdfd79",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 47996400,
+      "estimated_coverage_candidate_pairs": 688560,
+      "estimated_anchor_count": 34428,
+      "boundary_vertices": 940
+    },
+    {
+      "instance_uid": "fnl4461_57k_2d5",
+      "relative_source_path": "data/instances/fnl4461_57k_2d5.instance.json",
+      "sha256": "fe998c8e9222536dd5349ba4d06532e97ebb22789bf348854bfd8e01d5390136",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 35304192,
+      "estimated_coverage_candidate_pairs": 4777584,
+      "estimated_anchor_count": 56876,
+      "boundary_vertices": 336
+    },
+    {
+      "instance_uid": "fra1488_81k_2x4",
+      "relative_source_path": "data/instances/fra1488_81k_2x4.instance.json",
+      "sha256": "dc3e0bd049189108f7ce729ab106e365e101f7e04eed99b299c9ffaafc9891e0",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 190230432,
+      "estimated_coverage_candidate_pairs": 5187584,
+      "estimated_anchor_count": 81056,
+      "boundary_vertices": 1316
+    },
+    {
+      "instance_uid": "frh19289_14k_1p6",
+      "relative_source_path": "data/instances/frh19289_14k_1p6.instance.json",
+      "sha256": "d644daa5e76ebe13370fc9125ab6fa2827a4d573d2f0782135bcbc1d5853aa47",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 20201772,
+      "estimated_coverage_candidate_pairs": 271340,
+      "estimated_anchor_count": 13567,
+      "boundary_vertices": 852
+    },
+    {
+      "instance_uid": "fry33203_11k_1p4",
+      "relative_source_path": "data/instances/fry33203_11k_1p4.instance.json",
+      "sha256": "890cca5d5a5acd75a405822d2b03c3b4472dd417acdc8d328a86304407b4cb9d",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 11273856,
+      "estimated_coverage_candidate_pairs": 137556,
+      "estimated_anchor_count": 11463,
+      "boundary_vertices": 628
+    },
+    {
+      "instance_uid": "ics39603_9468_1l5",
+      "relative_source_path": "data/instances/ics39603_9468_1l5.instance.json",
+      "sha256": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 4290400,
+      "estimated_coverage_candidate_pairs": 123084,
+      "estimated_anchor_count": 9468,
+      "boundary_vertices": 346
+    },
+    {
+      "instance_uid": "ida8197_50k_2x4",
+      "relative_source_path": "data/instances/ida8197_50k_2x4.instance.json",
+      "sha256": "4476a8fbde68d0eeb5f5dadd550e87c8d334b38349d1e6961bdb6172e833b3d1",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 65100672,
+      "estimated_coverage_candidate_pairs": 3188992,
+      "estimated_anchor_count": 49828,
+      "boundary_vertices": 828
+    },
+    {
+      "instance_uid": "ido21215_23k_1x9",
+      "relative_source_path": "data/instances/ido21215_23k_1x9.instance.json",
+      "sha256": "c40ee92089c9c9ca550aa6ddcc4bfec201cdc068ce7ae6167c3384a9ffe3f44b",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 36675700,
+      "estimated_coverage_candidate_pairs": 1032165,
+      "estimated_anchor_count": 22937,
+      "boundary_vertices": 950
+    },
+    {
+      "instance_uid": "ido21215_92k_2x9",
+      "relative_source_path": "data/instances/ido21215_92k_2x9.instance.json",
+      "sha256": "add0d616f8d009c1ba3f2f8f1c92d59519090ecaf0c930825e811a85ddb309b1",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 146702800,
+      "estimated_coverage_candidate_pairs": 16514640,
+      "estimated_anchor_count": 91748,
+      "boundary_vertices": 950
+    },
+    {
+      "instance_uid": "ird29514_64k_1l4",
+      "relative_source_path": "data/instances/ird29514_64k_1l4.instance.json",
+      "sha256": "9934b0d035d0fb99288b663df72bb6d4e18697ec2d44e3b8e714928f9af01bda",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 179463172,
+      "estimated_coverage_candidate_pairs": 772332,
+      "estimated_anchor_count": 64361,
+      "boundary_vertices": 2228
+    },
+    {
+      "instance_uid": "irx28268_136k_2p9",
+      "relative_source_path": "data/instances/irx28268_136k_2p9.instance.json",
+      "sha256": "8cfb9b1e888d1af4690ce53f7c4843291de3e7d5a3bc21c519ab99477cf76eb9",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 64192224,
+      "estimated_coverage_candidate_pairs": 24462000,
+      "estimated_anchor_count": 135900,
+      "boundary_vertices": 282
+    },
+    {
+      "instance_uid": "irx28268_34k_1p9",
+      "relative_source_path": "data/instances/irx28268_34k_1p9.instance.json",
+      "sha256": "9d6e0282852143938de42a964b51c15b405ccba609ecc3543800fcc2b212d1c3",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 16048056,
+      "estimated_coverage_candidate_pairs": 1528875,
+      "estimated_anchor_count": 33975,
+      "boundary_vertices": 282
+    },
+    {
+      "instance_uid": "iso26643_8292_1d4",
+      "relative_source_path": "data/instances/iso26643_8292_1d4.instance.json",
+      "sha256": "12ee9ab1c438ada88ba6168a10a40bef760db222429effbea39db28397e3d84a",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 130678380,
+      "estimated_coverage_candidate_pairs": 99504,
+      "estimated_anchor_count": 8292,
+      "boundary_vertices": 3780
+    },
+    {
+      "instance_uid": "iso299_103k_2l6",
+      "relative_source_path": "data/instances/iso299_103k_2l6.instance.json",
+      "sha256": "4f167633c02c1b91d17614c3e0840d2a83285b955b8e98a8db147bddcd13ce78",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 157613184,
+      "estimated_coverage_candidate_pairs": 9898368,
+      "estimated_anchor_count": 103108,
+      "boundary_vertices": 376
+    },
+    {
+      "instance_uid": "iso299_26k_1l6",
+      "relative_source_path": "data/instances/iso299_26k_1l6.instance.json",
+      "sha256": "5ca874fe9ed3544109bcb25b3a192e1e08e32687d1078d53bf9b8d581dfb23b4",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 39403296,
+      "estimated_coverage_candidate_pairs": 618648,
+      "estimated_anchor_count": 25777,
+      "boundary_vertices": 376
+    },
+    {
+      "instance_uid": "iso331_102k_2p3",
+      "relative_source_path": "data/instances/iso331_102k_2p3.instance.json",
+      "sha256": "5d80220410e890da054229e4c45879f1b45d69d1be38b982959ade7e9ac8544a",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 73509840,
+      "estimated_coverage_candidate_pairs": 2030720,
+      "estimated_anchor_count": 101536,
+      "boundary_vertices": 386
+    },
+    {
+      "instance_uid": "iso4763_6282_1x3",
+      "relative_source_path": "data/instances/iso4763_6282_1x3.instance.json",
+      "sha256": "925fa87e384824abbd563df35b3c93c035c861b2b2b518f1add4c6682d3cc102",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 60679152,
+      "estimated_coverage_candidate_pairs": 56538,
+      "estimated_anchor_count": 6282,
+      "boundary_vertices": 1674
+    },
+    {
+      "instance_uid": "isoa1301_26k_1l4",
+      "relative_source_path": "data/instances/isoa1301_26k_1l4.instance.json",
+      "sha256": "5f8d0a71f585a298edcfd760f6d29e458a5ceadf31aaf2c85b73e27ce1bb3b3e",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 87552696,
+      "estimated_coverage_candidate_pairs": 307488,
+      "estimated_anchor_count": 25624,
+      "boundary_vertices": 1606
+    },
+    {
+      "instance_uid": "isoa1301_44k_2p4",
+      "relative_source_path": "data/instances/isoa1301_44k_2p4.instance.json",
+      "sha256": "40c1a2dd1345f64173405c55fd8039393923f3241e4f18a1110c1c78d54f38a6",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 122630816,
+      "estimated_coverage_candidate_pairs": 2133120,
+      "estimated_anchor_count": 44440,
+      "boundary_vertices": 1268
+    },
+    {
+      "instance_uid": "isoa4725_11k_1l4",
+      "relative_source_path": "data/instances/isoa4725_11k_1l4.instance.json",
+      "sha256": "370c7d7ee35d4c1c5055cc0cb1e95c9ce21d7cf507e0022dd0864f43cc9c3ace",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 77862624,
+      "estimated_coverage_candidate_pairs": 133320,
+      "estimated_anchor_count": 11110,
+      "boundary_vertices": 2126
+    },
+    {
+      "instance_uid": "isoa4725_11k_1l5",
+      "relative_source_path": "data/instances/isoa4725_11k_1l5.instance.json",
+      "sha256": "a3bb62912a525f80ede826dc2d5c0ab99049aa87e68fde9641045cccb8bd421a",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 77862624,
+      "estimated_coverage_candidate_pairs": 144430,
+      "estimated_anchor_count": 11110,
+      "boundary_vertices": 2126
+    },
+    {
+      "instance_uid": "jupiter0010000_14k_1d5",
+      "relative_source_path": "data/instances/jupiter0010000_14k_1d5.instance.json",
+      "sha256": "ff25f4c3d8c937aec717111441ae5ab20e7979ea6a9ea476060d2b5a4d7f140f",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 19692510,
+      "estimated_coverage_candidate_pairs": 290430,
+      "estimated_anchor_count": 13830,
+      "boundary_vertices": 942
+    },
+    {
+      "instance_uid": "lsb22777_67k_2x6",
+      "relative_source_path": "data/instances/lsb22777_67k_2x6.instance.json",
+      "sha256": "6794577d8a33a36b7c35563e76e664350bddab8e6d027a7a5772e4349ef46689",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 70852464,
+      "estimated_coverage_candidate_pairs": 7506688,
+      "estimated_anchor_count": 67024,
+      "boundary_vertices": 562
+    },
+    {
+      "instance_uid": "lsn3119_26k_1p3",
+      "relative_source_path": "data/instances/lsn3119_26k_1p3.instance.json",
+      "sha256": "4c397597db516d5c3f685562262b015e9a5db8ccd0abaa3a2667f4d52dae4173",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 127764000,
+      "estimated_coverage_candidate_pairs": 131625,
+      "estimated_anchor_count": 26325,
+      "boundary_vertices": 2704
+    },
+    {
+      "instance_uid": "lta3140_54k_2x5",
+      "relative_source_path": "data/instances/lta3140_54k_2x5.instance.json",
+      "sha256": "0c8f4aefb1d83a55e9023cc781937387af461130c03eb56cb5c3f5f849095a3a",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 101824128,
+      "estimated_coverage_candidate_pairs": 4557504,
+      "estimated_anchor_count": 54256,
+      "boundary_vertices": 1008
+    },
+    {
+      "instance_uid": "map_apt_15k_1l4",
+      "relative_source_path": "data/instances/map_apt_15k_1l4.instance.json",
+      "sha256": "4679d5accd6a86f5a28ceb38f5de68837ee797f6e6bdb8acdd1c33e8097f906a",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 19595840,
+      "estimated_coverage_candidate_pairs": 174204,
+      "estimated_anchor_count": 14517,
+      "boundary_vertices": 586
+    },
+    {
+      "instance_uid": "map_new_fl4_10k_1d4",
+      "relative_source_path": "data/instances/map_new_fl4_10k_1d4.instance.json",
+      "sha256": "c6f88ed8fc2d87dce9e6b6651cd05508ad7406c0512f03a4b4f77cfd602e806d",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 13414940,
+      "estimated_coverage_candidate_pairs": 120876,
+      "estimated_anchor_count": 10073,
+      "boundary_vertices": 562
+    },
+    {
+      "instance_uid": "nrw1379_14k_1d5",
+      "relative_source_path": "data/instances/nrw1379_14k_1d5.instance.json",
+      "sha256": "723cb13fbd56b00da92607bacc32dcf138fe297f4833917ace886af89566abc9",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 18501440,
+      "estimated_coverage_candidate_pairs": 283794,
+      "estimated_anchor_count": 13514,
+      "boundary_vertices": 608
+    },
+    {
+      "instance_uid": "octa136_26k_1d7",
+      "relative_source_path": "data/instances/octa136_26k_1d7.instance.json",
+      "sha256": "e441ae6d5e3e7e51a3d9bc4a45ff14588fb823b1422dd28e195dc2d5f7ec2b63",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 98138572,
+      "estimated_coverage_candidate_pairs": 947052,
+      "estimated_anchor_count": 25596,
+      "boundary_vertices": 1022
+    },
+    {
+      "instance_uid": "octa1392_44k_2l5",
+      "relative_source_path": "data/instances/octa1392_44k_2l5.instance.json",
+      "sha256": "eae7fff337bd33bcd4ac5e76d56114fba2842db06f41b37079f33ae6bb519a8f",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 110428560,
+      "estimated_coverage_candidate_pairs": 2299024,
+      "estimated_anchor_count": 44212,
+      "boundary_vertices": 876
+    },
+    {
+      "instance_uid": "octa29860_9267_1p4",
+      "relative_source_path": "data/instances/octa29860_9267_1p4.instance.json",
+      "sha256": "5b081a080e8a473b88655e2bec6f1b263b6c87e50ca2f025cf4ff96a5eb72306",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 138228480,
+      "estimated_coverage_candidate_pairs": 111204,
+      "estimated_anchor_count": 9267,
+      "boundary_vertices": 5538
+    },
+    {
+      "instance_uid": "octa383_25k_1l9",
+      "relative_source_path": "data/instances/octa383_25k_1l9.instance.json",
+      "sha256": "5eeac9afdb6e07dbfb639e94f7e32f920afae4457e15312d43d9be8ee297b3d3",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 87341632,
+      "estimated_coverage_candidate_pairs": 1042794,
+      "estimated_anchor_count": 25434,
+      "boundary_vertices": 1324
+    },
+    {
+      "instance_uid": "pbh30440_67k_2l7",
+      "relative_source_path": "data/instances/pbh30440_67k_2l7.instance.json",
+      "sha256": "99abb4f7f567076daee30a4e5cf6f105617e9c99d6b5aaf65f1b5aa50faee0f3",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 38246160,
+      "estimated_coverage_candidate_pairs": 6654000,
+      "estimated_anchor_count": 66540,
+      "boundary_vertices": 370
+    },
+    {
+      "instance_uid": "pcb1173_41k_1x11",
+      "relative_source_path": "data/instances/pcb1173_41k_1x11.instance.json",
+      "sha256": "60f38f4576944821fda683d56e36d5a17dc85096ee54870d757bf7139447c488",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 14172880,
+      "estimated_coverage_candidate_pairs": 3509055,
+      "estimated_anchor_count": 41283,
+      "boundary_vertices": 232
+    },
+    {
+      "instance_uid": "pjh17845_13k_1s4",
+      "relative_source_path": "data/instances/pjh17845_13k_1s4.instance.json",
+      "sha256": "85ee5349835ea94145a5f7f051e243adc116f1713349188cc056151aa333b458",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 23468800,
+      "estimated_coverage_candidate_pairs": 200128,
+      "estimated_anchor_count": 12508,
+      "boundary_vertices": 1216
+    },
+    {
+      "instance_uid": "rby1599_17k_1x6",
+      "relative_source_path": "data/instances/rby1599_17k_1x6.instance.json",
+      "sha256": "8c097d66a8d0ed791411a4461048772cfb4ced4ae0f2805f3fefe4eed282991b",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 37521792,
+      "estimated_coverage_candidate_pairs": 480004,
+      "estimated_anchor_count": 17143,
+      "boundary_vertices": 1232
+    },
+    {
+      "instance_uid": "skylake0001000_29k_1x10",
+      "relative_source_path": "data/instances/skylake0001000_29k_1x10.instance.json",
+      "sha256": "7fd0b3da1225f34ef1bcf074d8ba86f254ec38fd3eac7fb0e7b33c92098bd57c",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 13975500,
+      "estimated_coverage_candidate_pairs": 1490736,
+      "estimated_anchor_count": 28668,
+      "boundary_vertices": 330
+    },
+    {
+      "instance_uid": "smo3467_11k_1x5",
+      "relative_source_path": "data/instances/smo3467_11k_1x5.instance.json",
+      "sha256": "47ba4629e7cc086c7f37bf3a7d1e4f1a8d3da1d2dce92cb38238d01000ff2def",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 61469016,
+      "estimated_coverage_candidate_pairs": 232848,
+      "estimated_anchor_count": 11088,
+      "boundary_vertices": 1778
+    },
+    {
+      "instance_uid": "smo860323_6491_1d3",
+      "relative_source_path": "data/instances/smo860323_6491_1d3.instance.json",
+      "sha256": "03d8de8a36694f6aa4a8dcca5be7281cb763e317ab4a245802b3d7399cd51053",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 75938688,
+      "estimated_coverage_candidate_pairs": 58419,
+      "estimated_anchor_count": 6491,
+      "boundary_vertices": 3612
+    },
+    {
+      "instance_uid": "smo860323_9291_1s4",
+      "relative_source_path": "data/instances/smo860323_9291_1s4.instance.json",
+      "sha256": "2cbe77f3d339adb74eccbb2e6e68cd358a123231dda502e0bcba113c1c641b7d",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 144853592,
+      "estimated_coverage_candidate_pairs": 148656,
+      "estimated_anchor_count": 9291,
+      "boundary_vertices": 4498
+    },
+    {
+      "instance_uid": "smr16111_11k_1d4",
+      "relative_source_path": "data/instances/smr16111_11k_1d4.instance.json",
+      "sha256": "8679aa869f4e9c298ea9755990e82870ad2604e25cb07a2f20e7f6865d2218fd",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 112574520,
+      "estimated_coverage_candidate_pairs": 133548,
+      "estimated_anchor_count": 11129,
+      "boundary_vertices": 2610
+    },
+    {
+      "instance_uid": "smr37503_26k_1x7",
+      "relative_source_path": "data/instances/smr37503_26k_1x7.instance.json",
+      "sha256": "b04c782d959f3c2274af0ec60a7e066e5188412e5fe69a486126ba22ef692989",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 66556728,
+      "estimated_coverage_candidate_pairs": 842391,
+      "estimated_anchor_count": 25527,
+      "boundary_vertices": 1134
+    },
+    {
+      "instance_uid": "smr37503_44k_2d4",
+      "relative_source_path": "data/instances/smr37503_44k_2d4.instance.json",
+      "sha256": "430d2fbcf60cf929e270061b42f8fbae5f3c8a2a402c745a3e783a82e07cc3de",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 82563296,
+      "estimated_coverage_candidate_pairs": 2129664,
+      "estimated_anchor_count": 44368,
+      "boundary_vertices": 794
+    },
+    {
+      "instance_uid": "smr51583_11k_1l4",
+      "relative_source_path": "data/instances/smr51583_11k_1l4.instance.json",
+      "sha256": "b2f65c43d06186510873a3816ff758dc3ede56e897cbcf3acf13f1c1d4e1bab8",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 154070700,
+      "estimated_coverage_candidate_pairs": 133128,
+      "estimated_anchor_count": 11094,
+      "boundary_vertices": 3290
+    },
+    {
+      "instance_uid": "spg-c-poly6002_28k_1s4",
+      "relative_source_path": "data/instances/spg-c-poly6002_28k_1s4.instance.json",
+      "sha256": "c2c4108a5c766d46791aa0bfea5676b350503a01ec2ebc625e37bf1f8c4adf86",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 130277700,
+      "estimated_coverage_candidate_pairs": 442352,
+      "estimated_anchor_count": 27647,
+      "boundary_vertices": 2562
+    },
+    {
+      "instance_uid": "spg-c-poly6002_33k_2l5",
+      "relative_source_path": "data/instances/spg-c-poly6002_33k_2l5.instance.json",
+      "sha256": "f92f465426876b04d5b41ac7a349cf8316e5619a8577e96c1b1a2708a1004810",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 36348032,
+      "estimated_coverage_candidate_pairs": 1693120,
+      "estimated_anchor_count": 32560,
+      "boundary_vertices": 718
+    },
+    {
+      "instance_uid": "srpg110103_7405_1x3",
+      "relative_source_path": "data/instances/srpg110103_7405_1x3.instance.json",
+      "sha256": "6b5c1f130e3b77bbc067f66cf6186818021d250b87e2cb9aa2309f66cc6a2681",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 22608288,
+      "estimated_coverage_candidate_pairs": 66645,
+      "estimated_anchor_count": 7405,
+      "boundary_vertices": 1096
+    },
+    {
+      "instance_uid": "srpg115_101k_2p5",
+      "relative_source_path": "data/instances/srpg115_101k_2p5.instance.json",
+      "sha256": "3ef176713b6b47e13e3952484a382b503ca5703f474dbd7b4e7e9db22d66f9f9",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 138116160,
+      "estimated_coverage_candidate_pairs": 8476272,
+      "estimated_anchor_count": 100908,
+      "boundary_vertices": 806
+    },
+    {
+      "instance_uid": "srpg126_25k_1d5",
+      "relative_source_path": "data/instances/srpg126_25k_1d5.instance.json",
+      "sha256": "4b9aa372b60932d5326b34d462d6994c6c32007700cf71bb9186b1b517a32ff4",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 125938560,
+      "estimated_coverage_candidate_pairs": 533295,
+      "estimated_anchor_count": 25395,
+      "boundary_vertices": 1424
+    },
+    {
+      "instance_uid": "srpg126_25k_1p5",
+      "relative_source_path": "data/instances/srpg126_25k_1p5.instance.json",
+      "sha256": "1cc2cd07b7ece8d3db50c99ff7d4ec1327a8a1270e18b7530cbaec352442becf",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 125938560,
+      "estimated_coverage_candidate_pairs": 533295,
+      "estimated_anchor_count": 25395,
+      "boundary_vertices": 1424
+    },
+    {
+      "instance_uid": "srpg22373_26k_1p3",
+      "relative_source_path": "data/instances/srpg22373_26k_1p3.instance.json",
+      "sha256": "2be64f7a7b6430ff0801055d249f69fac3c0634c8e556272005f940b7f12d667",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 197853288,
+      "estimated_coverage_candidate_pairs": 128230,
+      "estimated_anchor_count": 25646,
+      "boundary_vertices": 3464
+    },
+    {
+      "instance_uid": "srpg224_11k_1d4",
+      "relative_source_path": "data/instances/srpg224_11k_1d4.instance.json",
+      "sha256": "4408a1f4f109b4b82929fdfc0ceb600ee685e9e6e3ac731f0accddffcfbf1c6e",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 54650688,
+      "estimated_coverage_candidate_pairs": 133572,
+      "estimated_anchor_count": 11131,
+      "boundary_vertices": 1216
+    },
+    {
+      "instance_uid": "srpg2839_25k_1d7",
+      "relative_source_path": "data/instances/srpg2839_25k_1d7.instance.json",
+      "sha256": "e340e47e9d4f93d47922578c2e66046e56f83f45ead06f9407a0bf99bc91448c",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 117006010,
+      "estimated_coverage_candidate_pairs": 936026,
+      "estimated_anchor_count": 25298,
+      "boundary_vertices": 1706
+    },
+    {
+      "instance_uid": "srpg2839_25k_1d7b",
+      "relative_source_path": "data/instances/srpg2839_25k_1d7b.instance.json",
+      "sha256": "1077b15c5904f864355eacfb8c14a9bce27eae40d0ec962fb8b8da6c2b882d6c",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 117006010,
+      "estimated_coverage_candidate_pairs": 936026,
+      "estimated_anchor_count": 25298,
+      "boundary_vertices": 1706
+    },
+    {
+      "instance_uid": "srpg8529_28k_2s2",
+      "relative_source_path": "data/instances/srpg8529_28k_2s2.instance.json",
+      "sha256": "66cffb81f4237b18c4b108b214a0301305648637ea63105bd2b491505e2aa0e1",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 140815488,
+      "estimated_coverage_candidate_pairs": 455040,
+      "estimated_anchor_count": 28440,
+      "boundary_vertices": 1496
+    },
+    {
+      "instance_uid": "u1817_69k_2x5",
+      "relative_source_path": "data/instances/u1817_69k_2x5.instance.json",
+      "sha256": "7f5a18aeb071b8883b7a646fbb708de99947bcc7cfd465d978f600bfe19ad040",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 100459008,
+      "estimated_coverage_candidate_pairs": 5828928,
+      "estimated_anchor_count": 69392,
+      "boundary_vertices": 936
+    },
+    {
+      "instance_uid": "uniform00030001_23k_1x8",
+      "relative_source_path": "data/instances/uniform00030001_23k_1x8.instance.json",
+      "sha256": "c27dedbb6d4c4d2b6d1edea5feb1fd35f285ea030931a3a58f858f0540793dea",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 9014460,
+      "estimated_coverage_candidate_pairs": 939520,
+      "estimated_anchor_count": 23488,
+      "boundary_vertices": 254
+    },
+    {
+      "instance_uid": "uniform00030001_94k_2x8",
+      "relative_source_path": "data/instances/uniform00030001_94k_2x8.instance.json",
+      "sha256": "0804f8c988010c3a4d7e034afad459383706e459aed620c2c96af2d9044c7b1b",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 36057840,
+      "estimated_coverage_candidate_pairs": 15032320,
+      "estimated_anchor_count": 93952,
+      "boundary_vertices": 254
+    },
+    {
+      "instance_uid": "vm1084_31k_2x3",
+      "relative_source_path": "data/instances/vm1084_31k_2x3.instance.json",
+      "sha256": "8f5353de09b3d2b49eb7b3b39371286a100e554973d81f5f747c9e8cab87893d",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 52939008,
+      "estimated_coverage_candidate_pairs": 1131120,
+      "estimated_anchor_count": 31420,
+      "boundary_vertices": 1104
+    },
+    {
+      "instance_uid": "world0006000_42k_1p4",
+      "relative_source_path": "data/instances/world0006000_42k_1p4.instance.json",
+      "sha256": "2993e58264cd6a307736a5ce94acec065d9a484441a3cc747c0cbeec60a012d8",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 51175940,
+      "estimated_coverage_candidate_pairs": 509808,
+      "estimated_anchor_count": 42484,
+      "boundary_vertices": 724
+    },
+    {
+      "instance_uid": "xia16928_10k_1p4",
+      "relative_source_path": "data/instances/xia16928_10k_1p4.instance.json",
+      "sha256": "b7082cc31cc709b22aa09769ce7cc203afc3cf10f1b8def2f0d1b5aa4aeda208",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 23031760,
+      "estimated_coverage_candidate_pairs": 124536,
+      "estimated_anchor_count": 10378,
+      "boundary_vertices": 1240
+    },
+    {
+      "instance_uid": "xib32892_14k_1s4",
+      "relative_source_path": "data/instances/xib32892_14k_1s4.instance.json",
+      "sha256": "8ec27645479e69930abd56a7973d23a7d97c9973ee6d34b710265dac2c4e4ef4",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 17978688,
+      "estimated_coverage_candidate_pairs": 223632,
+      "estimated_anchor_count": 13977,
+      "boundary_vertices": 936
+    },
+    {
+      "instance_uid": "xmc10150_64k_2l5",
+      "relative_source_path": "data/instances/xmc10150_64k_2l5.instance.json",
+      "sha256": "989380fcfd40ca6479de6dc57e8de465bb8559a7a26c91b6669cdb822bd5c831",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 29122560,
+      "estimated_coverage_candidate_pairs": 3309280,
+      "estimated_anchor_count": 63640,
+      "boundary_vertices": 316
+    },
+    {
+      "instance_uid": "xqc2175_223k_2p12",
+      "relative_source_path": "data/instances/xqc2175_223k_2p12.instance.json",
+      "sha256": "76b4d197c40838ad9ad6162b318047d3f9f2ba9adab509881a202d733a90fe79",
+      "number_of_cutters": 2,
+      "estimated_raster_point_tests": 133564200,
+      "estimated_coverage_candidate_pairs": 71380480,
+      "estimated_anchor_count": 223064,
+      "boundary_vertices": 354
+    },
+    {
+      "instance_uid": "xqd4966_18k_1p5",
+      "relative_source_path": "data/instances/xqd4966_18k_1p5.instance.json",
+      "sha256": "19d08dcc43f16d73d28a972958df3d432dabb41f79955eda93678cf3b1eb762c",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 13128192,
+      "estimated_coverage_candidate_pairs": 387933,
+      "estimated_anchor_count": 18473,
+      "boundary_vertices": 384
+    },
+    {
+      "instance_uid": "xrb14233_21k_1d6",
+      "relative_source_path": "data/instances/xrb14233_21k_1d6.instance.json",
+      "sha256": "c88ec9d09f83bff6da8fb761102a9120ff0fa5ebf25a6c67af47bdc9009a88d1",
+      "number_of_cutters": 1,
+      "estimated_raster_point_tests": 54366310,
+      "estimated_coverage_candidate_pairs": 659744,
+      "estimated_anchor_count": 20617,
+      "boundary_vertices": 1766
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+Test project /Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z
+      Start  1: geometry
+ 1/23 Test  #1: geometry ..........................   Passed    1.11 sec
+      Start  2: algorithms
+ 2/23 Test  #2: algorithms ........................***Failed    0.56 sec
+[2026-12-01T04:22:36][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-square.instance.json
+[2026-12-01T04:22:36][INFO][tid=0x1fb061300][reader] loaded uid=tiny-square region_cells=4 cutters=1
+[2026-12-01T04:22:36][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/tiny-hole-multicutter.instance.json
+[2026-12-01T04:22:36][INFO][tid=0x1fb061300][reader] loaded uid=tiny-hole-multicutter region_cells=8 cutters=2
+[2026-12-01T04:22:36][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/phase8-relocation.instance.json
+[2026-12-01T04:22:36][INFO][tid=0x1fb061300][reader] loaded uid=phase8-relocation region_cells=60 cutters=2
+[2026-12-01T04:22:36][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/tests/fixtures/instances/phase8-staircase.instance.json
+[2026-12-01T04:22:36][INFO][tid=0x1fb061300][reader] loaded uid=phase8-staircase region_cells=40 cutters=2
+strip: passed
+partition: passed
+local: passed
+test_algorithms failed: zero-budget local search must retain attribution metadata
+
+      Start  3: io
+ 3/23 Test  #3: io ................................   Passed    0.37 sec
+      Start  4: execution_control
+ 4/23 Test  #4: execution_control .................   Passed    0.50 sec
+      Start  5: decomposition
+ 5/23 Test  #5: decomposition .....................   Passed    0.28 sec
+      Start  6: rooted_flow
+ 6/23 Test  #6: rooted_flow .......................   Passed    0.22 sec
+      Start  7: rooted_flow_official_verifier
+ 7/23 Test  #7: rooted_flow_official_verifier .....   Passed    0.23 sec
+      Start  8: solution_metrics
+ 8/23 Test  #8: solution_metrics ..................   Passed    0.04 sec
+      Start  9: runtime_config
+ 9/23 Test  #9: runtime_config ....................   Passed    0.05 sec
+      Start 10: solver_result
+10/23 Test #10: solver_result .....................   Passed    0.04 sec
+      Start 11: instance_profiler
+11/23 Test #11: instance_profiler .................   Passed    0.07 sec
+      Start 12: solver_policy
+12/23 Test #12: solver_policy .....................   Passed    0.07 sec
+      Start 13: reference_comparison
+13/23 Test #13: reference_comparison ..............   Passed    0.04 sec
+      Start 14: benchmark_resources
+14/23 Test #14: benchmark_resources ...............   Passed    2.15 sec
+      Start 15: benchmark_cli
+15/23 Test #15: benchmark_cli .....................   Passed    1.22 sec
+      Start 16: benchmark_reports
+16/23 Test #16: benchmark_reports .................   Passed    0.37 sec
+      Start 17: visualization
+17/23 Test #17: visualization .....................   Passed    0.46 sec
+      Start 18: official_pyutils_compat
+18/23 Test #18: official_pyutils_compat ...........   Passed    0.72 sec
+      Start 19: decomposition_official
+19/23 Test #19: decomposition_official ............   Passed    0.19 sec
+      Start 20: contest_instance_classification
+20/23 Test #20: contest_instance_classification ...   Passed    0.16 sec
+      Start 21: auto_solve_cli
+21/23 Test #21: auto_solve_cli ....................   Passed    2.29 sec
+      Start 22: runtime_config_cli
+22/23 Test #22: runtime_config_cli ................   Passed    0.10 sec
+      Start 23: tier_light_campaign
+23/23 Test #23: tier_light_campaign ...............   Passed    0.06 sec
+
+96% tests passed, 1 tests failed out of 23
+
+Total Test time (real) =  11.32 sec
+
+The following tests FAILED:
+	  2 - algorithms (Failed)
+Errors while running CTest

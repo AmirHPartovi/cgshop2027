@@ -453,6 +453,13 @@ int main() {
         checkAlgorithm("local", *multi,
                        [&] { return cgshop2027::LocalSearch(*multi, initial).solve(1.0); },
                        passed);
+        const auto timeoutLocal = cgshop2027::LocalSearch(*multi, initial).solve(0.0);
+        require(timeoutLocal.meta.count("requested_algorithm") != 0 &&
+                    timeoutLocal.meta.at("requested_algorithm") == "local" &&
+                    timeoutLocal.meta.count("algorithm_implementation") != 0 &&
+                    timeoutLocal.meta.at("algorithm_implementation") == "local" &&
+                    timeoutLocal.meta.count("candidate_source") != 0,
+                "zero-budget local search must retain attribution metadata");
         checkAlgorithm("anchor-cover", *multi,
                        [&] {
                            return cgshop2027::AnchorCoverAlgorithm(*multi).solve(1.0);

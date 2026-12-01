@@ -1,0 +1,50 @@
+[
+  {
+    "pilot_slot": "A",
+    "instance_uid": "ics39603_9468_1l5",
+    "relative_source_path": "data/instances/ics39603_9468_1l5.instance.json",
+    "sha256": "1bfe30ac59bdc1079d9fa8237626c01b4022af8010916a2d14bb0b2bd5aeb9c8",
+    "number_of_cutters": 1,
+    "estimated_raster_point_tests": 4290400,
+    "estimated_coverage_candidate_pairs": 123084,
+    "estimated_anchor_count": 9468,
+    "boundary_vertices": 346,
+    "selection_rationale": "lowest workload LIGHT single-cutter instance"
+  },
+  {
+    "pilot_slot": "B",
+    "instance_uid": "iso331_102k_2p3",
+    "relative_source_path": "data/instances/iso331_102k_2p3.instance.json",
+    "sha256": "5d80220410e890da054229e4c45879f1b45d69d1be38b982959ade7e9ac8544a",
+    "number_of_cutters": 2,
+    "estimated_raster_point_tests": 73509840,
+    "estimated_coverage_candidate_pairs": 2030720,
+    "estimated_anchor_count": 101536,
+    "boundary_vertices": 386,
+    "selection_rationale": "median-workload LIGHT two-cutter instance"
+  },
+  {
+    "pilot_slot": "C",
+    "instance_uid": "bgf4475_195k_3l3",
+    "relative_source_path": "data/instances/bgf4475_195k_3l3.instance.json",
+    "sha256": "30cf3a3eb83a8aeb23c260bc5631f656bf2f4f435fcfcc46e602ba7f836804d5",
+    "number_of_cutters": 3,
+    "estimated_raster_point_tests": 118765440,
+    "estimated_coverage_candidate_pairs": 35102160,
+    "estimated_anchor_count": 195012,
+    "boundary_vertices": 360,
+    "selection_rationale": "unique LIGHT three-cutter instance"
+  },
+  {
+    "pilot_slot": "D",
+    "instance_uid": "srpg22373_26k_1p3",
+    "relative_source_path": "data/instances/srpg22373_26k_1p3.instance.json",
+    "sha256": "2be64f7a7b6430ff0801055d249f69fac3c0634c8e556272005f940b7f12d667",
+    "number_of_cutters": 1,
+    "estimated_raster_point_tests": 197853288,
+    "estimated_coverage_candidate_pairs": 128230,
+    "estimated_anchor_count": 25646,
+    "boundary_vertices": 3464,
+    "selection_rationale": "highest primary-workload LIGHT instance"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "branch": "main",
+  "head": "69726d4f8f5433f8c76746e7ff75f03f976ab6d8",
+  "status": "## main...origin/main\n?? build/benchmarks/\n",
+  "staged_diff": "",
+  "unstaged_diff": "",
+  "untracked_files": [
+    "build/benchmarks/tier-light-audit-20261201T000642Z/input/input-integrity.json",
+    "build/benchmarks/tier-light-audit-20261201T000642Z/input/light-manifest.tsv",
+    "build/benchmarks/tier-light-audit-20261201T000642Z/planning/pilot-selections.json"
+  ],
+  "preserved_user_changes": "none observed in initial baseline"
+}

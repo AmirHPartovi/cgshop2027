@@ -1,0 +1,1 @@
+{"timestamp_unix":1796086259.3738172,"elapsed_seconds":0.03414212499956193,"aggregate_rss_kib":3552,"aggregate_cpu_seconds":0.0,"process_count":1,"processes":[{"pid":30208,"ppid":2443,"rss_kib":3552,"cpu_seconds":0.0,"command":"/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release/bin/solver"}]}

@@ -131,6 +131,11 @@ if(Python3_Interpreter_FOUND)
                 $<TARGET_FILE:solver>
                 ${PROJECT_SOURCE_DIR}/tests/fixtures/instances/tiny-square.instance.json
     )
+    add_test(
+        NAME tier_light_campaign
+        COMMAND ${Python3_EXECUTABLE}
+                ${PROJECT_SOURCE_DIR}/tests/test_tier_light_campaign.py
+    )
 endif()
 
 if(CGSHOP_ENABLE_ROOTED_FLOW_SCIP)

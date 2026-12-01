@@ -1,0 +1,2 @@
+[2026-12-01T04:23:37][INFO][tid=0x1fb061300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/ics39603_9468_1l5.instance.json
+[2026-12-01T04:23:37][INFO][tid=0x1fb061300][reader] loaded uid=ics39603_9468_1l5 region_cells=9468 cutters=1

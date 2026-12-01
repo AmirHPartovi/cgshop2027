@@ -1,0 +1,22 @@
+{
+  "benchmark_jobs": 1,
+  "difficulty_tier_filter": [
+    "all"
+  ],
+  "exact_solver_max_candidates": 0,
+  "exact_solving_policy": "ip_kont_surrogate",
+  "heuristic_portfolio": [
+    "frederickson",
+    "mstc"
+  ],
+  "lns_iterations": 100000,
+  "lns_max_anchors": 267677,
+  "lns_max_move_anchors": 16,
+  "memory_limit_mib": 2048,
+  "random_seed": 2027,
+  "solver_wall_clock_limit": null,
+  "threads_per_solver": 1,
+  "tsp_max_anchors": 267677,
+  "two_opt_passes": 12,
+  "validation_wall_clock_limit": null
+}

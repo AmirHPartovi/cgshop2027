@@ -50,10 +50,18 @@ Solution LocalSearch::solve(double timeoutSeconds) {
             std::chrono::duration<double>(std::chrono::steady_clock::now() - start)
                 .count());
         best.meta["execution_status"] = "TIME_LIMIT_WITH_FEASIBLE_CANDIDATE";
+        best.meta["requested_algorithm"] = "local";
+        best.meta["algorithm_implementation"] = "local";
+        best.meta["candidate_source"] = "local_timeout_incumbent";
+        best.meta["fallback_used"] = "false";
         return best;
     }
     if (ExecutionControl::instance().cancelled()) {
         best.meta["execution_status"] = "TIME_LIMIT_WITH_FEASIBLE_CANDIDATE";
+        best.meta["requested_algorithm"] = "local";
+        best.meta["algorithm_implementation"] = "local";
+        best.meta["candidate_source"] = "local_timeout_incumbent";
+        best.meta["fallback_used"] = "false";
         return best;
     }
     return finishCandidate(

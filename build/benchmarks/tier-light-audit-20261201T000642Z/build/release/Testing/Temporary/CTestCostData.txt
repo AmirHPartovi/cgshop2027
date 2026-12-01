@@ -1,0 +1,24 @@
+geometry 1 1.02332
+algorithms 1 0.369249
+io 1 0.327463
+execution_control 1 0.311497
+decomposition 1 0.370766
+rooted_flow 1 0.202127
+rooted_flow_official_verifier 1 0.346249
+solution_metrics 1 0.038102
+runtime_config 1 0.0461466
+solver_result 1 0.0427542
+instance_profiler 1 0.0622673
+solver_policy 1 0.0689192
+reference_comparison 1 0.0430406
+benchmark_resources 1 2.09366
+benchmark_cli 1 1.42274
+benchmark_reports 1 0.354501
+visualization 1 0.449313
+official_pyutils_compat 1 0.769974
+decomposition_official 1 0.189018
+contest_instance_classification 1 0.164368
+auto_solve_cli 1 2.19846
+runtime_config_cli 1 0.0989631
+tier_light_campaign 2 0.0389995
+---

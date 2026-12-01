@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/cmake_install.cmake",
+		"/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-audit-20261201T000642Z/build/release-local-fix-20261201T005228Z/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
