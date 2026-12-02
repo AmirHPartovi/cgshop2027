@@ -1,0 +1,106 @@
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#FFFFFF"
+    primaryColor: "#EFF6FF"
+    primaryBorderColor: "#3B82F6"
+    primaryTextColor: "#1E293B"
+    lineColor: "#94A3B8"
+    secondaryColor: "#F1F5F9"
+    tertiaryColor: "#F8FAFC"
+    clusterBkg: "#F8FAFC"
+    clusterBorder: "#CBD5E1"
+    fontSize: "14px"
+  flowchart:
+    curve: basis
+    padding: 20
+    nodeSpacing: 60
+    rankSpacing: 70
+    htmlLabels: true
+---
+flowchart LR
+    CLI["solver -i INSTANCE -o OUTPUT<br/>--mode heuristic ip-kont decompose<br/>optional -a ALGO -t SEC --config FILE"]
+
+    subgraph CFG["1 - configuration layer"]
+        direction TB
+        LOAD["RuntimeConfig.load<br/>config default.json or --config FILE"]
+        OVR["CLI overrides<br/>seed, timeouts, LNS params, portfolio"]
+        GUARD{"validate + guards<br/>-a needs heuristic mode<br/>one algorithm per process<br/>outputs must not exist"}
+        LOAD --> OVR --> GUARD
+    end
+    CLI --> LOAD
+    GUARD -->|error| FAILR["write OUTPUT.result.json<br/>status Failed + reason<br/>EXIT FAILURE"]
+
+    subgraph IN["2 - input and model"]
+        direction TB
+        READ["InstanceReader.readInstance<br/>resolveInputPath + embedded Json parser"]
+        PROB{"Problem.validate<br/>rings, orientation, raster, cutter count"}
+        READ --> PROB
+    end
+    GUARD -->|ok| REPR["write OUTPUT.config.json<br/>effective runtime report"]
+    REPR --> READ
+    PROB -->|invalid throws| FAILR
+
+    MODE{"solver_mode from<br/>config solver_modes.json"}
+    PROB -->|ok| MODE
+    MODE -->|"ip-kont - DISABLED"| UNAV["typed Unavailable result<br/>exact model not implemented<br/>no solution written, EXIT FAILURE"]
+    MODE -->|heuristic| HYB["hybrid portfolio<br/>default algorithm entry"]
+    MODE -->|decompose| DEC["DecomposeSolver"]
+
+    BUDGET["deadline budget<br/>timeout = min instance, algorithm, global<br/>reserve = min 5s, max 0.25s, 20 pct of run<br/>SIGALRM watchdog + ExecutionControl"]
+    HYB --> BUDGET
+    DEC --> BUDGET
+
+    subgraph DECOMP["decompose internals - heuristic"]
+        direction TB
+        RP["RegionPartitioner.partition<br/>adaptive connected regions"]
+        LSS["LocalSubproblemSolver<br/>heuristic local route options"]
+        MS["MergeSolver.merge<br/>greedy assignment + connector merge"]
+        LNSD["optional LNS improvement"]
+        RP --> LSS --> MS --> LNSD
+    end
+    DEC --> RP
+
+    subgraph SEARCH["3 - cooperative search"]
+        direction TB
+        PORT["portfolio candidates<br/>partition incumbent<br/>frederickson, mstc, configured extras"]
+        LNSH["anchor-relocation LNS<br/>keeps best validated incumbent"]
+        PORT --> LNSH
+    end
+    BUDGET --> PORT
+    LNSD --> CAN
+    LNSH --> CAN["Solution candidate<br/>meta requested_algorithm, candidate_source"]
+
+    CAN -->|"cancelled before candidate"| FB["partition fallback<br/>heuristic boundary only<br/>candidate_source partition_fallback"]
+    FB --> CAN2["fallback candidate"]
+    CAN --> VLD
+    CAN2 --> VLD
+
+    VLD{"Solution.validate<br/>uid, exactly k tours, rectilinear,<br/>full swept coverage"}
+    VLD -->|reject| FAILR
+    VLD -->|pass| WR["SolutionWriter.write<br/>OUTPUT solution.json"]
+    WR --> RES["SolverResult report<br/>OUTPUT.result.json<br/>FeasibleNotProven or TimedOutWithIncumbent<br/>optimality_proved always false"]
+    RES --> OK["EXIT SUCCESS"]
+
+    subgraph OFF["4 - external official check, NOT invoked by CLI"]
+        direction TB
+        OFFV["scripts validate.py<br/>official cgshop2027_pyutils"]
+        BATCH["benchmark.py --official<br/>auto_solve.py mandatory gate"]
+        OFFV --- BATCH
+    end
+    OK -.->|separate step| OFFV
+
+    classDef phase fill:#EFF6FF,stroke:#3B82F6,stroke-width:1.5px,color:#1E293B
+    classDef gate fill:#FFF7ED,stroke:#D97706,stroke-width:1.5px,color:#1E293B
+    classDef fallback fill:#FEF3C7,stroke:#D97706,stroke-width:1.5px,color:#1E293B
+    classDef failure fill:#FEE2E2,stroke:#DC2626,stroke-width:1.5px,color:#1E293B
+    classDef external fill:#F8FAFC,stroke:#94A3B8,stroke-width:1.5px,stroke-dasharray:5 4,color:#475569
+    classDef disabled fill:#F5F3FF,stroke:#8B5CF6,stroke-width:1.5px,color:#1E293B
+
+    class LOAD,OVR,REPR,READ,RP,LSS,MS,LNSD,PORT,LNSH,WR,RES phase
+    class GUARD,PROB,VLD,MODE gate
+    class FB,CAN2 fallback
+    class FAILR,UNAV failure
+    class OFFV,BATCH external
+    class HYB,DEC,BUDGET,CAN,OK phase

@@ -1,0 +1,244 @@
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#FFFFFF"
+    primaryColor: "#EFF6FF"
+    primaryBorderColor: "#64748B"
+    primaryTextColor: "#1E293B"
+    lineColor: "#94A3B8"
+    secondaryColor: "#F1F5F9"
+    tertiaryColor: "#F8FAFC"
+    fontSize: "14px"
+---
+classDiagram
+    namespace CoreDomainModel {
+        class Problem {
+            +String instanceUid
+            +int numberOfCutters
+            +validate() bool
+            +regionCells() HashSet
+            +isCovered(tours) bool
+        }
+        class Solution {
+            +List~Tour~ tours
+            +Map meta
+            +validate(problem) bool
+        }
+        class SolverResult {
+            +internalValidation status
+            +completion status
+            +optimalityProved bool
+            +toJson() String
+        }
+        class RuntimeConfig {
+            +solverMode
+            +timeouts, seed, LNS params
+            +load(path)$ RuntimeConfig
+            +validate() void
+        }
+        class ExecutionControl {
+            +instance()$ ExecutionControl
+            +setDeadline(t)
+            +checkpoint()
+            +killActiveChildProcess()$
+        }
+        class Point {
+            x, y, Manhattan, hash
+        }
+        class Polyomino
+        class GeometryUtils {
+            free functions
+            NOT on solver path
+        }
+    }
+
+    namespace IOJsonBoundary {
+        class Json {
+            embedded parser, 18KB header
+        }
+        class InstanceReader {
+            +readInstance(path)$ Problem
+        }
+        class SolutionReader {
+            +read(path)$ Solution
+        }
+        class SolutionWriter {
+            +write(solution, problem)$ void
+        }
+    }
+
+    namespace Utils {
+        class Logger {
+            +instance()$ Logger
+            debug info warning error
+        }
+        class Timer {
+            header-only
+            Timer.cpp is empty
+        }
+    }
+
+    namespace AlgorithmContractAndEngine {
+        class BaseAlgorithm {
+            <<abstract>>
+            +solve(timeout)* Solution
+            +makeSolution(problem, groups)$ Solution
+            +coverageCenters(problem)$ List
+            +finishCandidate(...) Solution
+        }
+        class TourConstruction {
+            <<static>>
+            +coveringAnchors(problem)$
+            +boustrophedon(anchors)$
+            +spanningTreeWalk(anchors)$
+            +tspCov(anchors, caps)$
+            +splitFrederickson(tour, k)$
+            +mstc(anchors, k)$
+            +connectedGrowthTours(anchors, k)$
+            +improveLns(problem, solution)$
+            +stripIlpTours(anchors, k)$
+        }
+    }
+
+    namespace ConcreteAlgorithms16 {
+        class StripAlgorithm["strip"]
+        class PartitioningAlgorithm["partition - universal fallback"]
+        class LocalSearch["local"]
+        class AnchorCoverAlgorithm["anchor-cover, anchor"]
+        class BalancedGreedyRouteAlgorithm["balanced-greedy, greedy"]
+        class BoustrophedonAlgorithm["boustrophedon, a1, zigzag"]
+        class StcAlgorithm["stc, a2"]
+        class TspCovAlgorithm["tsp-cov, a3"]
+        class FredericksonSplitAlgorithm["frederickson, b1"]
+        class MstcAlgorithm["mstc, b2"]
+        class RegionPartitionAssignAlgorithm["region-partition, b3"]
+        class IlpAlgorithm["ilp, c1"]
+        class ConnectedGrowthAlgorithm["connected-growth, legacy column-gen c2 bap"]
+        class LnsMultiCutterAlgorithm["lns, d1"]
+        class HybridSolver["hybrid, e - public heuristic mode"]
+        class DecomposeSolver["decompose - public mode"]
+    }
+
+    namespace DecompositionSupport {
+        class RegionPartitioner {
+            +partition(problem) RegionPartition
+        }
+        class LocalSubproblemSolver {
+            +solve(problem, subproblem)
+        }
+        class MergeSolver {
+            +merge(problem, results) MergeResult
+        }
+    }
+
+    namespace ScipBackendOptionalOFF {
+        class ScipBackend {
+            +solve(model) ScipSolveResult
+            +presolveOnly(model)
+            +audit(model)
+        }
+        class RootedFlowBuilder {
+            +buildGeneralIntegerP1b(instance)$ LinearModel
+        }
+        class RootedFlowDecoder {
+            decode assignment to tours
+        }
+        class OfficialInput {
+            official instance decode, 36KB
+        }
+        class OfficialSolutionSerializer
+        class LinearModel
+        class NativeMemoryTrace
+        class ScipJson["Json - small parser"]
+        class ScipP1bMain["scip_p1b_solver exe"]
+        class ScipIrMain["scip_ir_solver exe"]
+    }
+
+    class KontCmd["kont_cmd - EXTERNAL"] {
+        <<external>>
+        found at CMake time, macOS path
+    }
+    class Pyutils["cgshop2027_pyutils - official checker"] {
+        <<external python>>
+    }
+    class ScipSdk["SCIP SDK"] {
+        <<external>>
+        needs CGSHOP_ENABLE_ROOTED_FLOW_SCIP
+    }
+
+    class Main["solver main.cpp"] {
+        <<executable>>
+        parseOptions + applyOverrides
+        mode dispatch + 16 legacy names
+        final validation gate
+        timeout fallback boundary
+    }
+
+    Main ..> RuntimeConfig : loads + overrides
+    Main ..> InstanceReader : reads instance
+    Main ..> BaseAlgorithm : dispatch by name
+    Main ..> SolutionWriter : after validate
+    Main ..> SolverResult : writes result.json
+    Main ..> PartitioningAlgorithm : timeout fallback
+
+    InstanceReader ..> Json
+    InstanceReader ..> Problem : creates + validates
+    SolutionReader ..> Json
+    SolutionReader ..> Solution
+    SolutionWriter ..> Json
+    SolutionWriter ..> Solution : validates first
+    SolverResult o-- Solution
+
+    BaseAlgorithm ..> Problem
+    BaseAlgorithm ..> Solution
+    TourConstruction ..> Problem
+
+    BaseAlgorithm <|-- StripAlgorithm
+    BaseAlgorithm <|-- PartitioningAlgorithm
+    BaseAlgorithm <|-- LocalSearch
+    BaseAlgorithm <|-- AnchorCoverAlgorithm
+    BaseAlgorithm <|-- BalancedGreedyRouteAlgorithm
+    BaseAlgorithm <|-- BoustrophedonAlgorithm
+    BaseAlgorithm <|-- StcAlgorithm
+    BaseAlgorithm <|-- TspCovAlgorithm
+    BaseAlgorithm <|-- FredericksonSplitAlgorithm
+    BaseAlgorithm <|-- MstcAlgorithm
+    BaseAlgorithm <|-- RegionPartitionAssignAlgorithm
+    BaseAlgorithm <|-- IlpAlgorithm
+    BaseAlgorithm <|-- ConnectedGrowthAlgorithm
+    BaseAlgorithm <|-- LnsMultiCutterAlgorithm
+    BaseAlgorithm <|-- HybridSolver
+    BaseAlgorithm <|-- DecomposeSolver
+
+    LocalSearch ..> PartitioningAlgorithm : constructor input
+    HybridSolver ..> PartitioningAlgorithm : incumbent
+    HybridSolver ..> FredericksonSplitAlgorithm : portfolio
+    HybridSolver ..> MstcAlgorithm : portfolio
+    HybridSolver ..> TourConstruction : improveLns
+    LnsMultiCutterAlgorithm ..> TourConstruction
+    IlpAlgorithm ..> KontCmd : child process
+    IlpAlgorithm ..> PartitioningAlgorithm : fallback
+
+    DecomposeSolver ..> RegionPartitioner
+    DecomposeSolver ..> LocalSubproblemSolver
+    DecomposeSolver ..> MergeSolver
+    MergeSolver ..> Solution
+
+    ScipP1bMain ..> OfficialInput
+    ScipP1bMain ..> RootedFlowBuilder
+    ScipP1bMain ..> ScipBackend
+    ScipP1bMain ..> RootedFlowDecoder
+    ScipIrMain ..> LinearModel
+    RootedFlowBuilder ..> LinearModel
+    ScipBackend ..> LinearModel
+    ScipBackend ..> ScipSdk : links
+    RootedFlowDecoder ..> OfficialSolutionSerializer
+    ScipJson ..> LinearModel
+
+    note for IlpAlgorithm "SURROGATE: KONT vertical-column assignment.<br/>Not exact for closed-tour makespan.<br/>Public ip-kont mode is DISABLED - this is only<br/>the legacy -a ilp component override."
+    note for ConnectedGrowthAlgorithm "Legacy names column-gen, c2, bap.<br/>Heuristic connected growth, no column generation.<br/>Defined in ColumnGenerationAlgorithm.cpp."
+    note for TourConstruction "Shared 39KB engine used by a1 a2 a3 b1 b2 b3,<br/>connected-growth, lns, hybrid, decompose.<br/>stripIlpTours is NOT called by the ilp path."
+    note for GeometryUtils "Not called by the solver path - deletion candidate."
+    note for DecomposeSolver "Heuristic partition + local options + merge.<br/>Never proven globally optimal."
+    note for Pyutils "Invoked only from Python scripts,<br/>never from the C++ CLI."

@@ -1,0 +1,101 @@
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#FFFFFF"
+    primaryColor: "#EFF6FF"
+    primaryBorderColor: "#64748B"
+    primaryTextColor: "#1E293B"
+    lineColor: "#94A3B8"
+    fontSize: "15px"
+    cScale0: "#0077BB"
+    cScale1: "#009988"
+    cScale2: "#EE7733"
+    cScale3: "#33BBEE"
+    cScale4: "#CC3311"
+    cScale5: "#EE3377"
+  mindmap:
+    padding: 16
+---
+mindmap
+  root((Python ecosystem - cgshop2027))
+    shared modules - used by every runner
+      runtime_config.py - merges default.json + CLI + env
+      solver_policy.py - tier portfolios from auto_policy.json
+      solver_result.py - parses result.json + selection.json
+      solution_metrics.py - canonical makespan, single source
+    single-instance solving
+      auto_solve.py - classify, portfolio, official gate
+        reads config auto_policy + instance_profiler + default
+        runs build bin solver per candidate
+        writes solution + selection.json + result.json
+        exits nonzero without an official candidate
+    batch experiments
+      benchmark.py - instance x algorithm x seed, 69KB
+        fresh solver process per trial
+        resource caps via tools solver_qualification
+        writes benchmark tsv csv jsonl + reports + svg plots
+        auto-policy mode is recorded separately
+      solve_all.py - all-pairs + PNG SVG snapshots
+        reads master-table, writes all-results tsv
+      evaluate_all.py - official evaluation of artifacts
+      run_paper_algorithms.py - selected paper algorithms
+      summarize_benchmark.py - regen reports from tsv, no rerun, 59KB
+      reference_comparison.py - best vs reference gaps
+    profiling + tiering chain
+      profile_instances.py - features + bounded pilot
+        writes profile.json tsv summary + runtime svg
+        thresholds from instance_profiler.json
+      classify_contest_instances.py - inventory into LIGHT MEDIUM HEAVY
+      tier_light_campaign.py - plan + run-pilot + analysis, resumable
+    native rooted-flow path
+      native_rooted_flow_pipeline.py - staged, hashed, 32KB
+        stage 1 build python instance context
+        stage 2 call native scip_p1b_solver
+        stage 3 normalize via tools rooted_flow
+        stage 4 verify + pyutils publish
+      p4_5_benchmark.py - native vs Python reference timing
+      tools rooted_flow - reference implementation
+        ir.py - solver-independent model
+        graph.py - unit graph + arcs
+        builder.py - general integer + binary expanded
+        decoder.py - assignment to tours
+        normalization.py - mandatory normalization
+        verifier.py + a1.py + pyutils_adapter.py - verification
+    validation stack
+      validate.py - thin adapter to official checker
+      differential_validate.py - C++ checker vs official, mutated cases
+      internal_solution_check - C++ helper executable
+      official rule - internal pass is never enough
+    visualization
+      visualize.py - thin wrapper, 2KB
+      visualize_solution.py - real renderer, 24KB
+        static SVG + animated tours
+        not a substitute for official checker
+    instance census - tools package
+      census.py - orchestrator, atomic run dirs
+      geometry.py - official raster summaries
+      model_counts.py - canonical A1 counter
+      records.py - version-2 JSONL schema
+      reconcile.py - read-only verification
+      build_report.py - deterministic rankings
+      a3_pilot_audit.py - pilot audit, 41KB
+    research side-quests
+      ilp_coverage.py - gurobi_cl set-cover RELAXATION STUDY
+        placement-count study only, no lower bound
+    external dependencies
+      cgshop2027_pyutils - official parser + checker
+      gurobi_cl - external binary, only ilp_coverage
+      build bin solver - the C++ executable
+      scip_p1b_solver - optional native backend
+    output artifacts - where results land
+      build results - single runs + reports
+      build benchmarks - tsv + plots + per-trial logs
+      build profiles - profiler runs
+      build test-solutions - fixture regression outputs
+      data test master-table.tsv - tracked comparison table
+    refactor notes
+      benchmark.py + summarize_benchmark.py - 128KB combined, split candidates
+      visualize.py wrapper - merge into visualize_solution.py
+      profile_instances.py vs classify_contest_instances.py - overlapping tiering logic
+      auto_solve.py duplicates portfolio logic in solver_policy.py

@@ -1,0 +1,166 @@
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#FFFFFF"
+    primaryColor: "#EFF6FF"
+    primaryBorderColor: "#64748B"
+    primaryTextColor: "#1E293B"
+    lineColor: "#94A3B8"
+    fontSize: "15px"
+    cScale0: "#0077BB"
+    cScale1: "#009988"
+    cScale2: "#EE7733"
+    cScale3: "#33BBEE"
+    cScale4: "#CC3311"
+    cScale5: "#EE3377"
+  mindmap:
+    padding: 16
+---
+mindmap
+  root((cgshop2027))
+    src - C++17 solver
+      main.cpp - CLI parsing, mode + algorithm dispatch, final gate, 31KB
+      core - domain model
+        Problem - region, cutter, raster cells, coverage test
+        Solution - k tours, meta, validate, makespan
+        SolverResult - typed statuses, result.json report
+        RuntimeConfig - default.json loader, CLI overrides, global config
+        ExecutionControl - cooperative deadline, cancel, child kill
+        Point - integer coords, Manhattan distance, hash
+        Polyomino - ring area + orientation helpers
+        GeometryUtils - free functions, NOT called on solver path
+      io - JSON boundary
+        Json.h - embedded single-header parser, 18KB
+        InstanceReader - instance.json to validated Problem
+        SolutionReader - parse existing solution candidates
+        SolutionWriter - validate before write, escaping
+        FileUtils.h - EMPTY file
+      algorithms - 16 CLI selections + shared engine
+        BaseAlgorithm - abstract contract, finishCandidate, shared helpers
+        TourConstruction - 13 static route builders, 39KB engine
+        StripAlgorithm - strip, ordered point partitioning
+        PartitioningAlgorithm - partition, THE universal fallback
+        LocalSearch - local, relocates anchors over partition incumbent
+        AnchorCoverAlgorithm - anchor-cover or anchor, greedy gain
+        BalancedGreedyRouteAlgorithm - balanced-greedy or greedy
+        BoustrophedonAlgorithm - boustrophedon, a1, zigzag
+        StcAlgorithm - stc, a2, spanning-tree walk
+        TspCovAlgorithm - tsp-cov, a3, NN + 2-opt, cap 3500 anchors
+        FredericksonSplitAlgorithm - frederickson, b1, split giant tour
+        MstcAlgorithm - mstc, b2, multi-cutter tree groups
+        RegionPartitionAssignAlgorithm - region-partition, b3, bisection
+        IlpAlgorithm - ilp, c1, KONT SURROGATE, external kont_cmd
+        ColumnGenerationAlgorithm - connected-growth, LEGACY names column-gen c2 bap
+        LnsMultiCutterAlgorithm - lns, d1, bounded relocation search
+        HybridSolver - hybrid, e, portfolio + LNS, public heuristic mode
+        DecomposeSolver - public decompose mode entry
+        RegionPartitioner - adaptive connected region partitioning
+        LocalSubproblemSolver - heuristic local route options
+        MergeSolver - greedy merge into global tours
+        DecompositionTypes - shared structs for decomposition
+      solvers/scip - OPTIONAL native backend, OFF by default
+        ScipBackend - solve, presolve, audit via SCIP SDK
+        RootedFlowBuilder - P1b general-integer rooted-flow model
+        RootedFlowDecoder - assignment to rectilinear tours
+        OfficialInput - official instance decode, 36KB
+        OfficialSolutionSerializer - official solution format out
+        LinearModel - standalone LP MIP container
+        Json - small parser for the SCIP path
+        NativeMemoryTrace - allocation tracing
+        scip_p1b_solver - executable, 43KB P1b entry
+        scip_ir_solver - executable, IR JSON model entry
+      utils - small cross-cutting
+        Logger + LogScope - component logs, CGSHOP_LOG_LEVEL
+        Timer - header only, Timer.cpp EMPTY
+        MathUtils.h - EMPTY file
+    scripts - 24 Python + 1 shell
+      validation + regression
+        validate.py - thin official checker adapter
+        run_all.sh - fixture regression runner
+        differential_validate.py - C++ checker vs official, mutated cases
+      batch solving + benchmark
+        benchmark.py - instance x algorithm x seed trials, resource caps, 69KB
+        solve_all.py - all-pairs runs + PNG SVG snapshots
+        evaluate_all.py - official evaluation of artifacts
+        auto_solve.py - tier policy, single instance, official gate
+        summarize_benchmark.py - regenerate reports from TSV, 59KB
+        reference_comparison.py - best vs reference comparisons
+        run_paper_algorithms.py - selected paper algorithms
+      profiling + tiering
+        profile_instances.py - workload features + bounded pilot
+        classify_contest_instances.py - LIGHT MEDIUM HEAVY inventory
+        tier_light_campaign.py - LIGHT campaign plan + resumable pilot
+        p4_5_benchmark.py - native vs Python reference timing
+      native rooted-flow path
+        native_rooted_flow_pipeline.py - staged pipeline, hashes, 32KB
+      shared modules
+        runtime_config.py - config layer for all runners
+        solver_policy.py - tier portfolios
+        solver_result.py - result + selection parsing
+        solution_metrics.py - canonical makespan
+      analysis + research
+        analyze_results.py - TSV over solution artifacts
+        ilp_coverage.py - gurobi_cl set-cover RELAXATION STUDY
+      visualization
+        visualize.py - thin wrapper
+        visualize_solution.py - real SVG + animation renderer, 24KB
+    tools - importable Python packages
+      instance_census - model-size census
+        census.py - orchestrator, atomic run directories
+        geometry.py - official raster summaries
+        model_counts.py - canonical A1 counter
+        records.py - version-2 JSONL schema
+        reconcile.py - read-only verification
+        build_report.py - deterministic rankings
+        a3_pilot_audit.py - pilot audit, 41KB
+      rooted_flow - Python reference implementation
+        ir.py - solver-independent IR model
+        graph.py - unit graph + movement arcs
+        builder.py - general integer + binary expanded
+        decoder.py - assignment to tours
+        normalization.py - mandatory normalization
+        verifier.py - decoded result verification
+        a1.py - canonical reconciliation
+        pyutils_adapter.py - official checker bridge
+        accepted_assignment + export_ir_json + validate_scip_result - helpers
+      solver_qualification - infra
+        gurobi_adapter.py - gurobi_cl wrapper
+        official_verifier.py - official verifier bridge
+        posix_spawn_supervisor.py - process supervision
+        resource_control.py - memory + cpu caps
+    config - runtime JSON
+      default.json - single defaults source, C++ + Python
+      solver_modes.json - canonical modes, heuristic ip-kont decompose
+      auto_policy.json - tier portfolios + surrogate probe limits
+      instance_profiler.json - LIGHT MEDIUM thresholds
+    tests
+      C++ CTest - geometry, algorithms, io, execution, decomposition, scip, serializer
+      internal_solution_check - helper executable
+      Python - 28 suites over scripts + tools
+      fixtures - instances, invalid cases, profiler, solutions
+    docs
+      architecture.md - module boundaries + algorithm contract
+      architecture - existing mmd maps + evidence + registration map
+      ip-kont-formulation.md - surrogate formulation, 23KB
+      ilp-analysis.md + geometry-performance.md + results.md
+      cgshop-pyutils-dependency.md
+    data
+      instances - local contest inputs, GIT-IGNORED
+      test - local inputs + tracked master-table.tsv
+    root files
+      CMakeLists.txt - targets cgshop_core, solver, optional rooted_flow_scip
+      README.md - 30KB usage + guarantees
+      requirements-cgshop.txt - pins cgshop2027-pyutils
+      cgshop2027_instances.zip - 15MB tracked blob, REMOVAL CANDIDATE
+      .clang-format + .editorconfig + .gitignore
+    local-only - not in git
+      build - cmake cache + binaries
+      .cache + .venv - clangd + python env
+    legend - markers
+      SURROGATE - optimizes a stand-in model, not the real objective
+      LEGACY - name kept only for backward compatibility
+      EMPTY - empty file, safe delete after grep
+      OPTIONAL - compiled only with explicit CMake flag
+      GIT-IGNORED - local data, never committed
+      REMOVAL CANDIDATE - big or stale, review before delete
