@@ -1,0 +1,1171 @@
+{
+  "expected_instance_count": 166,
+  "figure_deferred_count": 0,
+  "figure_failed_count": 0,
+  "figure_generated_count": 166,
+  "officially_valid_and_trusted_count": 166,
+  "records": [
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "bck2217_18k_1d6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/bck2217_18k_1d6-7d0f17a63bdfbd4af84427306fd5e1dd5bc4d4c571a7d2f6dabd1f89f0cec9b3.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/bck2217_18k_1d6-7d0f17a63bdfbd4af84427306fd5e1dd5bc4d4c571a7d2f6dabd1f89f0cec9b3.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "bgf4475_195k_3l3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/bgf4475_195k_3l3-73e0ec32e5264d433257a8be86b6053af86a069a9efcd34b049b72c61122d0c3.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/bgf4475_195k_3l3-73e0ec32e5264d433257a8be86b6053af86a069a9efcd34b049b72c61122d0c3.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "bnd7168_28k_1p7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/bnd7168_28k_1p7-9fb7b1597f4e71560d827afd912e60ef841732bb5bead10c68d1d95453778965.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/bnd7168_28k_1p7-9fb7b1597f4e71560d827afd912e60ef841732bb5bead10c68d1d95453778965.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "bva2144_58k_1d5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/bva2144_58k_1d5-9f35518d4946e8c3cb20fe40aaa1b6f4de7b9b5a2e2032da04e38772912b4e2a.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/bva2144_58k_1d5-9f35518d4946e8c3cb20fe40aaa1b6f4de7b9b5a2e2032da04e38772912b4e2a.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "d2103_195k_2x6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/d2103_195k_2x6-ec4d31f0888ad15b205bbe13983b26bc0080854c5d3154cfb8b94f1f576e812f.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/d2103_195k_2x6-ec4d31f0888ad15b205bbe13983b26bc0080854c5d3154cfb8b94f1f576e812f.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dbj2924_32k_2p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dbj2924_32k_2p4-3b57376dac628d712009e816fb84673b6267e7448518e0caba0ea82d18eb924c.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dbj2924_32k_2p4-3b57376dac628d712009e816fb84673b6267e7448518e0caba0ea82d18eb924c.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dca1389_49k_1x12",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dca1389_49k_1x12-02326345502ecde95dedd56fb3935595b887568a9482dcd92bd0de2467d3dec1.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dca1389_49k_1x12-02326345502ecde95dedd56fb3935595b887568a9482dcd92bd0de2467d3dec1.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dcc1911_10k_1l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dcc1911_10k_1l4-c2be4bcf561568363b8b198dbadb044efce390d7e882aa4d5a4324a36832f9a8.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dcc1911_10k_1l4-c2be4bcf561568363b8b198dbadb044efce390d7e882aa4d5a4324a36832f9a8.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "djb2036_158k_2p8",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/djb2036_158k_2p8-661c44cb60708c2d7c19a9b21a3a6fccda726c898ea53769cc80470a2b38c404.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/djb2036_158k_2p8-661c44cb60708c2d7c19a9b21a3a6fccda726c898ea53769cc80470a2b38c404.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dka1376_23k_1p7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dka1376_23k_1p7-bafe80c4ccf4cf9a88ce46061a93a0dc261ee7791d4afdb5262005e29dd1d819.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dka1376_23k_1p7-bafe80c4ccf4cf9a88ce46061a93a0dc261ee7791d4afdb5262005e29dd1d819.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dkd1973_128k_2d8",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dkd1973_128k_2d8-92b31bf2d22aec5cd894ffed10ebef01e333f3993d696de83ddb285ab409bf0c.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dkd1973_128k_2d8-92b31bf2d22aec5cd894ffed10ebef01e333f3993d696de83ddb285ab409bf0c.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dkd1973_32k_1d8",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dkd1973_32k_1d8-b422d1f434670eccb82e010005c552afd683f637c7f286940c7136dc5b1f7e21.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dkd1973_32k_1d8-b422d1f434670eccb82e010005c552afd683f637c7f286940c7136dc5b1f7e21.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dke3097_19k_1d6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dke3097_19k_1d6-046d8e8e3c8b5c3b3ada34fd11eb84c886059741de2f9051026d2af5c4648f53.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dke3097_19k_1d6-046d8e8e3c8b5c3b3ada34fd11eb84c886059741de2f9051026d2af5c4648f53.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dlb3694_192k_2d9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dlb3694_192k_2d9-fec346c81fbfa073cf07bf7d0114eebfe60fe10c661987dd1b39d01724a6b223.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dlb3694_192k_2d9-fec346c81fbfa073cf07bf7d0114eebfe60fe10c661987dd1b39d01724a6b223.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dsj1000_38k_2l3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dsj1000_38k_2l3-29eb772a52c9c16c245a44cf327f7a2900a5b96d5f90828e95e72158f091e798.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dsj1000_38k_2l3-29eb772a52c9c16c245a44cf327f7a2900a5b96d5f90828e95e72158f091e798.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fht47608_34k_2p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fht47608_34k_2p4-cbdceb361644a5eef392dbb57e32c4d4af2bad61df4c6a4e147270ca5b3abb5a.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fht47608_34k_2p4-cbdceb361644a5eef392dbb57e32c4d4af2bad61df4c6a4e147270ca5b3abb5a.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fjs3649_17k_1x7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fjs3649_17k_1x7-00fdc3b1781ee1a8cc271e3127e0af7325e5fdc2f2fdb4a7ccfc15194148c684.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fjs3649_17k_1x7-00fdc3b1781ee1a8cc271e3127e0af7325e5fdc2f2fdb4a7ccfc15194148c684.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fma21553_34k_2l3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fma21553_34k_2l3-abce2ec468168541592e324450fcfb4c9e659f02409588094de7bdaf8ff2fdfb.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fma21553_34k_2l3-abce2ec468168541592e324450fcfb4c9e659f02409588094de7bdaf8ff2fdfb.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fnl4461_57k_2d5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fnl4461_57k_2d5-55b203f4ad983c5779876d4dc6c4d6b9b7967871b9571b16201394508437ba25.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fnl4461_57k_2d5-55b203f4ad983c5779876d4dc6c4d6b9b7967871b9571b16201394508437ba25.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fra1488_81k_2x4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fra1488_81k_2x4-4f5b33c06ec3021fdaaad1ef100781d50d1ce04a6da604220c5af18ab2549d33.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fra1488_81k_2x4-4f5b33c06ec3021fdaaad1ef100781d50d1ce04a6da604220c5af18ab2549d33.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "frh19289_14k_1p6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/frh19289_14k_1p6-310a3feeff74e36abdd214d322d53c20ff164d00a8a5f89f4c30fa91c0038955.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/frh19289_14k_1p6-310a3feeff74e36abdd214d322d53c20ff164d00a8a5f89f4c30fa91c0038955.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fry33203_11k_1p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fry33203_11k_1p4-75a65b3c58c5374da29d7a749bc091b7a1db2dda1f2943efc864d91b36b29167.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fry33203_11k_1p4-75a65b3c58c5374da29d7a749bc091b7a1db2dda1f2943efc864d91b36b29167.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "ics39603_9468_1l5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/ics39603_9468_1l5-0be208e6a4a76698339a9430a1ed8aabd07e26e609b9561c8c8de6fb53bce8c9.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/ics39603_9468_1l5-0be208e6a4a76698339a9430a1ed8aabd07e26e609b9561c8c8de6fb53bce8c9.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "ida8197_50k_2x4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/ida8197_50k_2x4-44e2b1e1a8c50e4f80eb0b1a5dca5c5ab0c936aa9e9f8200d97d2c5dc5f91fd3.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/ida8197_50k_2x4-44e2b1e1a8c50e4f80eb0b1a5dca5c5ab0c936aa9e9f8200d97d2c5dc5f91fd3.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "ido21215_23k_1x9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/ido21215_23k_1x9-c7329069d5e2aaba9be7aabfcab7d76d53bbe9ea9de585e737105b0fddfac070.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/ido21215_23k_1x9-c7329069d5e2aaba9be7aabfcab7d76d53bbe9ea9de585e737105b0fddfac070.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "ido21215_92k_2x9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/ido21215_92k_2x9-ab8475c1633b1c113aeb1138224a25b3e3df27908d014f56343ab15981aa2be1.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/ido21215_92k_2x9-ab8475c1633b1c113aeb1138224a25b3e3df27908d014f56343ab15981aa2be1.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "ird29514_64k_1l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/ird29514_64k_1l4-06a2c25c3f44b9777f3bd724750ea7f0367d324da34a630349c70c36532c8943.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/ird29514_64k_1l4-06a2c25c3f44b9777f3bd724750ea7f0367d324da34a630349c70c36532c8943.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "irx28268_136k_2p9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/irx28268_136k_2p9-21724f9f7c7fb93e3b94c56187ecba6973559645868ed8112a30b81f41530c18.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/irx28268_136k_2p9-21724f9f7c7fb93e3b94c56187ecba6973559645868ed8112a30b81f41530c18.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "irx28268_34k_1p9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/irx28268_34k_1p9-2ee8a577688659b62373cc24393d4034b9f4fd50575205328beb2a5ec8cf7895.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/irx28268_34k_1p9-2ee8a577688659b62373cc24393d4034b9f4fd50575205328beb2a5ec8cf7895.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso26643_8292_1d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso26643_8292_1d4-0e2b52f77d0f503c27b44b974029282501c5e70fa2113bc0a8b3c87a2b01f963.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso26643_8292_1d4-0e2b52f77d0f503c27b44b974029282501c5e70fa2113bc0a8b3c87a2b01f963.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso299_103k_2l6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso299_103k_2l6-0bc9a77b1b85222370a9ecbfe46016417383e1fb793d0c519133b6766c9a51fe.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso299_103k_2l6-0bc9a77b1b85222370a9ecbfe46016417383e1fb793d0c519133b6766c9a51fe.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso299_26k_1l6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso299_26k_1l6-0269fdec614a548e1e883e927a6208d5bfa09009e29927ebbb9576b8ed32fddd.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso299_26k_1l6-0269fdec614a548e1e883e927a6208d5bfa09009e29927ebbb9576b8ed32fddd.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso331_102k_2p3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso331_102k_2p3-3e38776d3061f00cf4cea0f9d37641e51de81cbe6aff3a7acf8f7dc75a12ce7f.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso331_102k_2p3-3e38776d3061f00cf4cea0f9d37641e51de81cbe6aff3a7acf8f7dc75a12ce7f.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso4763_6282_1x3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso4763_6282_1x3-a3f2fc1130055e9a579219ecd3236f2f66a270a61fd81ca0f7b8a77973980085.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso4763_6282_1x3-a3f2fc1130055e9a579219ecd3236f2f66a270a61fd81ca0f7b8a77973980085.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa1301_26k_1l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa1301_26k_1l4-0cfb38b6654f56e342f23f0240b31b21a9563b16993f28df56804fb3c694c565.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa1301_26k_1l4-0cfb38b6654f56e342f23f0240b31b21a9563b16993f28df56804fb3c694c565.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa1301_44k_2p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa1301_44k_2p4-627d3859bf85e3a1326f2641ccdb5c4c0f2e6dca5596b26348230dbd7208de6d.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa1301_44k_2p4-627d3859bf85e3a1326f2641ccdb5c4c0f2e6dca5596b26348230dbd7208de6d.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa4725_11k_1l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa4725_11k_1l4-c3ea2e7f473ab397c3a77691f35b28985a7ee82f7925dc0a0347498e404de9cf.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa4725_11k_1l4-c3ea2e7f473ab397c3a77691f35b28985a7ee82f7925dc0a0347498e404de9cf.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa4725_11k_1l5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa4725_11k_1l5-50c530b249853776803ef7fd045e970c1ef7418c87c4c7f85475c32193ade869.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa4725_11k_1l5-50c530b249853776803ef7fd045e970c1ef7418c87c4c7f85475c32193ade869.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "jupiter0010000_14k_1d5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/jupiter0010000_14k_1d5-3ad2b5ebc9d8c3246b36e24a2a27a83f793449f18cc11000dc1286df30c61fd7.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/jupiter0010000_14k_1d5-3ad2b5ebc9d8c3246b36e24a2a27a83f793449f18cc11000dc1286df30c61fd7.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "lsb22777_67k_2x6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/lsb22777_67k_2x6-35b570ca0cf24959573ede19edd71e2a391fed994ff4ec6a815e83350a3bc4ae.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/lsb22777_67k_2x6-35b570ca0cf24959573ede19edd71e2a391fed994ff4ec6a815e83350a3bc4ae.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "lsn3119_26k_1p3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/lsn3119_26k_1p3-cd8d520a143bb48bb7e37f4bf2aea1b75f49745d3774b541d98f56bb34542438.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/lsn3119_26k_1p3-cd8d520a143bb48bb7e37f4bf2aea1b75f49745d3774b541d98f56bb34542438.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "lta3140_54k_2x5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/lta3140_54k_2x5-1062d61eca4f0bf5797259cb39cd96f276a472cc74d954654dcf19d3974d0987.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/lta3140_54k_2x5-1062d61eca4f0bf5797259cb39cd96f276a472cc74d954654dcf19d3974d0987.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "map_apt_15k_1l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/map_apt_15k_1l4-ece0518b317e86b213d6fbf76935432327b6409a59983afc479e68e335d97d90.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/map_apt_15k_1l4-ece0518b317e86b213d6fbf76935432327b6409a59983afc479e68e335d97d90.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "map_new_fl4_10k_1d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/map_new_fl4_10k_1d4-e4e93e0a3aa3b394087b3d6bb28164925b17fbe3e4f30852ad11929f9260a80a.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/map_new_fl4_10k_1d4-e4e93e0a3aa3b394087b3d6bb28164925b17fbe3e4f30852ad11929f9260a80a.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "nrw1379_14k_1d5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/nrw1379_14k_1d5-c0cc17c8e27f3ef9d4b7e25a54e3da5ff5d949acad5d1e064f223166775f7f00.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/nrw1379_14k_1d5-c0cc17c8e27f3ef9d4b7e25a54e3da5ff5d949acad5d1e064f223166775f7f00.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa136_26k_1d7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa136_26k_1d7-920ddcce122a749f2fba9ad2382803b022abb64f2e21cae95491118a435394cd.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa136_26k_1d7-920ddcce122a749f2fba9ad2382803b022abb64f2e21cae95491118a435394cd.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa1392_44k_2l5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa1392_44k_2l5-9fd5a6ce5221eb403c4bfde57a1cf5a47aec9e89efd2f796c6539460925f6628.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa1392_44k_2l5-9fd5a6ce5221eb403c4bfde57a1cf5a47aec9e89efd2f796c6539460925f6628.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa29860_9267_1p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa29860_9267_1p4-5851f4d102cecb77003840eb03f44a9a8b756317a92efe196b3f7802f2555b11.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa29860_9267_1p4-5851f4d102cecb77003840eb03f44a9a8b756317a92efe196b3f7802f2555b11.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa383_25k_1l9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa383_25k_1l9-bc8c0368fbbffba6ac7b5f91c4182d35592e2cbfb8d9cd8103706a5e1dc3c337.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa383_25k_1l9-bc8c0368fbbffba6ac7b5f91c4182d35592e2cbfb8d9cd8103706a5e1dc3c337.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "pbh30440_67k_2l7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/pbh30440_67k_2l7-90f507d609f8965591ba494c092e90dfccface8b4169de3f3149b47f5e19b65b.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/pbh30440_67k_2l7-90f507d609f8965591ba494c092e90dfccface8b4169de3f3149b47f5e19b65b.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "pcb1173_41k_1x11",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/pcb1173_41k_1x11-d3a482b7bc2137ce0573a1515e7fdaa9c50d6de548bd9456d6c94a3fa94edec9.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/pcb1173_41k_1x11-d3a482b7bc2137ce0573a1515e7fdaa9c50d6de548bd9456d6c94a3fa94edec9.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "pjh17845_13k_1s4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/pjh17845_13k_1s4-3028c5dd88579bc7eda38554216c4f09ee56971956d4a648fcc53f9d9ae51e4f.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/pjh17845_13k_1s4-3028c5dd88579bc7eda38554216c4f09ee56971956d4a648fcc53f9d9ae51e4f.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "rby1599_17k_1x6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/rby1599_17k_1x6-18ced5c885f703fb1393cc798c8d2c8380aca8e9a4b92a52a1d07b4749005940.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/rby1599_17k_1x6-18ced5c885f703fb1393cc798c8d2c8380aca8e9a4b92a52a1d07b4749005940.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "skylake0001000_29k_1x10",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/skylake0001000_29k_1x10-5551755907a1dd04631358579ac365771a6f5e67b46509adae7d793f94b101e5.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/skylake0001000_29k_1x10-5551755907a1dd04631358579ac365771a6f5e67b46509adae7d793f94b101e5.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo3467_11k_1x5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo3467_11k_1x5-08111e5e5892c9495a020ffa2dcab8d6e4768c20e20b47ccf35a3ec995cc50a2.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo3467_11k_1x5-08111e5e5892c9495a020ffa2dcab8d6e4768c20e20b47ccf35a3ec995cc50a2.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo860323_6491_1d3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo860323_6491_1d3-4dba854619453141de0842a7629b09cc02ede5d13a8b0a076b99445df7662c03.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo860323_6491_1d3-4dba854619453141de0842a7629b09cc02ede5d13a8b0a076b99445df7662c03.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo860323_9291_1s4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo860323_9291_1s4-4f156759e2e99bad94f14c0a8112d9d4e1f149f9b0ef56717e4725bf0a564871.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo860323_9291_1s4-4f156759e2e99bad94f14c0a8112d9d4e1f149f9b0ef56717e4725bf0a564871.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr16111_11k_1d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr16111_11k_1d4-6472d894ff6a9914f8dc42b715ff5e295dffb1ab7fe7d6ea0fc77253e38b1a03.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr16111_11k_1d4-6472d894ff6a9914f8dc42b715ff5e295dffb1ab7fe7d6ea0fc77253e38b1a03.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr37503_26k_1x7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr37503_26k_1x7-22880100ab6814e32f4e21e88bd513cf6de4be20f924a0d34dc9af4e025bbd93.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr37503_26k_1x7-22880100ab6814e32f4e21e88bd513cf6de4be20f924a0d34dc9af4e025bbd93.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr37503_44k_2d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr37503_44k_2d4-24ba03c4e69615c41adb134c4afe0c0e627480c903308c76fc54a284320dd8c2.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr37503_44k_2d4-24ba03c4e69615c41adb134c4afe0c0e627480c903308c76fc54a284320dd8c2.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr51583_11k_1l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr51583_11k_1l4-7d6e49e9cb251ce360a11f21e4a57f1d5e147c874e7bba1091464d7757fac2d7.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr51583_11k_1l4-7d6e49e9cb251ce360a11f21e4a57f1d5e147c874e7bba1091464d7757fac2d7.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "spg-c-poly6002_28k_1s4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/spg-c-poly6002_28k_1s4-3efd268307eaabdba985397bf93e77181e8ca2ef7f13b6d007928510b29c1d8a.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/spg-c-poly6002_28k_1s4-3efd268307eaabdba985397bf93e77181e8ca2ef7f13b6d007928510b29c1d8a.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "spg-c-poly6002_33k_2l5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/spg-c-poly6002_33k_2l5-a8c391c6d728659a843038d5f333463b65ecde7063f913f73ddebb84a5903b08.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/spg-c-poly6002_33k_2l5-a8c391c6d728659a843038d5f333463b65ecde7063f913f73ddebb84a5903b08.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg110103_7405_1x3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg110103_7405_1x3-054543f793fb20e4e17b65dfd3c2f55e26628ecb38f659be8bbf51fcd1f4866e.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg110103_7405_1x3-054543f793fb20e4e17b65dfd3c2f55e26628ecb38f659be8bbf51fcd1f4866e.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg115_101k_2p5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg115_101k_2p5-eff4ce62b177ca16566049ef53e3a03089849425dc71d4c0d3d70bb78511ca1d.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg115_101k_2p5-eff4ce62b177ca16566049ef53e3a03089849425dc71d4c0d3d70bb78511ca1d.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg126_25k_1d5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg126_25k_1d5-29baae776482924878058517e16e6cded3c918d3779c2e0efb08294390d57467.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg126_25k_1d5-29baae776482924878058517e16e6cded3c918d3779c2e0efb08294390d57467.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg126_25k_1p5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg126_25k_1p5-92a46bb4fedf2cd178541e4629fab1c7d473c24f4c773d6d46ee0b7d8bbf6efb.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg126_25k_1p5-92a46bb4fedf2cd178541e4629fab1c7d473c24f4c773d6d46ee0b7d8bbf6efb.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg22373_26k_1p3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg22373_26k_1p3-55f09b16cf805afbad6ce0da59f4dae55e402058685e561f06735d31eba8386c.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg22373_26k_1p3-55f09b16cf805afbad6ce0da59f4dae55e402058685e561f06735d31eba8386c.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg224_11k_1d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg224_11k_1d4-9840f02ff714316ca320d8920be9bed64210713531aab5ab728a38776a81871d.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg224_11k_1d4-9840f02ff714316ca320d8920be9bed64210713531aab5ab728a38776a81871d.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg2839_25k_1d7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg2839_25k_1d7-16696ef29eed581dd4f7a0928cc7971306c5743ae12b5b0d8e1f84f4206f5eb1.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg2839_25k_1d7-16696ef29eed581dd4f7a0928cc7971306c5743ae12b5b0d8e1f84f4206f5eb1.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg2839_25k_1d7b",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg2839_25k_1d7b-d4e49ecc0dd073892ce7be96fa9bb565466bd61b051e30aed9474252ceddaccc.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg2839_25k_1d7b-d4e49ecc0dd073892ce7be96fa9bb565466bd61b051e30aed9474252ceddaccc.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg8529_28k_2s2",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg8529_28k_2s2-fd1d885441fd79d91233bc474195828ca5ddb930bff6fa1b33bbf01c0ba37d54.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg8529_28k_2s2-fd1d885441fd79d91233bc474195828ca5ddb930bff6fa1b33bbf01c0ba37d54.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "u1817_69k_2x5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/u1817_69k_2x5-9cab766a1b5a27078760d63f09034360be74cf9805f662b8a884919f63905755.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/u1817_69k_2x5-9cab766a1b5a27078760d63f09034360be74cf9805f662b8a884919f63905755.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "uniform00030001_23k_1x8",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/uniform00030001_23k_1x8-71407f0a9123754ad1d9b3d972fe250913a1d60bd262d0df813f5b3957456aa3.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/uniform00030001_23k_1x8-71407f0a9123754ad1d9b3d972fe250913a1d60bd262d0df813f5b3957456aa3.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "uniform00030001_94k_2x8",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/uniform00030001_94k_2x8-1c62da0bbcfdb9df5e677e5b1ff32cfdb144dd35319ad1159ef66453aaa9f192.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/uniform00030001_94k_2x8-1c62da0bbcfdb9df5e677e5b1ff32cfdb144dd35319ad1159ef66453aaa9f192.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "vm1084_31k_2x3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/vm1084_31k_2x3-1b6639eb0b180273eff3a8bd09b18ff0251482976beac5122a83e57ef747b1a9.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/vm1084_31k_2x3-1b6639eb0b180273eff3a8bd09b18ff0251482976beac5122a83e57ef747b1a9.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "world0006000_42k_1p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/world0006000_42k_1p4-04ec6c25ececc0e1a10dbcb5d72c8209c3f4edf5af586ceb600d73a9e60f9b24.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/world0006000_42k_1p4-04ec6c25ececc0e1a10dbcb5d72c8209c3f4edf5af586ceb600d73a9e60f9b24.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "xia16928_10k_1p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/xia16928_10k_1p4-258feac19717697408dad9083974da7cef3c240c83d714c1d6c1c28d82301d3a.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/xia16928_10k_1p4-258feac19717697408dad9083974da7cef3c240c83d714c1d6c1c28d82301d3a.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "xib32892_14k_1s4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/xib32892_14k_1s4-7f4a4a34a334f82dcfa5595ad3f4f4f48f1ce1057eb24cb51c196b136f462240.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/xib32892_14k_1s4-7f4a4a34a334f82dcfa5595ad3f4f4f48f1ce1057eb24cb51c196b136f462240.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "xmc10150_64k_2l5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/xmc10150_64k_2l5-a623e6ba7e5ad79e0e799d9c6023cba19017a4d823e1770b2d43ea079724b477.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/xmc10150_64k_2l5-a623e6ba7e5ad79e0e799d9c6023cba19017a4d823e1770b2d43ea079724b477.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "xqc2175_223k_2p12",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/xqc2175_223k_2p12-ba08533cd3d1012c6b313c7ab9861bdd2bbab6c37d1743723705445d51f4d303.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/xqc2175_223k_2p12-ba08533cd3d1012c6b313c7ab9861bdd2bbab6c37d1743723705445d51f4d303.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "xqd4966_18k_1p5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/xqd4966_18k_1p5-eee124ffbe774f05fa1f54e7150f8275637951ba21b0218243144f7f055a6b75.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/xqd4966_18k_1p5-eee124ffbe774f05fa1f54e7150f8275637951ba21b0218243144f7f055a6b75.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "xrb14233_21k_1d6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/xrb14233_21k_1d6-1ad5c1b3711abdec47937d808e7d50e0d158a6bb9d8b97d57921cd78ee292f65.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/xrb14233_21k_1d6-1ad5c1b3711abdec47937d808e7d50e0d158a6bb9d8b97d57921cd78ee292f65.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "bgb4355_76k_2l3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/bgb4355_76k_2l3-2229a8d701de123407ea31d21abc7dc851663134462f749f87d1aec3f9e93d15.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/bgb4355_76k_2l3-2229a8d701de123407ea31d21abc7dc851663134462f749f87d1aec3f9e93d15.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "bgd4396_172k_2l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/bgd4396_172k_2l4-8508aa34d0e934b2f2f293b41ebab3a0ae03ba2fac8fa6b1d176b2cbe9866253.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/bgd4396_172k_2l4-8508aa34d0e934b2f2f293b41ebab3a0ae03ba2fac8fa6b1d176b2cbe9866253.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "boa28924_2546k_3l12",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/boa28924_2546k_3l12-086f9309820ecce99f10cba27bac2ee709f4d3cfec4aa279eb5833074504ac11.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/boa28924_2546k_3l12-086f9309820ecce99f10cba27bac2ee709f4d3cfec4aa279eb5833074504ac11.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "bva2144_231k_2d5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/bva2144_231k_2d5-efb0066984e014fb046b79ed241f8af64899f7122f6ed0f18b0135e28fc26e3d.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/bva2144_231k_2d5-efb0066984e014fb046b79ed241f8af64899f7122f6ed0f18b0135e28fc26e3d.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dca1389_197k_2x12",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dca1389_197k_2x12-18cca31c52b882461123c103c1346dc3e5ec77818d317837fd35953e7f898505.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dca1389_197k_2x12-18cca31c52b882461123c103c1346dc3e5ec77818d317837fd35953e7f898505.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dea2382_562k_3l6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dea2382_562k_3l6-1f24e8a2b0a12f5888b3fda971a008f3e1d70eaa4817158d1890fcdd99cd796e.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dea2382_562k_3l6-1f24e8a2b0a12f5888b3fda971a008f3e1d70eaa4817158d1890fcdd99cd796e.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dga9698_479k_3x4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dga9698_479k_3x4-8253cfcc5dcf9ba0afbdc43a390f5a401451cf59fee8c7da2da3b43b3ac59f01.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dga9698_479k_3x4-8253cfcc5dcf9ba0afbdc43a390f5a401451cf59fee8c7da2da3b43b3ac59f01.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dkc3938_493k_3p6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dkc3938_493k_3p6-bcd9a88d894582befb5a377d66c06475b624a7f166c342a5fcc409ab73a0d914.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dkc3938_493k_3p6-bcd9a88d894582befb5a377d66c06475b624a7f166c342a5fcc409ab73a0d914.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "dkd1973_1154k_3d8",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/dkd1973_1154k_3d8-cfe3609f2eb473293390eaaeef1fbd1eaa7a82a95353f480dc0e58c52b0dc051.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/dkd1973_1154k_3d8-cfe3609f2eb473293390eaaeef1fbd1eaa7a82a95353f480dc0e58c52b0dc051.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fea5557_581k_3p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fea5557_581k_3p4-2dc0d9a430b7f85272f67f96a6bc86455de40d1e8ea00de470574f858cd3f546.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fea5557_581k_3p4-2dc0d9a430b7f85272f67f96a6bc86455de40d1e8ea00de470574f858cd3f546.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fjr3672_65k_2p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fjr3672_65k_2p4-acd495ea223f18cb5432d6cc93b6f2c729d9d19a8f9cf7f347d8c0c03de70890.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fjr3672_65k_2p4-acd495ea223f18cb5432d6cc93b6f2c729d9d19a8f9cf7f347d8c0c03de70890.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fnb1615_603k_3p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fnb1615_603k_3p4-0c3bcb89201f9703ee0c68a35dc0cabb364de6a7d40353f8af4fbc0b45ffdc12.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fnb1615_603k_3p4-0c3bcb89201f9703ee0c68a35dc0cabb364de6a7d40353f8af4fbc0b45ffdc12.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fqm5087_1335k_3l3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fqm5087_1335k_3l3-9f48ed81387d5305ccbb813ea02fa933928ab745f2a177df706c401c8bb41319.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fqm5087_1335k_3l3-9f48ed81387d5305ccbb813ea02fa933928ab745f2a177df706c401c8bb41319.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "fyg28534_1137k_3d8",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/fyg28534_1137k_3d8-c992caaf65a3577319997e91e0ef4aab756d201c27a284f2744664ceddf30ad2.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/fyg28534_1137k_3d8-c992caaf65a3577319997e91e0ef4aab756d201c27a284f2744664ceddf30ad2.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "ido21215_826k_3x9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/ido21215_826k_3x9-004b7bd2786ec6f47722918bb06759a90eed71188a42f741de38daa30ba86d46.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/ido21215_826k_3x9-004b7bd2786ec6f47722918bb06759a90eed71188a42f741de38daa30ba86d46.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "irw2802_1137k_3x6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/irw2802_1137k_3x6-3a97c911765bfca9d5accbfb11edd7e000496d3608ba61e7fbb783e2a826dae6.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/irw2802_1137k_3x6-3a97c911765bfca9d5accbfb11edd7e000496d3608ba61e7fbb783e2a826dae6.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "irx28268_1223k_3p9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/irx28268_1223k_3p9-7781f6b38357afe5dd859f7fdf03daa451670b109748f2cc71f5801305edc9df.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/irx28268_1223k_3p9-7781f6b38357afe5dd859f7fdf03daa451670b109748f2cc71f5801305edc9df.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso14835_28k_2x3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso14835_28k_2x3-d4640ae2e0886fa4bdc57d77057883e9aa208a28a9f8f0ede03a86cef7a6fb75.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso14835_28k_2x3-d4640ae2e0886fa4bdc57d77057883e9aa208a28a9f8f0ede03a86cef7a6fb75.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso2071_44k_2l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso2071_44k_2l4-015db697a145b0293ab442ebb0b459368c29848dc5147f759b1cd073091b4f45.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso2071_44k_2l4-015db697a145b0293ab442ebb0b459368c29848dc5147f759b1cd073091b4f45.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso26643_27k_1s4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso26643_27k_1s4-362375e7310aace12faf062be42b2c596296fd9422a29ed59902cea20ba99e78.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso26643_27k_1s4-362375e7310aace12faf062be42b2c596296fd9422a29ed59902cea20ba99e78.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso299_928k_3d7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso299_928k_3d7-477e4317f5bcfe48801fe1fb19822241adaa2ab4a311411c57eba94ab01f3519.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso299_928k_3d7-477e4317f5bcfe48801fe1fb19822241adaa2ab4a311411c57eba94ab01f3519.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso299_928k_3l6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso299_928k_3l6-0208b6d619fa74708241b59fc31751369b62c9ecfaa2adf64ca207f0456e9a23.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso299_928k_3l6-0208b6d619fa74708241b59fc31751369b62c9ecfaa2adf64ca207f0456e9a23.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso3131_107k_2x10",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso3131_107k_2x10-f587baa9d4114314cee8840d709ed11a125fbcc5d7fb817548e25b62aad40fa1.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso3131_107k_2x10-f587baa9d4114314cee8840d709ed11a125fbcc5d7fb817548e25b62aad40fa1.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso331_400k_3p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso331_400k_3p4-2c778bc0e2c2c8f5395886e647877c3fc91a005a06b33e803f28b15c2a177db1.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso331_400k_3p4-2c778bc0e2c2c8f5395886e647877c3fc91a005a06b33e803f28b15c2a177db1.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso3713_104k_2p5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso3713_104k_2p5-c14b0fc36e2f7437135e2457b899f7d51aaeaef3c72733059dee55b3f24b2f04.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso3713_104k_2p5-c14b0fc36e2f7437135e2457b899f7d51aaeaef3c72733059dee55b3f24b2f04.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso3713_144k_3l3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso3713_144k_3l3-829bf40c01ab7ad5f5e52a0bb25ab1675a9888d949c8a95e59d82984b504e2c1.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso3713_144k_3l3-829bf40c01ab7ad5f5e52a0bb25ab1675a9888d949c8a95e59d82984b504e2c1.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso5009_26k_1x6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso5009_26k_1x6-17efae49a960fd43cb883b63794b23498dc99aebcfd08cf1549c593d01a71992.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso5009_26k_1x6-17efae49a960fd43cb883b63794b23498dc99aebcfd08cf1549c593d01a71992.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso8005_105k_2s3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso8005_105k_2s3-69040dd2089dc75b82c71a314a0c7b47f1cfbb915cd7cef2cf354c7a2a46e7c7.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso8005_105k_2s3-69040dd2089dc75b82c71a314a0c7b47f1cfbb915cd7cef2cf354c7a2a46e7c7.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso8005_26k_1p9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso8005_26k_1p9-aec6619345b55b94219358d7ddb3fa3dd7eefa80e60c38744105ad2db7ceac7d.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso8005_26k_1p9-aec6619345b55b94219358d7ddb3fa3dd7eefa80e60c38744105ad2db7ceac7d.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "iso8005_26k_1s3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/iso8005_26k_1s3-a2dad882490e95b29ac3cf375d73796d2461a3a7704c3635a9b8d4cad62b6a9c.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/iso8005_26k_1s3-a2dad882490e95b29ac3cf375d73796d2461a3a7704c3635a9b8d4cad62b6a9c.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa1099_401k_3d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa1099_401k_3d4-563155660558ee9028fd346c28fff65d4a11681462339f0c7079becd4a304747.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa1099_401k_3d4-563155660558ee9028fd346c28fff65d4a11681462339f0c7079becd4a304747.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa18569_45k_2d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa18569_45k_2d4-fa0eed32f0ff6b36e7a3e2d796db8ede4348cfcd408c3e7cb035c773c27c4e2d.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa18569_45k_2d4-fa0eed32f0ff6b36e7a3e2d796db8ede4348cfcd408c3e7cb035c773c27c4e2d.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa18569_45k_2x5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa18569_45k_2x5-88c950f00a6a589fb91ab9f9b99814f9d92062cba2f0cf1d093810e9b287e7b1.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa18569_45k_2x5-88c950f00a6a589fb91ab9f9b99814f9d92062cba2f0cf1d093810e9b287e7b1.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa4425_26k_1l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa4425_26k_1l4-c5c42d1ad08390bc225f284e9253882dc8e6780a3c00b25c712edb67ba1517c3.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa4425_26k_1l4-c5c42d1ad08390bc225f284e9253882dc8e6780a3c00b25c712edb67ba1517c3.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa4425_45k_2l5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa4425_45k_2l5-9e07af288264d7b9c357570886c39cdfa03a85b3bd572d013bcb194f0cbcf024.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa4425_45k_2l5-9e07af288264d7b9c357570886c39cdfa03a85b3bd572d013bcb194f0cbcf024.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "isoa4725_44k_2l4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa4725_44k_2l4-fbc7cdd0ebd61eb2e8d54ba3680efc5febb8492a1a56186a603db66bb1af3a8c.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa4725_44k_2l4-fbc7cdd0ebd61eb2e8d54ba3680efc5febb8492a1a56186a603db66bb1af3a8c.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "lsn3119_105k_2p3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/lsn3119_105k_2p3-ae317f4b629f9a778a38fbeb650e53d7261a307a12c2ec3d58812a2116d380e8.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/lsn3119_105k_2p3-ae317f4b629f9a778a38fbeb650e53d7261a307a12c2ec3d58812a2116d380e8.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "map_apt_523k_3p6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/map_apt_523k_3p6-79ce16a8b8a1ed6a581281f54313cd0fe7d2753b851318325baa14259b8aae52.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/map_apt_523k_3p6-79ce16a8b8a1ed6a581281f54313cd0fe7d2753b851318325baa14259b8aae52.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "map_checkpoint_400k_2l6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/map_checkpoint_400k_2l6-db8f170d724694a05e0e9ec09a0c03900109cffcdd18436b722112c1d30bfcbe.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/map_checkpoint_400k_2l6-db8f170d724694a05e0e9ec09a0c03900109cffcdd18436b722112c1d30bfcbe.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "map_fl4_20250813_1725_181k_2l6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/map_fl4_20250813_1725_181k_2l6-08307200a82dd8fdfa8f1fac128c9395a4c7ae2a0ae16c10fc1143e1ec226ae5.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/map_fl4_20250813_1725_181k_2l6-08307200a82dd8fdfa8f1fac128c9395a4c7ae2a0ae16c10fc1143e1ec226ae5.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "map_fl4_20250813_1725_79k_2p6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/map_fl4_20250813_1725_79k_2p6-c028a34f0c354dbe1cbeb7856383eb6128fd44b4c4e8ee90c51b08e22825ff8e.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/map_fl4_20250813_1725_79k_2p6-c028a34f0c354dbe1cbeb7856383eb6128fd44b4c4e8ee90c51b08e22825ff8e.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "map_frog_21k_1d7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/map_frog_21k_1d7-80bf91788d1c3372fb33f5a999f38dc44451a6de7393ea83f75f4503a8faf7bc.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/map_frog_21k_1d7-80bf91788d1c3372fb33f5a999f38dc44451a6de7393ea83f75f4503a8faf7bc.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "map_frog_48k_1x9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/map_frog_48k_1x9-323ddcb76730f6ee2ab695a54f378cb2e398f1a38dd43ed76ac0b6ada6961666.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/map_frog_48k_1x9-323ddcb76730f6ee2ab695a54f378cb2e398f1a38dd43ed76ac0b6ada6961666.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "map_lab_refined3_822k_3p6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/map_lab_refined3_822k_3p6-26afae26bd9817261075cf65f7b0d16f0e8d4af2575df4027551b11131e37ccb.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/map_lab_refined3_822k_3p6-26afae26bd9817261075cf65f7b0d16f0e8d4af2575df4027551b11131e37ccb.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa136_403k_3p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa136_403k_3p4-37a3d980b7e9b1f253d278c7c4fe868381f44f1ede8532bcf666f1e434790692.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa136_403k_3p4-37a3d980b7e9b1f253d278c7c4fe868381f44f1ede8532bcf666f1e434790692.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa1392_103k_2p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa1392_103k_2p4-363c3ea03c97a334e978668be939592eecfd67454a5b2f41d377d117cf8e55f0.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa1392_103k_2p4-363c3ea03c97a334e978668be939592eecfd67454a5b2f41d377d117cf8e55f0.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa14582_27k_1l9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa14582_27k_1l9-c3181defb5ba4c24ce78990fbac0278081d1ab2c02068931213fa28734a874ef.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa14582_27k_1l9-c3181defb5ba4c24ce78990fbac0278081d1ab2c02068931213fa28734a874ef.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa20637_44k_2d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa20637_44k_2d4-69a41a429de4d678a751ef8cbb26e476fc57c250ea3e4cadc32d14e6a5d343cd.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa20637_44k_2d4-69a41a429de4d678a751ef8cbb26e476fc57c250ea3e4cadc32d14e6a5d343cd.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa2104_400k_3l3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa2104_400k_3l3-38cd8427b1df6bc30e17c608d51da9667c189f3813af45b7bf2530cc8d897594.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa2104_400k_3l3-38cd8427b1df6bc30e17c608d51da9667c189f3813af45b7bf2530cc8d897594.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa29860_37k_2p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa29860_37k_2p4-2383b073cf64ba884fb54845fd554c75a9432e4552c885fb889b31d485ce3193.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa29860_37k_2p4-2383b073cf64ba884fb54845fd554c75a9432e4552c885fb889b31d485ce3193.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa3435_100k_1p12",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa3435_100k_1p12-6821116710ffc427705be865409d75c4ac7012bba93c7de4a07f6ad36a6414b8.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa3435_100k_1p12-6821116710ffc427705be865409d75c4ac7012bba93c7de4a07f6ad36a6414b8.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa383_102k_2d6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa383_102k_2d6-70b453ad0b1eaf55eae1c6ec196f20c147a9147895b72dd1296e08d6f2da2d26.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa383_102k_2d6-70b453ad0b1eaf55eae1c6ec196f20c147a9147895b72dd1296e08d6f2da2d26.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "octa84581_26k_2s3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/octa84581_26k_2s3-fede63f8074c5ae5a1b100f59fa80f3ad96bfaac685562d251ff21c5e589f6d9.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/octa84581_26k_2s3-fede63f8074c5ae5a1b100f59fa80f3ad96bfaac685562d251ff21c5e589f6d9.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "pds2566_826k_3x8",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/pds2566_826k_3x8-50791c9635caf6ca01c5a802d614fbf579aaf6211774e67d8c769c86b634c103.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/pds2566_826k_3x8-50791c9635caf6ca01c5a802d614fbf579aaf6211774e67d8c769c86b634c103.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "pntset0040000_90k_2s3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/pntset0040000_90k_2s3-9afbf35cc056ccad315b70bc3f86efeae0a74a593f514cbd34769019c5fc965a.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/pntset0040000_90k_2s3-9afbf35cc056ccad315b70bc3f86efeae0a74a593f514cbd34769019c5fc965a.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "pr1002_332k_2d12",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/pr1002_332k_2d12-d2f8275e32ec18178e6df8183565647b8c8433129c3c2fc9cfc9668f7f2ab266.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/pr1002_332k_2d12-d2f8275e32ec18178e6df8183565647b8c8433129c3c2fc9cfc9668f7f2ab266.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "rbw2481_964k_3s6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/rbw2481_964k_3s6-468b777ce4df5257e851247b40bf0865b7ea61d2bfdbabff2470cb40a207a012.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/rbw2481_964k_3s6-468b777ce4df5257e851247b40bf0865b7ea61d2bfdbabff2470cb40a207a012.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo10575_26k_2s3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo10575_26k_2s3-85b5ada660efd6a5871b69960fcb0869c831941f587eb6ce1acb30d356e112ca.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo10575_26k_2s3-85b5ada660efd6a5871b69960fcb0869c831941f587eb6ce1acb30d356e112ca.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo1523_102k_2d6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo1523_102k_2d6-3a6391c5740bac131319fe9b821e4814d8d114165dbef3d78b32dd595c3840b6.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo1523_102k_2d6-3a6391c5740bac131319fe9b821e4814d8d114165dbef3d78b32dd595c3840b6.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo1523_400k_3x3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo1523_400k_3x3-74ffe6b994b4dc10d78af1ed3b7ad4e7ac02ebf453be2cfe9a0d8ce31128d7c6.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo1523_400k_3x3-74ffe6b994b4dc10d78af1ed3b7ad4e7ac02ebf453be2cfe9a0d8ce31128d7c6.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo3467_102k_2s6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo3467_102k_2s6-fca23390144bd9693c51ecdbe008154c015a3c2f090d605488eacc79d976ebe4.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo3467_102k_2s6-fca23390144bd9693c51ecdbe008154c015a3c2f090d605488eacc79d976ebe4.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo45215_43k_2p6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo45215_43k_2p6-19ed9ec2e36407e4d92075c95f130025acefdd4f2522e1218452545e4353dd32.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo45215_43k_2p6-19ed9ec2e36407e4d92075c95f130025acefdd4f2522e1218452545e4353dd32.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo4975_26k_1p9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo4975_26k_1p9-44cd79aad646415e62802293d57063d2cbf5fddb1861984dc919d26e29e03d06.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo4975_26k_1p9-44cd79aad646415e62802293d57063d2cbf5fddb1861984dc919d26e29e03d06.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo64431_103k_2x5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo64431_103k_2x5-32eb8b21f360ecf90d6fc77bc239443bb6ac1f74e6bb2c0c6b8b0ccace005117.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo64431_103k_2x5-32eb8b21f360ecf90d6fc77bc239443bb6ac1f74e6bb2c0c6b8b0ccace005117.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smo64431_26k_1l9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smo64431_26k_1l9-2bbac670802f0dcceb7e1ec7c2aebed4b1c6974fb61887e7b4ccaa507732cfe5.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smo64431_26k_1l9-2bbac670802f0dcceb7e1ec7c2aebed4b1c6974fb61887e7b4ccaa507732cfe5.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr10271_103k_2p4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr10271_103k_2p4-edd3beb4dafd474dacbb8df5c396dcc58f05e69568a15fb8581ce690e60d0c09.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr10271_103k_2p4-edd3beb4dafd474dacbb8df5c396dcc58f05e69568a15fb8581ce690e60d0c09.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr16111_26k_1s6",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr16111_26k_1s6-d61e978108c7c17c5434ae51510afead72a750be404d501eac61af8a03e0fb79.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr16111_26k_1s6-d61e978108c7c17c5434ae51510afead72a750be404d501eac61af8a03e0fb79.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr23551_100k_1l12",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr23551_100k_1l12-7e812ec961780f4397f51f67641a7976e5fe88de139c51d867601d0cc5155b81.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr23551_100k_1l12-7e812ec961780f4397f51f67641a7976e5fe88de139c51d867601d0cc5155b81.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr40575_102k_2d5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr40575_102k_2d5-472baf254bdec1dc233bed828314fbd5e2c53764c0a417759838a6329a734e82.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr40575_102k_2d5-472baf254bdec1dc233bed828314fbd5e2c53764c0a417759838a6329a734e82.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr40575_401k_3d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr40575_401k_3d4-25e00b0ee69ec6ae7a41cf71f0619c60a45827117391230129e3e45d2f36b7e7.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr40575_401k_3d4-25e00b0ee69ec6ae7a41cf71f0619c60a45827117391230129e3e45d2f36b7e7.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "smr93519_26k_1s5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/smr93519_26k_1s5-e4611c97816884a3902e20d691b3ee6e7cebb75d6ffac1b6cb32f1c366fd683f.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/smr93519_26k_1s5-e4611c97816884a3902e20d691b3ee6e7cebb75d6ffac1b6cb32f1c366fd683f.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "spg-c-poly6002_111k_2s4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/spg-c-poly6002_111k_2s4-afa7bd1bf8144fb42d4ce2bc3fefecaa7d015b25e694bd2753699c3ba2395bcf.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/spg-c-poly6002_111k_2s4-afa7bd1bf8144fb42d4ce2bc3fefecaa7d015b25e694bd2753699c3ba2395bcf.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg115_908k_3l9",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg115_908k_3l9-4db19c5d58044bf5031f571c64cfc73b43e9576bfbb0e03457305cc84adb58fb.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg115_908k_3l9-4db19c5d58044bf5031f571c64cfc73b43e9576bfbb0e03457305cc84adb58fb.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg133_44k_2l5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg133_44k_2l5-6d4e6f4d8462771576d518428a370f15a02073ea871369db6fc58ebbb135dd04.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg133_44k_2l5-6d4e6f4d8462771576d518428a370f15a02073ea871369db6fc58ebbb135dd04.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg2991_27k_1l5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg2991_27k_1l5-3df34dc97c8173368e0bbb5d0d348fe78314a9a82f589858df7117229979ff00.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg2991_27k_1l5-3df34dc97c8173368e0bbb5d0d348fe78314a9a82f589858df7117229979ff00.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg2991_46k_2x4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg2991_46k_2x4-1fe05a07bdeabf66b98e37639c502fb22baa6deab5b31f3ea847ce0952fbc1aa.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg2991_46k_2x4-1fe05a07bdeabf66b98e37639c502fb22baa6deab5b31f3ea847ce0952fbc1aa.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg41087_15k_1d7",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg41087_15k_1d7-f21ec1904bf488bacd5a5f27cbb61e74cabd8f97b405f8f476015adb205b6b03.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg41087_15k_1d7-f21ec1904bf488bacd5a5f27cbb61e74cabd8f97b405f8f476015adb205b6b03.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg41087_15k_1s5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg41087_15k_1s5-42f36b287d6076da444b636ce1d5ab0d7be4f7598f1875e3404aec879386b751.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg41087_15k_1s5-42f36b287d6076da444b636ce1d5ab0d7be4f7598f1875e3404aec879386b751.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg5461_22k_1l3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg5461_22k_1l3-cdfbf706e4a033e9591c2824d89ca9bc9c06bc2ee7eb71e6e0a9b2a6e9572cff.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg5461_22k_1l3-cdfbf706e4a033e9591c2824d89ca9bc9c06bc2ee7eb71e6e0a9b2a6e9572cff.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "srpg8529_26k_1d4",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/srpg8529_26k_1d4-557c1b7fad496c5cd22fd3f6d0fc9ecb26ac0da54e71d2e0090a34fbadfa77dc.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/srpg8529_26k_1d4-557c1b7fad496c5cd22fd3f6d0fc9ecb26ac0da54e71d2e0090a34fbadfa77dc.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "uniform00030001_846k_3x8",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/uniform00030001_846k_3x8-5469f1fc819eafa5b58574b20ddf1fa20895083b93d66d8c00db95f1d4c15756.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/uniform00030001_846k_3x8-5469f1fc819eafa5b58574b20ddf1fa20895083b93d66d8c00db95f1d4c15756.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "xua3937_61k_1l3",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/xua3937_61k_1l3-b7178a8874739d8d24b62c0510730eda2d2fac9dfec065262fed9480aa080d91.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/xua3937_61k_1l3-b7178a8874739d8d24b62c0510730eda2d2fac9dfec065262fed9480aa080d91.png"
+    },
+    {
+      "figure_error": null,
+      "figure_status": "FIGURE_GENERATED",
+      "instance_uid": "xvb13584_499k_3p5",
+      "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/xvb13584_499k_3p5-95603ccb432fa131957be4e6cdeebb7117053b6b86171348a3868f9908e4a112.pdf",
+      "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/xvb13584_499k_3p5-95603ccb432fa131957be4e6cdeebb7117053b6b86171348a3868f9908e4a112.png"
+    }
+  ]
+}

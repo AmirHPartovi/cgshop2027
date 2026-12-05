@@ -132,3 +132,80 @@ def read_solver_result(path: Path) -> SolverResultReport:
     except (OSError, json.JSONDecodeError) as error:
         raise ValueError(f"cannot read solver result report {path}: {error}") from error
     return validate_solver_result(value)
+
+
+def solver_sidecar_paths(solution_path: Path) -> tuple[Path, Path]:
+    """Return the result and config sidecars written beside a solution."""
+    solution_path = Path(solution_path)
+    return (
+        Path(f"{solution_path}.result.json"),
+        Path(f"{solution_path}.config.json"),
+    )
+
+
+def validate_direct_balanced_greedy_result(
+    report: SolverResultReport, solution_path: Path
+) -> None:
+    """Require a direct, feasible-not-proven Balanced Greedy candidate."""
+    expected = Path(solution_path).resolve()
+    candidate_value = report["candidate_solution_path"]
+    if candidate_value is None:
+        raise ValueError("solver result does not identify a candidate solution")
+    candidate = Path(candidate_value)
+    if not candidate.is_absolute():
+        candidate = Path.cwd() / candidate
+    if candidate.resolve() != expected:
+        raise ValueError("solver result candidate path does not match the solution")
+    required = {
+        "solver_mode": "heuristic",
+        "candidate_exists": True,
+        "internal_validation_status": "passed",
+        "requested_algorithm": "balanced-greedy",
+        "algorithm_implementation": "balanced-greedy",
+        "candidate_source": "balanced-greedy",
+        "fallback_used": False,
+        "solver_completion_status": "feasible_not_proven",
+        "optimality_proved": False,
+    }
+    for field, value in required.items():
+        if report[field] != value:
+            raise ValueError(
+                f"solver result {field} must be {value!r}, got {report[field]!r}"
+            )
+
+
+def validate_balanced_greedy_config(value: object) -> dict[str, object]:
+    """Check the requested and effective config needed for campaign provenance."""
+    if not isinstance(value, dict):
+        raise ValueError("solver config must be a JSON object")
+    sections = (value.get("requested"), value.get("effective"))
+    if any(not isinstance(section, dict) for section in sections):
+        raise ValueError("solver config must contain requested and effective objects")
+    requested, effective = sections
+    assert isinstance(requested, dict) and isinstance(effective, dict)
+    for name, section in (("requested", requested), ("effective", effective)):
+        checks = {
+            "solver_mode": "heuristic",
+            "official_validation": False,
+            "no_time_limit": True,
+            "no_memory_limit": True,
+            "threads_per_solver": 1,
+        }
+        for field, expected in checks.items():
+            if section.get(field) != expected:
+                raise ValueError(
+                    f"{name}.{field} must be {expected!r}, got {section.get(field)!r}"
+                )
+        algorithms = section.get("algorithms")
+        if not isinstance(algorithms, list) or "balanced-greedy" not in algorithms:
+            raise ValueError(
+                f"{name}.algorithms must contain 'balanced-greedy'"
+            )
+    for field in ("random_seed", "algorithm_parameters"):
+        if requested.get(field) != effective.get(field):
+            raise ValueError(f"requested and effective {field} do not match")
+    if not isinstance(requested.get("random_seed"), int):
+        raise ValueError("requested.random_seed must be an integer")
+    if not isinstance(requested.get("algorithm_parameters"), dict):
+        raise ValueError("requested.algorithm_parameters must be an object")
+    return value

@@ -24,6 +24,12 @@ from typing import Any
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from solver_result import (
+    read_solver_result,
+    solver_sidecar_paths,
+    validate_balanced_greedy_config,
+    validate_direct_balanced_greedy_result,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 PYTHON = ROOT / ".venv/bin/python"
@@ -362,8 +368,7 @@ def execute_one(run_dir: Path, tier: str, manifest: dict[str, Any],
     solution = base / "solutions" / f"{stem}.solution.json"
     stdout = base / "logs" / f"{stem}.solver.stdout.log"
     stderr = base / "logs" / f"{stem}.solver.stderr.log"
-    result_report = base / "solver-reports" / f"{stem}.result.json"
-    config_report = base / "solver-reports" / f"{stem}.config.json"
+    result_report, config_report = solver_sidecar_paths(solution)
     validation_json = base / "validation" / f"{stem}.validation.json"
     val_stdout = base / "validation" / f"{stem}.validator.stdout.log"
     val_stderr = base / "validation" / f"{stem}.validator.stderr.log"
@@ -409,16 +414,13 @@ def execute_one(run_dir: Path, tier: str, manifest: dict[str, Any],
         return rec
 
     # Existing valid solution/provenance can be revalidated without rerunning solver.
-    if solution.exists() and result_report.exists():
+    if solution.exists() and result_report.exists() and config_report.exists():
         try:
-            provenance = json.loads(result_report.read_text(encoding="utf-8"))
-            if not (
-                provenance.get("requested_algorithm") == ALGORITHM
-                and provenance.get("algorithm_implementation") == ALGORITHM
-                and provenance.get("candidate_source") == ALGORITHM
-                and provenance.get("fallback_used") is False
-            ):
-                raise RuntimeError("existing solution provenance is not balanced-greedy")
+            provenance = read_solver_result(result_report)
+            validate_direct_balanced_greedy_result(provenance, solution)
+            validate_balanced_greedy_config(
+                json.loads(config_report.read_text(encoding="utf-8"))
+            )
             read_instance, read_solution, check_errors, _ = load_pyutils()
             inst = read_instance(input_path)
             sol = read_solution(solution)
@@ -507,20 +509,14 @@ def execute_one(run_dir: Path, tier: str, manifest: dict[str, Any],
 
     try:
         rec["solution_sha256"] = sha256(solution)
-        provenance = json.loads(result_report.read_text(encoding="utf-8"))
+        provenance = read_solver_result(result_report)
         rec["actual_producing_algorithm"] = provenance.get("algorithm_implementation")
         rec["fallback_used"] = provenance.get("fallback_used")
         rec["fallback_reason"] = provenance.get("fallback_reason")
-        if not (
-            provenance.get("requested_algorithm") == ALGORITHM
-            and provenance.get("algorithm_implementation") == ALGORITHM
-            and provenance.get("candidate_source") == ALGORITHM
-            and provenance.get("fallback_used") is False
-        ):
-            rec["solver_status"] = "SOLVER_FAILED"
-            rec["status"] = "SOLVER_FAILED"
-            rec["error"] = "solver provenance did not prove direct balanced-greedy without fallback"
-            return rec
+        validate_direct_balanced_greedy_result(provenance, solution)
+        validate_balanced_greedy_config(
+            json.loads(config_report.read_text(encoding="utf-8"))
+        )
         read_instance, read_solution, _, _ = load_pyutils()
         inst = read_instance(input_path)
         sol = read_solution(solution)
@@ -581,6 +577,7 @@ def write_tier_summary(run_dir: Path, tier: str, records: list[dict[str, Any]],
         "route_lengths", "official_validation_status", "official_validation_exit_code",
         "official_validation_wall_seconds", "validator_version", "pdf_path", "png_path",
         "figure_status", "run_id", "source_commit", "solver_executable_sha256", "status",
+        "error",
     ]
     with (base / "results.tsv").open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fields, delimiter="\t", extrasaction="ignore")

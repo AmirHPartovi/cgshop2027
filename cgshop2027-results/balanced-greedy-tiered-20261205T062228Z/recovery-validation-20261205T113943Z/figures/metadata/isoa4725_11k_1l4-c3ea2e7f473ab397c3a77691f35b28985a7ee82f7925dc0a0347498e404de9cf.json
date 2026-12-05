@@ -1,0 +1,39 @@
+{
+  "algorithm": "balanced-greedy",
+  "axes": [
+    {
+      "aspect": "1.0",
+      "axes_type": "Axes",
+      "collection_count": 0,
+      "line_count": 2,
+      "patch_count": 2,
+      "x_limits": [
+        -14.200000000000001,
+        182.2
+      ],
+      "y_limits": [
+        -13.200000000000001,
+        233.2
+      ]
+    }
+  ],
+  "axes_count": 1,
+  "figure_dimensions_inches": [
+    9.0,
+    9.0
+  ],
+  "figure_generation_status": "FIGURE_GENERATED",
+  "input_sha256": "370c7d7ee35d4c1c5055cc0cb1e95c9ce21d7cf507e0022dd0864f43cc9c3ace",
+  "instance_uid": "isoa4725_11k_1l4",
+  "makespan": 13014,
+  "number_of_cutters": 1,
+  "official_validation_status": "OFFICIAL_VALIDATION_PASS",
+  "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/pdf/isoa4725_11k_1l4-c3ea2e7f473ab397c3a77691f35b28985a7ee82f7925dc0a0347498e404de9cf.pdf",
+  "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/recovery-validation-20261205T113943Z/figures/png/isoa4725_11k_1l4-c3ea2e7f473ab397c3a77691f35b28985a7ee82f7925dc0a0347498e404de9cf.png",
+  "pyutils_version": "0.2.0",
+  "rasterized_coverage_collection_count": 0,
+  "route_lengths": [
+    13014
+  ],
+  "solution_sha256": "c3ea2e7f473ab397c3a77691f35b28985a7ee82f7925dc0a0347498e404de9cf"
+}
