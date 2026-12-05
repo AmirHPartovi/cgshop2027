@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-12-05T05:51:53Z",
+  "dataset_root": "/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances",
+  "discovered_instance_count": 250,
+  "duplicate_sha256_count": 0,
+  "duplicate_uid_count": 0,
+  "failures": [],
+  "preflight_fail_count": 0,
+  "preflight_pass_count": 250
+}

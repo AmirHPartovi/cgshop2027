@@ -37,6 +37,8 @@ struct RuntimeConfig {
     bool overwriteExisting{false};
     std::string loggingVerbosity{"info"};
     bool officialValidation{false};
+    bool noTimeLimit{false};
+    bool noMemoryLimit{false};
 
     static RuntimeConfig load(const std::string& configPath = {});
     void validate() const;

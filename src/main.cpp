@@ -64,6 +64,8 @@ const char kUsage[] =
     "      --threads-per-solver N   only 1 is supported by current algorithms\n"
     "      --benchmark-jobs N        concurrent outer benchmark processes\n"
     "      --memory-limit-mib N      per-process address-space limit\n"
+    "      --no-time-limit            disable project wall-clock deadlines\n"
+    "      --no-memory-limit          disable project address-space/RSS limits\n"
     "      --seed N                  deterministic LNS random seed\n"
     "      --lns-iterations N        LNS iteration cap\n"
     "      --lns-max-anchors N       LNS coverage-anchor cap\n"
@@ -126,6 +128,12 @@ Options parseOptions(int argc, char** argv) {
             options.algorithmSpecified = true;
             options.overrides.emplace_back("algorithms");
             options.overrides.emplace_back(argv[i]);
+        } else if (argument == "--no-time-limit") {
+            options.overrides.emplace_back("no_time_limit");
+            options.overrides.emplace_back("true");
+        } else if (argument == "--no-memory-limit") {
+            options.overrides.emplace_back("no_memory_limit");
+            options.overrides.emplace_back("true");
         } else if (argument == "-t" || argument == "--timeout") {
             if (++i >= argc) throw std::runtime_error("missing timeout");
             options.overrides.emplace_back("timeout");
@@ -225,6 +233,14 @@ void applyOverrides(cgshop2027::RuntimeConfig& config,
         else if (key == "--overwrite") config.overwriteExisting = true;
         else if (key == "--no-overwrite") config.overwriteExisting = false;
         else if (key == "--no-official") config.officialValidation = false;
+        else if (key == "no_time_limit") {
+            config.noTimeLimit = true;
+            config.globalRunDeadlineSeconds = -1.0;
+            config.perInstanceTimeoutSeconds = -1.0;
+            config.perAlgorithmTimeoutSeconds = -1.0;
+        } else if (key == "no_memory_limit") {
+            config.noMemoryLimit = true;
+        }
     }
 }
 
@@ -357,7 +373,9 @@ int main(int argc, char** argv) {
 
         cgshop2027::setRuntimeConfig(config);
         configureLogging(config.loggingVerbosity);
-        configureMemoryLimit(config.memoryLimitMiB);
+        if (!config.noMemoryLimit) {
+            configureMemoryLimit(config.memoryLimitMiB);
+        }
         const auto reportParent = reportPath.parent_path();
         if (!reportParent.empty()) std::filesystem::create_directories(reportParent);
         std::ofstream report(reportPath);
@@ -383,13 +401,13 @@ int main(int argc, char** argv) {
                               result.terminationReason);
             return EXIT_FAILURE;
         }
-        const double timeout = std::min(
+        const double timeout = config.noTimeLimit ? -1.0 : std::min(
             config.perInstanceTimeoutSeconds,
             std::min(config.perAlgorithmTimeoutSeconds,
                      config.globalRunDeadlineSeconds < 0.0
                          ? config.perInstanceTimeoutSeconds
                          : config.globalRunDeadlineSeconds));
-        if (timeout <= 0.0) {
+        if (!config.noTimeLimit && timeout <= 0.0) {
             cgshop2027::SolverResult result;
             result.solverMode = config.solverMode;
             result.completion =
@@ -400,25 +418,36 @@ int main(int argc, char** argv) {
             writeResultReport(resultPath.string(), result);
             return EXIT_FAILURE;
         }
-        configureDeadline(timeout);
-        const auto invocationDeadline =
-            cgshop2027::ExecutionControl::Clock::now() +
-            std::chrono::duration_cast<cgshop2027::ExecutionControl::Clock::duration>(
-                std::chrono::duration<double>(timeout));
-        const double finalizationReserve =
-            std::min(5.0, std::max(0.25, timeout * 0.2));
-        const double searchTimeout = std::max(0.0, timeout - finalizationReserve);
-        cgshop2027::ExecutionControl::instance().setDeadline(
-            invocationDeadline -
-            std::chrono::duration_cast<cgshop2027::ExecutionControl::Clock::duration>(
-                std::chrono::duration<double>(finalizationReserve)));
+        double searchTimeout = -1.0;
+        double finalizationReserve = 0.0;
+        if (config.noTimeLimit) {
+            disableDeadline();
+            cgshop2027::ExecutionControl::instance().clearDeadline();
+        } else {
+            configureDeadline(timeout);
+            const auto invocationDeadline =
+                cgshop2027::ExecutionControl::Clock::now() +
+                std::chrono::duration_cast<cgshop2027::ExecutionControl::Clock::duration>(
+                    std::chrono::duration<double>(timeout));
+            finalizationReserve =
+                std::min(5.0, std::max(0.25, timeout * 0.2));
+            searchTimeout = std::max(0.0, timeout - finalizationReserve);
+            cgshop2027::ExecutionControl::instance().setDeadline(
+                invocationDeadline -
+                std::chrono::duration_cast<cgshop2027::ExecutionControl::Clock::duration>(
+                    std::chrono::duration<double>(finalizationReserve)));
+        }
         const std::string algorithmName =
             config.solverMode == "decompose" ? "decompose" : config.algorithms.front();
         cgshop2027::Logger::instance().info(
-            "solver", "algorithm=" + algorithmName + " effective_timeout=" +
-                          std::to_string(timeout) + "s cooperative_search_cap=" +
-                          std::to_string(searchTimeout) + "s finalization_reserve=" +
-                          std::to_string(finalizationReserve) + "s");
+            "solver", "algorithm=" + algorithmName +
+                          (config.noTimeLimit
+                               ? " effective_timeout=unlimited cooperative_search_cap=unlimited"
+                               : " effective_timeout=" + std::to_string(timeout) +
+                                     "s cooperative_search_cap=" +
+                                     std::to_string(searchTimeout) +
+                                     "s finalization_reserve=" +
+                                     std::to_string(finalizationReserve) + "s"));
         std::unique_ptr<cgshop2027::BaseAlgorithm> algorithm;
         if (algorithmName == "decompose") {
             algorithm = std::make_unique<cgshop2027::DecomposeSolver>(*problem);
@@ -483,6 +512,7 @@ int main(int argc, char** argv) {
             solution.meta["fallback_algorithm"] = "partition";
             solution.meta["fallback_reason"] =
                 "requested algorithm exceeded cooperative deadline";
+            solution.meta["fallback_used"] = "true";
             if (config.solverMode == "decompose") {
                 solution.meta["decomposition_status"] =
                     "TIME_LIMIT_WITH_PARTITION_INCUMBENT";
@@ -495,6 +525,10 @@ int main(int argc, char** argv) {
         cgshop2027::ExecutionControl::instance().clearDeadline();
         if (solution.meta.find("requested_algorithm") == solution.meta.end())
             solution.meta["requested_algorithm"] = algorithmName;
+        if (solution.meta.find("fallback_used") == solution.meta.end())
+            solution.meta["fallback_used"] = "false";
+        if (solution.meta.find("fallback_reason") == solution.meta.end())
+            solution.meta["fallback_reason"] = "";
         solution.meta["cooperative_search_budget_cap_seconds"] =
             std::to_string(searchTimeout);
         solution.meta["finalization_reserve_seconds"] =
@@ -532,6 +566,13 @@ int main(int argc, char** argv) {
             result.candidateSource =
                 solution.meta.count("candidate_source") != 0U
                     ? solution.meta.at("candidate_source") : "unknown";
+                result.requestedAlgorithm = algorithmName;
+                result.fallbackUsed =
+                    solution.meta.count("fallback_used") != 0U &&
+                    solution.meta.at("fallback_used") == "true";
+                result.fallbackReason =
+                    solution.meta.count("fallback_reason") != 0U
+                        ? solution.meta.at("fallback_reason") : "";
             result.runtimeSeconds = std::chrono::duration<double>(
                 std::chrono::steady_clock::now() - started).count();
             result.terminationReason = "final validation rejected candidate: " + error;
@@ -547,6 +588,15 @@ int main(int argc, char** argv) {
                                 : cgshop2027::SolverCompletionStatus::FeasibleNotProven;
         result.algorithmImplementation = solution.meta.at("algorithm_implementation");
         result.candidateSource = solution.meta.at("candidate_source");
+        result.requestedAlgorithm =
+            solution.meta.count("requested_algorithm") != 0U
+                ? solution.meta.at("requested_algorithm") : algorithmName;
+        result.fallbackUsed =
+            solution.meta.count("fallback_used") != 0U &&
+            solution.meta.at("fallback_used") == "true";
+        result.fallbackReason =
+            solution.meta.count("fallback_reason") != 0U
+                ? solution.meta.at("fallback_reason") : "";
         result.runtimeSeconds = std::chrono::duration<double>(
             std::chrono::steady_clock::now() - started).count();
         result.terminationReason = hasTimedOutStatus

@@ -1,0 +1,9 @@
+{
+  "actual_max_observed_concurrency": 0,
+  "completed_count": 0,
+  "configured_worker_count": 1,
+  "started_at": "2026-12-05T10:24:06Z",
+  "state": "SOLVING",
+  "tier": "HEAVY",
+  "total_instance_count": 84
+}

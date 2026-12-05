@@ -1,0 +1,22 @@
+{
+  "algorithm": "balanced-greedy",
+  "figure_dimensions_inches": {
+    "height": 8.5,
+    "width": 10.5
+  },
+  "figure_generation_status": "success",
+  "input_sha256": "30cf3a3eb83a8aeb23c260bc5631f656bf2f4f435fcfcc46e602ba7f836804d5",
+  "instance_uid": "bgf4475_195k_3l3",
+  "makespan": 67678,
+  "number_of_cutters": 3,
+  "official_validator_status": "PASS",
+  "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/figures/pdf/bgf4475_195k_3l3-3a8bce6fd92727ceae7a6f5a03f1a93b836e6d22dd9d79df54e49dc78b83daff.pdf",
+  "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/figures/png/bgf4475_195k_3l3-3a8bce6fd92727ceae7a6f5a03f1a93b836e6d22dd9d79df54e49dc78b83daff.png",
+  "pyutils_version": "0.2.0",
+  "route_lengths": [
+    67678,
+    67674,
+    67672
+  ],
+  "solution_sha256": "3a8bce6fd92727ceae7a6f5a03f1a93b836e6d22dd9d79df54e49dc78b83daff"
+}

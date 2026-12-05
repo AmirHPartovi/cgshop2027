@@ -1,0 +1,14 @@
+{
+  "classification_complete": true,
+  "classification_method": "relative_workload",
+  "classification_version": "cgshop-contest-relative-workload-v1",
+  "frozen_manifest": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cgshop2027-study/instance-classification-20261025T174630.291637Z-21537/instance-manifest.tsv",
+  "frozen_summary": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/cgshop2027-study/instance-classification-20261025T174630.291637Z-21537/classification-summary.md",
+  "malformed_or_duplicate_count": 0,
+  "source_hash_mismatches": [],
+  "tier_counts": {
+    "HEAVY": 84,
+    "LIGHT": 83,
+    "MEDIUM": 83
+  }
+}

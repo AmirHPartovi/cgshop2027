@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "solver_mode": "heuristic",
+  "candidate_exists": true,
+  "candidate_solution_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/tiers/LIGHT/solutions/lsb22777_67k_2x6-6794577d8a33a36b7c35563e76e664350bddab8e6d027a7a5772e4349ef46689.solution.json",
+  "internal_validation_status": "passed",
+  "official_validation_status": "not_requested",
+  "solver_completion_status": "feasible_not_proven",
+  "optimality_proved": false,
+  "optimality_model": null,
+  "optimality_objective": null,
+  "algorithm_implementation": "balanced-greedy",
+  "candidate_source": "balanced-greedy",
+  "requested_algorithm": "balanced-greedy",
+  "fallback_used": false,
+  "fallback_reason": "",
+  "runtime_seconds": 6.084764,
+  "termination_reason": "heuristic search completed without an optimality proof"
+}

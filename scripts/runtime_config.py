@@ -64,7 +64,7 @@ CONFIG_KEYS = {
     "exact_solving_policy", "exact_solver_max_candidates",
     "exact_solver_exploratory_time_budget_seconds", "heuristic_portfolio",
     "randomized_repetitions", "output_directory", "overwrite_existing",
-    "logging_verbosity", "official_validation",
+    "logging_verbosity", "official_validation", "no_time_limit", "no_memory_limit",
 }
 
 
@@ -142,24 +142,39 @@ def load_runtime_config(
             "lns_max_anchors"
         )
 
+    no_time_limit = requested.get("no_time_limit", False)
+    no_memory_limit = requested.get("no_memory_limit", False)
+    if not isinstance(no_time_limit, bool):
+        raise ValueError("no_time_limit must be a boolean")
+    if not isinstance(no_memory_limit, bool):
+        raise ValueError("no_memory_limit must be a boolean")
+    if no_time_limit:
+        requested["global_run_deadline_seconds"] = None
+        requested["per_instance_timeout_seconds"] = None
+        requested["per_algorithm_timeout_seconds"] = None
+
     for name in (
         "per_instance_timeout_seconds", "per_algorithm_timeout_seconds",
         "ip_kont_timeout_seconds", "exact_solver_exploratory_time_budget_seconds",
     ):
         value = requested[name]
+        if no_time_limit and name in {
+            "per_instance_timeout_seconds", "per_algorithm_timeout_seconds"
+        }:
+            continue
         if (isinstance(value, bool) or not isinstance(value, (int, float)) or
                 not math.isfinite(value) or not 0 <= value <= 31536000):
             raise ValueError(f"{name} must be between 0 and 31536000 seconds")
     deadline = requested["global_run_deadline_seconds"]
-    if deadline is not None and (
+    if not no_time_limit and deadline is not None and (
         isinstance(deadline, bool) or not isinstance(deadline, (int, float)) or
         not math.isfinite(deadline) or not 0 <= deadline <= 31536000
     ):
         raise ValueError("global_run_deadline_seconds must be null or between 0 and 31536000")
-    for name in (
-        "threads_per_solver", "benchmark_jobs", "memory_limit_mib",
-        "randomized_repetitions",
-    ):
+    names = ["threads_per_solver", "benchmark_jobs", "randomized_repetitions"]
+    if not no_memory_limit:
+        names.append("memory_limit_mib")
+    for name in names:
         value = requested[name]
         if isinstance(value, bool) or not isinstance(value, int) or value < 1:
             raise ValueError(f"{name} must be a positive integer")

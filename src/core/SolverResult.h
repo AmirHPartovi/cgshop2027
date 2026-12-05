@@ -41,6 +41,9 @@ struct SolverResult {
     std::string optimalityObjective;
     std::string algorithmImplementation;
     std::string candidateSource;
+    std::string requestedAlgorithm;
+    bool fallbackUsed{false};
+    std::string fallbackReason;
     double runtimeSeconds{0.0};
     std::string terminationReason;
 

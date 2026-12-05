@@ -1,0 +1,20 @@
+{
+  "algorithm": "balanced-greedy",
+  "figure_dimensions_inches": {
+    "height": 8.5,
+    "width": 10.5
+  },
+  "figure_generation_status": "success",
+  "input_sha256": "2be64f7a7b6430ff0801055d249f69fac3c0634c8e556272005f940b7f12d667",
+  "instance_uid": "srpg22373_26k_1p3",
+  "makespan": 28364,
+  "number_of_cutters": 1,
+  "official_validator_status": "PASS",
+  "pdf_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/figures/pdf/srpg22373_26k_1p3-afd09f7823ae9adbbb6e145ae4f5b07da4c83fc39f8e43afe0e1caf70dc884a8.pdf",
+  "png_path": "/Users/amirpartovi/Desktop/Codes/cgshop2027/build/benchmarks/tier-light-pilot-20261201T005336Z/figures/png/srpg22373_26k_1p3-afd09f7823ae9adbbb6e145ae4f5b07da4c83fc39f8e43afe0e1caf70dc884a8.png",
+  "pyutils_version": "0.2.0",
+  "route_lengths": [
+    28364
+  ],
+  "solution_sha256": "afd09f7823ae9adbbb6e145ae4f5b07da4c83fc39f8e43afe0e1caf70dc884a8"
+}

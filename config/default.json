@@ -28,5 +28,7 @@
   "output_directory": "build/results",
   "overwrite_existing": false,
   "logging_verbosity": "info",
-  "official_validation": false
+  "official_validation": false,
+  "no_time_limit": false,
+  "no_memory_limit": false
 }

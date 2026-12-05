@@ -1,0 +1,50 @@
+{
+  "actual_max_observed_concurrency": 2,
+  "completed_solver_count": 83,
+  "configured_worker_count": 2,
+  "figure_failure_count": 0,
+  "figure_success_count": 0,
+  "finished_at": "2026-12-05T10:24:06Z",
+  "interrupted_count": 0,
+  "makespan": {
+    "maximum": null,
+    "mean": null,
+    "median": null,
+    "minimum": null,
+    "p90": null,
+    "p95": null,
+    "standard_deviation": null
+  },
+  "official_validation_fail_count": 0,
+  "official_validation_pass_count": 0,
+  "phase_state": "COMPLETE",
+  "route_length": {
+    "maximum": null,
+    "mean": null,
+    "median": null,
+    "minimum": null,
+    "p90": null
+  },
+  "runtime_seconds": {
+    "aggregate": 28460.96020249602,
+    "maximum": 7713.625013959001,
+    "mean": 342.9031349698315,
+    "median": 13.513810000000376,
+    "minimum": 0.7353733750023821,
+    "p90": 1033.9135456831987,
+    "p95": 1576.3279257541014
+  },
+  "sampled_peak_rss_bytes": {
+    "maximum": 360415232.0,
+    "median": 21774336.0,
+    "method": "periodic ps process-tree RSS sampling; not exact OS HWM",
+    "minimum": 6062080.0,
+    "missing_measurement_count": 0,
+    "p90": 152649728.0
+  },
+  "solver_error_count": 83,
+  "started_at": "2026-12-05T06:24:36Z",
+  "tier": "MEDIUM",
+  "tier_duration_seconds": 14370.0,
+  "total_instance_count": 83
+}

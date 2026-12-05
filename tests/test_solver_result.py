@@ -25,6 +25,9 @@ def result(**overrides):
         "optimality_objective": None,
         "algorithm_implementation": "",
         "candidate_source": "",
+        "requested_algorithm": "",
+        "fallback_used": False,
+        "fallback_reason": "",
         "runtime_seconds": 0.0,
         "termination_reason": "backend unavailable",
     }

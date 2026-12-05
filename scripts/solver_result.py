@@ -45,6 +45,9 @@ class SolverResultReport(TypedDict):
     optimality_objective: str | None
     algorithm_implementation: str
     candidate_source: str
+    requested_algorithm: str
+    fallback_used: bool
+    fallback_reason: str
     runtime_seconds: float
     termination_reason: str
 
@@ -85,10 +88,13 @@ def validate_solver_result(value: object) -> SolverResultReport:
     ):
         raise ValueError("optimal result must identify its model and objective")
     for name in (
-        "algorithm_implementation", "candidate_source", "termination_reason"
+        "algorithm_implementation", "candidate_source", "termination_reason",
+        "requested_algorithm", "fallback_reason"
     ):
         if not isinstance(value[name], str):
             raise ValueError(f"{name} must be a string")
+    if not isinstance(value["fallback_used"], bool):
+        raise ValueError("fallback_used must be a boolean")
     runtime = value["runtime_seconds"]
     if (isinstance(runtime, bool) or not isinstance(runtime, (int, float)) or
             not math.isfinite(runtime) or runtime < 0):

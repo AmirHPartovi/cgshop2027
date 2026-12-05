@@ -1,1 +1,3 @@
-11:benchmark_cli
+15:benchmark_cli
+16:benchmark_reports
+21:auto_solve_cli

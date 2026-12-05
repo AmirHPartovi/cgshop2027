@@ -1,0 +1,6 @@
+[2026-12-05T13:07:24][INFO][tid=0x2072fd300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/map_checkpoint_400k_2l6.instance.json
+[2026-12-05T13:07:24][INFO][tid=0x2072fd300][reader] loaded uid=map_checkpoint_400k_2l6 region_cells=400008 cutters=2
+[2026-12-05T13:07:24][INFO][tid=0x2072fd300][solver] algorithm=balanced-greedy effective_timeout=unlimited cooperative_search_cap=unlimited
+[2026-12-05T13:10:35][INFO][tid=0x2072fd300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/tiers/MEDIUM/solutions/map_checkpoint_400k_2l6-bf8df46db75f14ff6569a2d8550465fdd767c6b104604eb3c02d24bf0502d35b.solution.json tours=2
+[2026-12-05T13:10:35][INFO][tid=0x2072fd300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/tiers/MEDIUM/solutions/map_checkpoint_400k_2l6-bf8df46db75f14ff6569a2d8550465fdd767c6b104604eb3c02d24bf0502d35b.solution.json
+[2026-12-05T13:10:35][INFO][tid=0x2072fd300][solver] validated solution uid=map_checkpoint_400k_2l6

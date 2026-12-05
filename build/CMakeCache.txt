@@ -14,6 +14,9 @@
 # EXTERNAL cache entries
 ########################
 
+//Enable the optional native SCIP rooted-flow backend
+CGSHOP_ENABLE_ROOTED_FLOW_SCIP:BOOL=OFF
+
 //Path to a program.
 CMAKE_ADDR2LINE:FILEPATH=CMAKE_ADDR2LINE-NOTFOUND
 
@@ -28,7 +31,7 @@ CMAKE_BUILD_TYPE:STRING=Release
 CMAKE_COLOR_MAKEFILE:BOOL=ON
 
 //CXX compiler
-CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++
+CMAKE_CXX_COMPILER:STRING=/usr/bin/c++
 
 //Flags used by the CXX compiler during all build types.
 CMAKE_CXX_FLAGS:STRING=
@@ -207,6 +210,9 @@ KONT_CMD_EXECUTABLE:FILEPATH=/Applications/kont72/bin/kont_cmd
 //No help, variable specified on the command line.
 Python3_EXECUTABLE:UNINITIALIZED=/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python
 
+//Path to an official SCIP SDK installation
+SCIP_ROOT:PATH=
+
 //Value Computed by CMake
 cgshop2027_solver_BINARY_DIR:STATIC=/Users/amirpartovi/Desktop/Codes/cgshop2027/build
 
@@ -230,9 +236,9 @@ CMAKE_CACHEFILE_DIR:INTERNAL=/Users/amirpartovi/Desktop/Codes/cgshop2027/build
 //Major version of cmake used to create the current loaded cache
 CMAKE_CACHE_MAJOR_VERSION:INTERNAL=4
 //Minor version of cmake used to create the current loaded cache
-CMAKE_CACHE_MINOR_VERSION:INTERNAL=4
+CMAKE_CACHE_MINOR_VERSION:INTERNAL=5
 //Patch version of cmake used to create the current loaded cache
-CMAKE_CACHE_PATCH_VERSION:INTERNAL=4
+CMAKE_CACHE_PATCH_VERSION:INTERNAL=1
 //ADVANCED property for variable: CMAKE_COLOR_MAKEFILE
 CMAKE_COLOR_MAKEFILE-ADVANCED:INTERNAL=1
 //Path to CMake executable.
@@ -255,7 +261,7 @@ CMAKE_CXX_FLAGS_RELEASE-ADVANCED:INTERNAL=1
 CMAKE_CXX_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //Set initial state for CMake diagnostics; used to persist state
 // set by command-line options across invocations.
-CMAKE_DIAGNOSTIC_INIT:INTERNAL=CMD_AUTHOR=WARN;CMD_DEPRECATED=WARN;CMD_EXPERIMENTAL=WARN;CMD_INSTALL_ABSOLUTE_DESTINATION=IGNORE;CMD_POLICY=WARN;CMD_UNINITIALIZED=IGNORE;CMD_UNUSED_CLI=WARN
+CMAKE_DIAGNOSTIC_INIT:INTERNAL=CMD_AUTHOR=WARN;CMD_DEPRECATED=WARN;CMD_EXPERIMENTAL=WARN;CMD_STRICT=IGNORE;CMD_INSTALL_ABSOLUTE_DESTINATION=IGNORE;CMD_NON_TARGET_DIRECTIVE=IGNORE;CMD_POLICY=WARN;CMD_UNINITIALIZED=IGNORE;CMD_UNUSED_CLI=WARN
 //ADVANCED property for variable: CMAKE_DLLTOOL
 CMAKE_DLLTOOL-ADVANCED:INTERNAL=1
 //Path to cache edit program executable.
@@ -349,6 +355,8 @@ CMAKE_STATIC_LINKER_FLAGS_RELEASE-ADVANCED:INTERNAL=1
 CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_STRIP
 CMAKE_STRIP-ADVANCED:INTERNAL=1
+//Opaque identifier for the current system environment
+CMAKE_SYSTEM_ENVIRONMENT_ID:INTERNAL=
 //ADVANCED property for variable: CMAKE_TAPI
 CMAKE_TAPI-ADVANCED:INTERNAL=1
 //uname command
@@ -365,7 +373,7 @@ _Python3_Compiler_REASON_FAILURE:INTERNAL=
 _Python3_Development_REASON_FAILURE:INTERNAL=
 _Python3_EXECUTABLE:INTERNAL=/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/bin/python
 //Python3 Properties
-_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;13;0;ARM64;ARM;64;32;<none>;cpython-313-darwin;abi3;/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13;/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/lib/python3.13;/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/lib/python3.13/site-packages;/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/lib/python3.13/site-packages
+_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;13;0;ARM64;ARM;64;32;<none>;cpython-313-darwin;abi3;;/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13;/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/lib/python3.13;/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/lib/python3.13/site-packages;/Users/amirpartovi/Desktop/Codes/cgshop2027/.venv/lib/python3.13/site-packages
 _Python3_INTERPRETER_SIGNATURE:INTERNAL=c6e6e406e82019b2e0dc0b5564517ff6
 //NumPy reason failure
 _Python3_NumPy_REASON_FAILURE:INTERNAL=

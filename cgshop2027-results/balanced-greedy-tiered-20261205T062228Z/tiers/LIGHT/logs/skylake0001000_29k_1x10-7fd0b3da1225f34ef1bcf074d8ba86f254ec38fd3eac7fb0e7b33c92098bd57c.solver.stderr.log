@@ -1,0 +1,6 @@
+[2026-12-05T09:54:24][INFO][tid=0x2072fd300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/skylake0001000_29k_1x10.instance.json
+[2026-12-05T09:54:24][INFO][tid=0x2072fd300][reader] loaded uid=skylake0001000_29k_1x10 region_cells=28668 cutters=1
+[2026-12-05T09:54:24][INFO][tid=0x2072fd300][solver] algorithm=balanced-greedy effective_timeout=unlimited cooperative_search_cap=unlimited
+[2026-12-05T09:54:25][INFO][tid=0x2072fd300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/tiers/LIGHT/solutions/skylake0001000_29k_1x10-7fd0b3da1225f34ef1bcf074d8ba86f254ec38fd3eac7fb0e7b33c92098bd57c.solution.json tours=1
+[2026-12-05T09:54:25][INFO][tid=0x2072fd300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/tiers/LIGHT/solutions/skylake0001000_29k_1x10-7fd0b3da1225f34ef1bcf074d8ba86f254ec38fd3eac7fb0e7b33c92098bd57c.solution.json
+[2026-12-05T09:54:25][INFO][tid=0x2072fd300][solver] validated solution uid=skylake0001000_29k_1x10

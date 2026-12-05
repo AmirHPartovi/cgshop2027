@@ -37,7 +37,9 @@ const std::set<std::string> kConfigKeys{
     "output_directory",
     "overwrite_existing",
     "logging_verbosity",
-    "official_validation"};
+    "official_validation",
+    "no_time_limit",
+    "no_memory_limit"};
 
 double number(const json::Value& value, const std::string& name) {
     if (value.type != json::Value::NUMBER || !std::isfinite(value.number)) {
@@ -195,6 +197,19 @@ void applyJson(RuntimeConfig& config, const json::Value& root) {
     if (official != root.object.end()) {
         requireBoolean(official->second, config.officialValidation, "official_validation");
     }
+    const auto noTime = root.object.find("no_time_limit");
+    if (noTime != root.object.end()) {
+        requireBoolean(noTime->second, config.noTimeLimit, "no_time_limit");
+        if (config.noTimeLimit) {
+            config.globalRunDeadlineSeconds = -1.0;
+            config.perInstanceTimeoutSeconds = -1.0;
+            config.perAlgorithmTimeoutSeconds = -1.0;
+        }
+    }
+    const auto noMemory = root.object.find("no_memory_limit");
+    if (noMemory != root.object.end()) {
+        requireBoolean(noMemory->second, config.noMemoryLimit, "no_memory_limit");
+    }
 }
 
 std::string quote(const std::string& value) {
@@ -214,18 +229,25 @@ std::string fieldsJson(const RuntimeConfig& config) {
     const std::string deadline = config.globalRunDeadlineSeconds < 0.0
                                      ? "null"
                                      : std::to_string(config.globalRunDeadlineSeconds);
+    const std::string perInstance = config.perInstanceTimeoutSeconds < 0.0
+                                        ? "null"
+                                        : std::to_string(config.perInstanceTimeoutSeconds);
+    const std::string perAlgorithm = config.perAlgorithmTimeoutSeconds < 0.0
+                                         ? "null"
+                                         : std::to_string(config.perAlgorithmTimeoutSeconds);
+    const std::string memoryLimit = config.noMemoryLimit
+                                        ? "null"
+                                        : std::to_string(config.memoryLimitMiB);
     return "{"
            "\"solver_mode\":" + quote(config.solverMode) +
            ","
            "\"global_run_deadline_seconds\":" + deadline +
-           ",\"per_instance_timeout_seconds\":" +
-           std::to_string(config.perInstanceTimeoutSeconds) +
-           ",\"per_algorithm_timeout_seconds\":" +
-           std::to_string(config.perAlgorithmTimeoutSeconds) +
+           ",\"per_instance_timeout_seconds\":" + perInstance +
+           ",\"per_algorithm_timeout_seconds\":" + perAlgorithm +
            ",\"ip_kont_timeout_seconds\":" + std::to_string(config.ipKontTimeoutSeconds) +
            ",\"threads_per_solver\":" + std::to_string(config.threadsPerSolver) +
            ",\"benchmark_jobs\":" + std::to_string(config.benchmarkJobs) +
-           ",\"memory_limit_mib\":" + std::to_string(config.memoryLimitMiB) +
+           ",\"memory_limit_mib\":" + memoryLimit +
            ",\"random_seed\":" + std::to_string(config.randomSeed) +
            ",\"algorithms\":" + stringArrayJson(config.algorithms) +
            ",\"algorithm_parameters\":{\"lns_iterations\":" +
@@ -251,13 +273,15 @@ std::string fieldsJson(const RuntimeConfig& config) {
            ",\"overwrite_existing\":" + (config.overwriteExisting ? "true" : "false") +
            ",\"logging_verbosity\":" + quote(config.loggingVerbosity) +
            ",\"official_validation\":" + (config.officialValidation ? "true" : "false") +
+           ",\"no_time_limit\":" + (config.noTimeLimit ? "true" : "false") +
+           ",\"no_memory_limit\":" + (config.noMemoryLimit ? "true" : "false") +
            ",\"effective_solver_timeout_seconds\":" +
-           std::to_string(std::min(
+           (config.noTimeLimit ? "null" : std::to_string(std::min(
                config.perInstanceTimeoutSeconds,
                std::min(config.perAlgorithmTimeoutSeconds,
                         config.globalRunDeadlineSeconds < 0.0
                             ? config.perInstanceTimeoutSeconds
-                            : config.globalRunDeadlineSeconds))) +
+                            : config.globalRunDeadlineSeconds)))) +
            ",\"intended_max_active_solver_workers\":" +
            std::to_string(config.benchmarkJobs * config.threadsPerSolver) +
 #if defined(__APPLE__)
@@ -314,9 +338,19 @@ void RuntimeConfig::validate() const {
         throw std::runtime_error(
             "global_run_deadline_seconds must be null or between 0 and 31536000");
     }
-    if (!validTimeout(perInstanceTimeoutSeconds) ||
-        !validTimeout(perAlgorithmTimeoutSeconds) || !validTimeout(ipKontTimeoutSeconds)) {
+    if (!noTimeLimit &&
+        (!validTimeout(perInstanceTimeoutSeconds) ||
+         !validTimeout(perAlgorithmTimeoutSeconds))) {
         throw std::runtime_error("timeout values must be between 0 and 31536000 seconds");
+    }
+    if (noTimeLimit &&
+        (perInstanceTimeoutSeconds != -1.0 ||
+         perAlgorithmTimeoutSeconds != -1.0 ||
+         globalRunDeadlineSeconds != -1.0)) {
+        throw std::runtime_error("no_time_limit requires null global and per-instance/per-algorithm timeouts");
+    }
+    if (!validTimeout(ipKontTimeoutSeconds)) {
+        throw std::runtime_error("ip_kont_timeout_seconds must be between 0 and 31536000 seconds");
     }
     if (threadsPerSolver != 1) {
         throw std::runtime_error("threads_per_solver must be 1; solver algorithms are single-threaded");
@@ -330,7 +364,7 @@ void RuntimeConfig::validate() const {
             "LNS settings require iterations in [0,100000], positive anchor limits, "
             "and lns_max_move_anchors <= lns_max_anchors");
     }
-    if (benchmarkJobs < 1 || memoryLimitMiB < 1 || randomizedRepetitions < 1 ||
+    if (benchmarkJobs < 1 || (!noMemoryLimit && memoryLimitMiB < 1) || randomizedRepetitions < 1 ||
         randomizedRepetitions > 1000) {
         throw std::runtime_error(
             "benchmark_jobs and memory_limit_mib must be positive; "

@@ -120,6 +120,9 @@ std::string SolverResult::toJson(const std::string& candidatePath) const {
            "  \"optimality_objective\": " + proofObjective + ",\n"
            "  \"algorithm_implementation\": " + quote(algorithmImplementation) + ",\n"
            "  \"candidate_source\": " + quote(candidateSource) + ",\n"
+           "  \"requested_algorithm\": " + quote(requestedAlgorithm) + ",\n"
+           "  \"fallback_used\": " + (fallbackUsed ? "true" : "false") + ",\n"
+           "  \"fallback_reason\": " + quote(fallbackReason) + ",\n"
            "  \"runtime_seconds\": " + std::to_string(runtimeSeconds) + ",\n"
            "  \"termination_reason\": " + quote(terminationReason) + "\n"
            "}\n";

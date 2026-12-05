@@ -1,0 +1,6 @@
+[2026-12-05T09:53:45][INFO][tid=0x2072fd300][reader] loading input=/Users/amirpartovi/Desktop/Codes/cgshop2027/data/instances/smo860323_6491_1d3.instance.json
+[2026-12-05T09:53:45][INFO][tid=0x2072fd300][reader] loaded uid=smo860323_6491_1d3 region_cells=6491 cutters=1
+[2026-12-05T09:53:45][INFO][tid=0x2072fd300][solver] algorithm=balanced-greedy effective_timeout=unlimited cooperative_search_cap=unlimited
+[2026-12-05T09:53:45][INFO][tid=0x2072fd300][writer] writing output=/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/tiers/LIGHT/solutions/smo860323_6491_1d3-03d8de8a36694f6aa4a8dcca5be7281cb763e317ab4a245802b3d7399cd51053.solution.json tours=1
+[2026-12-05T09:53:45][INFO][tid=0x2072fd300][writer] solution write complete output=/Users/amirpartovi/Desktop/Codes/cgshop2027-results/balanced-greedy-tiered-20261205T062228Z/tiers/LIGHT/solutions/smo860323_6491_1d3-03d8de8a36694f6aa4a8dcca5be7281cb763e317ab4a245802b3d7399cd51053.solution.json
+[2026-12-05T09:53:45][INFO][tid=0x2072fd300][solver] validated solution uid=smo860323_6491_1d3

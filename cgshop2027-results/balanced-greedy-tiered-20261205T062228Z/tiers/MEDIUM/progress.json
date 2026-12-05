@@ -1,0 +1,16 @@
+{
+  "tier": "MEDIUM",
+  "total_instance_count": 83,
+  "configured_worker_count": 2,
+  "actual_max_observed_concurrency": 2,
+  "completed_count": 83,
+  "official_validation_pass_count": 0,
+  "official_validation_fail_count": 0,
+  "solver_error_count": 83,
+  "interrupted_count": 0,
+  "figure_success_count": 0,
+  "figure_failure_count": 0,
+  "started_at": "2026-12-05T06:24:36Z",
+  "finished_at": "2026-12-05T10:24:06Z",
+  "state": "COMPLETE"
+}
